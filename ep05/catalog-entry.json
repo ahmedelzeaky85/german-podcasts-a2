@@ -1,0 +1,1712 @@
+{
+ "id": "de-a2-ep05",
+ "kind": "podcast",
+ "level": "A2",
+ "order": 5,
+ "titleEn": "Beim Arzt",
+ "titleAr": "عند الطبيب",
+ "productionStatus": "ready",
+ "voiceRevision": "de-aoede-charon-1",
+ "producerReleaseHold": false,
+ "releaseStatus": "preview_ready",
+ "holdReasons": [],
+ "durationSeconds": 911.45,
+ "renditions": [
+  {
+   "quality": "720p",
+   "url": "https://raw.githubusercontent.com/ahmedelzeaky85/german-podcasts-a2/main/ep05/720.mp4",
+   "bytes": 21350740,
+   "producerVerified": false,
+   "sha256": "d7538a6bd8b435c8970f636821d5cce8afc7aca8ae45070fad6af826879b860e"
+  },
+  {
+   "quality": "480p",
+   "url": "https://raw.githubusercontent.com/ahmedelzeaky85/german-podcasts-a2/main/ep05/480.mp4",
+   "bytes": 14977844,
+   "producerVerified": false,
+   "sha256": "c91c180697691f0a53f31ba54824be30438bbc84f79c7b5ed480ba3156b0256d"
+  },
+  {
+   "quality": "240p",
+   "url": "https://raw.githubusercontent.com/ahmedelzeaky85/german-podcasts-a2/main/ep05/240.mp4",
+   "bytes": 12139525,
+   "producerVerified": false,
+   "sha256": "5bd08d9256badcffabe263e9bd3fe693e6b2fcb9fbb1c9a32b62ee81536ed7f6"
+  }
+ ],
+ "missing": [
+  "quizzes"
+ ],
+ "sentences": [],
+ "quiz": [],
+ "quizAvailable": false,
+ "arVtt": "https://raw.githubusercontent.com/ahmedelzeaky85/german-podcasts-a2/main/ep05/ep05.ar.vtt",
+ "mediaNeedsReverify": false,
+ "contentMissing": false,
+ "format": "dialogue",
+ "transcript": [
+  {
+   "n": 1,
+   "speaker": "Anna",
+   "en": "Hallo und willkommen zurück bei «Deutsch Einfach», dem Podcast, der euch Deutsch Schritt für Schritt beibringt.",
+   "ar": "أهلاً بعودتكم إلى «دويتش أينفاخ»، البودكاست الذي يعلّمكم الألمانية خطوة بخطوة.",
+   "start": 0.0,
+   "end": 7.24
+  },
+  {
+   "n": 2,
+   "speaker": "Anna",
+   "en": "Das ist Niveau A2, Folge fünf.",
+   "ar": "هذا المستوى المبتدئ الثاني، الحلقة الخامسة.",
+   "start": 7.59,
+   "end": 11.23
+  },
+  {
+   "n": 3,
+   "speaker": "Anna",
+   "en": "Anna hat seit drei Tagen Kopfschmerzen. Heute geht sie zum Arzt.",
+   "ar": "لدى آنا صداع منذ ثلاثة أيام. اليوم تذهب إلى الطبيب.",
+   "start": 11.58,
+   "end": 17.22
+  },
+  {
+   "n": 4,
+   "speaker": "Anna",
+   "en": "Aber zuerst muss sie anrufen, und dann muss sie warten.",
+   "ar": "لكن عليها أولاً أن تتصل، ثم عليها أن تنتظر.",
+   "start": 17.57,
+   "end": 22.25
+  },
+  {
+   "n": 5,
+   "speaker": "Anna",
+   "en": "Die Geschichte heißt «Beim Arzt».",
+   "ar": "القصة عنوانها «عند الطبيب».",
+   "start": 22.6,
+   "end": 25.4
+  },
+  {
+   "n": 6,
+   "speaker": "Anna",
+   "en": "Jonas hilft Anna am Telefon, und danach erzählt sie ihm, was der Arzt gesagt hat.",
+   "ar": "يساعد يوناس آنا في الهاتف، وبعد ذلك تحكي له ما قاله الطبيب.",
+   "start": 25.75,
+   "end": 32.23
+  },
+  {
+   "n": 7,
+   "speaker": "Anna",
+   "en": "Hört das Gespräch, dann hört es noch einmal und sprecht laut nach.",
+   "ar": "استمعوا إلى المحادثة، ثم استمعوا إليها مرة أخرى وكرّروا بصوت عالٍ.",
+   "start": 32.58,
+   "end": 38.18
+  },
+  {
+   "n": 8,
+   "speaker": "Anna",
+   "en": "Die Geschichte hat drei Teile. Nach jedem Teil wiederhole ich die wichtigen Sätze.",
+   "ar": "القصة من ثلاثة أجزاء. بعد كل جزء أكرّر الجمل المهمة.",
+   "start": 38.53,
+   "end": 45.13
+  },
+  {
+   "n": 9,
+   "speaker": "Anna",
+   "en": "Am Ende wiederholen wir zusammen zehn Sätze, und ihr antwortet laut.",
+   "ar": "في النهاية نكرّر معاً عشر جمل، وأنتم تجيبون بصوت عالٍ.",
+   "start": 45.48,
+   "end": 50.68
+  },
+  {
+   "n": 10,
+   "speaker": "Anna",
+   "en": "Seid ihr bereit? Fangen wir an.",
+   "ar": "هل أنتم مستعدون؟ لنبدأ.",
+   "start": 51.68,
+   "end": 54.68
+  },
+  {
+   "n": 11,
+   "speaker": "Anna",
+   "en": "Jonas, ich habe seit drei Tagen Kopfschmerzen. Es wird nicht besser.",
+   "ar": "يوناس، لديّ صداع منذ ثلاثة أيام. ولا يتحسن.",
+   "start": 55.03,
+   "end": 59.95
+  },
+  {
+   "n": 12,
+   "speaker": "Jonas",
+   "en": "Dann musst du zum Arzt gehen.",
+   "ar": "إذاً يجب أن تذهبي إلى الطبيب.",
+   "start": 60.3,
+   "end": 62.62
+  },
+  {
+   "n": 13,
+   "speaker": "Anna",
+   "en": "Ich weiß. Aber ich habe Angst vor dem Telefon.",
+   "ar": "أعرف. لكنني أخاف من الهاتف.",
+   "start": 62.97,
+   "end": 66.49
+  },
+  {
+   "n": 14,
+   "speaker": "Jonas",
+   "en": "Vor dem Telefon? Du hast doch beim Amt angerufen.",
+   "ar": "من الهاتف؟ لقد اتصلت بالدائرة الرسمية.",
+   "start": 66.84,
+   "end": 70.4
+  },
+  {
+   "n": 15,
+   "speaker": "Anna",
+   "en": "Da wusste ich die Sätze. Beim Arzt weiß ich die Wörter nicht.",
+   "ar": "هناك كنت أعرف الجمل. عند الطبيب لا أعرف الكلمات.",
+   "start": 70.75,
+   "end": 74.79
+  },
+  {
+   "n": 16,
+   "speaker": "Jonas",
+   "en": "Welche Wörter?",
+   "ar": "أي كلمات؟",
+   "start": 75.14,
+   "end": 76.82
+  },
+  {
+   "n": 17,
+   "speaker": "Anna",
+   "en": "Kopfschmerzen, Hals, Rücken, Bauch. Ich verwechsle sie.",
+   "ar": "صداع، حلق، ظهر، بطن. أنا أخلط بينها.",
+   "start": 77.17,
+   "end": 83.01
+  },
+  {
+   "n": 18,
+   "speaker": "Jonas",
+   "en": "Dann üben wir das jetzt. Ich bin die Frau am Telefon.",
+   "ar": "إذاً نتدرّب على ذلك الآن. أنا الموظفة في الهاتف.",
+   "start": 83.36,
+   "end": 87.12
+  },
+  {
+   "n": 19,
+   "speaker": "Anna",
+   "en": "Gut. Guten Tag, mein Name ist Anna Haddad. Ich möchte einen Termin.",
+   "ar": "جيد. نهاركم سعيد، اسمي آنا هدّاد. أريد حجز موعد.",
+   "start": 87.47,
+   "end": 93.63
+  },
+  {
+   "n": 20,
+   "speaker": "Jonas",
+   "en": "Guten Tag. Was fehlt Ihnen denn?",
+   "ar": "نهاركم سعيد. ما الذي يشكو منه؟",
+   "start": 93.98,
+   "end": 96.54
+  },
+  {
+   "n": 21,
+   "speaker": "Anna",
+   "en": "Was fehlt Ihnen? Was heißt das?",
+   "ar": "«ما الذي يشكو منه؟» ماذا تعني؟",
+   "start": 96.89,
+   "end": 99.93
+  },
+  {
+   "n": 22,
+   "speaker": "Jonas",
+   "en": "Das heißt: Was ist das Problem? Wo tut es weh?",
+   "ar": "تعني: ما المشكلة؟ أين يؤلمك؟",
+   "start": 100.28,
+   "end": 104.48
+  },
+  {
+   "n": 23,
+   "speaker": "Anna",
+   "en": "Ah. Ich habe Kopfschmerzen.",
+   "ar": "آه. لديّ صداع.",
+   "start": 104.83,
+   "end": 107.83
+  },
+  {
+   "n": 24,
+   "speaker": "Jonas",
+   "en": "Seit wann?",
+   "ar": "منذ متى؟",
+   "start": 108.18,
+   "end": 109.5
+  },
+  {
+   "n": 25,
+   "speaker": "Anna",
+   "en": "Seit drei Tagen.",
+   "ar": "منذ ثلاثة أيام.",
+   "start": 109.85,
+   "end": 111.73
+  },
+  {
+   "n": 26,
+   "speaker": "Jonas",
+   "en": "Haben Sie auch Fieber?",
+   "ar": "هل لديكم حمى أيضاً؟",
+   "start": 112.08,
+   "end": 113.92
+  },
+  {
+   "n": 27,
+   "speaker": "Anna",
+   "en": "Fieber? Das Wort kenne ich. Nein, ich glaube nicht.",
+   "ar": "حمى؟ أعرف هذه الكلمة. لا، لا أعتقد.",
+   "start": 114.27,
+   "end": 118.87
+  },
+  {
+   "n": 28,
+   "speaker": "Jonas",
+   "en": "Gut. Könnten Sie morgen um neun Uhr kommen?",
+   "ar": "جيد. هل يمكنكم الحضور غداً في التاسعة؟",
+   "start": 119.22,
+   "end": 122.7
+  },
+  {
+   "n": 29,
+   "speaker": "Anna",
+   "en": "Morgen um neun ist gut.",
+   "ar": "غداً في التاسعة مناسب.",
+   "start": 123.05,
+   "end": 125.13
+  },
+  {
+   "n": 30,
+   "speaker": "Jonas",
+   "en": "Bringen Sie bitte Ihre Versichertenkarte mit.",
+   "ar": "يرجى إحضار بطاقة التأمين الصحي معكم.",
+   "start": 125.48,
+   "end": 128.6
+  },
+  {
+   "n": 31,
+   "speaker": "Anna",
+   "en": "Versichertenkarte. Das ist ein langes Wort.",
+   "ar": "بطاقة التأمين الصحي. هذه كلمة طويلة.",
+   "start": 128.95,
+   "end": 133.07
+  },
+  {
+   "n": 32,
+   "speaker": "Jonas",
+   "en": "Sag es langsam: Ver-sicher-ten-kar-te.",
+   "ar": "قوليها ببطء: بطا-قة-التأ-مين.",
+   "start": 133.42,
+   "end": 137.66
+  },
+  {
+   "n": 33,
+   "speaker": "Anna",
+   "en": "Versichertenkarte. Ich habe sie. Sie ist im Portemonnaie.",
+   "ar": "بطاقة التأمين الصحي. لديّ. إنها في المحفظة.",
+   "start": 138.01,
+   "end": 142.33
+  },
+  {
+   "n": 34,
+   "speaker": "Jonas",
+   "en": "Sehr gut. Und jetzt ruf wirklich an.",
+   "ar": "ممتاز. والآن اتصلي فعلاً.",
+   "start": 142.68,
+   "end": 145.56
+  },
+  {
+   "n": 35,
+   "speaker": "Anna",
+   "en": "Jetzt gleich?",
+   "ar": "الآن فوراً؟",
+   "start": 145.91,
+   "end": 147.51
+  },
+  {
+   "n": 36,
+   "speaker": "Jonas",
+   "en": "Jetzt gleich. Ich warte hier.",
+   "ar": "الآن فوراً. سأنتظر هنا.",
+   "start": 147.86,
+   "end": 150.34
+  },
+  {
+   "n": 37,
+   "speaker": "Anna",
+   "en": "Okay. Ich rufe an.",
+   "ar": "حسناً. سأتصل.",
+   "start": 151.34,
+   "end": 153.14
+  },
+  {
+   "n": 38,
+   "speaker": "Anna",
+   "en": "Das war der erste Teil. Hören wir die wichtigen Sätze noch einmal.",
+   "ar": "كان هذا الجزء الأول. لنسمع الجمل المهمة مرة أخرى.",
+   "start": 153.49,
+   "end": 158.21
+  },
+  {
+   "n": 39,
+   "speaker": "Anna",
+   "en": "Ich habe seit drei Tagen Kopfschmerzen.",
+   "ar": "لديّ صداع منذ ثلاثة أيام.",
+   "start": 158.56,
+   "end": 161.84
+  },
+  {
+   "n": 40,
+   "speaker": "Anna",
+   "en": "Ich möchte einen Termin.",
+   "ar": "أريد حجز موعد.",
+   "start": 162.19,
+   "end": 164.07
+  },
+  {
+   "n": 41,
+   "speaker": "Anna",
+   "en": "Was fehlt Ihnen denn?",
+   "ar": "ما الذي يشكو منه؟",
+   "start": 164.42,
+   "end": 166.42
+  },
+  {
+   "n": 42,
+   "speaker": "Anna",
+   "en": "Wo tut es weh?",
+   "ar": "أين يؤلمك؟",
+   "start": 166.77,
+   "end": 168.49
+  },
+  {
+   "n": 43,
+   "speaker": "Anna",
+   "en": "Seit wann?",
+   "ar": "منذ متى؟",
+   "start": 168.84,
+   "end": 170.08
+  },
+  {
+   "n": 44,
+   "speaker": "Anna",
+   "en": "«Seit» steht mit dem Dativ: seit drei Tagen, seit einer Woche, seit einem Jahr.",
+   "ar": "حرف «seit» يأتي مع حالة الجر: منذ ثلاثة أيام، منذ أسبوع، منذ سنة.",
+   "start": 170.43,
+   "end": 177.79
+  },
+  {
+   "n": 45,
+   "speaker": "Anna",
+   "en": "«Mir tut der Kopf weh» oder «ich habe Kopfschmerzen».",
+   "ar": "نقول: «رأسي يؤلمني» أو «لديّ صداع».",
+   "start": 178.14,
+   "end": 182.46
+  },
+  {
+   "n": 46,
+   "speaker": "Anna",
+   "en": "Der Körper: der Kopf, der Hals, der Rücken, der Bauch, das Bein.",
+   "ar": "أعضاء الجسم: الرأس، الحلق، الظهر، البطن، الساق.",
+   "start": 182.81,
+   "end": 191.89
+  },
+  {
+   "n": 47,
+   "speaker": "Anna",
+   "en": "Bringen Sie bitte Ihre Versichertenkarte mit.",
+   "ar": "يرجى إحضار بطاقة التأمين الصحي معكم.",
+   "start": 192.89,
+   "end": 195.93
+  },
+  {
+   "n": 48,
+   "speaker": "Jonas",
+   "en": "Und? Wie war es beim Arzt?",
+   "ar": "وماذا؟ كيف كان الأمر عند الطبيب؟",
+   "start": 196.28,
+   "end": 198.52
+  },
+  {
+   "n": 49,
+   "speaker": "Anna",
+   "en": "Ich habe eine Stunde gewartet.",
+   "ar": "انتظرت ساعة.",
+   "start": 198.87,
+   "end": 201.67
+  },
+  {
+   "n": 50,
+   "speaker": "Jonas",
+   "en": "Eine Stunde? Hattest du einen Termin?",
+   "ar": "ساعة؟ ألم يكن لديك موعد؟",
+   "start": 202.02,
+   "end": 205.22
+  },
+  {
+   "n": 51,
+   "speaker": "Anna",
+   "en": "Ja, um neun. Aber viele Leute waren vor mir da.",
+   "ar": "بلى، في التاسعة. لكن أناساً كثيرين كانوا قبلي.",
+   "start": 205.57,
+   "end": 209.89
+  },
+  {
+   "n": 52,
+   "speaker": "Jonas",
+   "en": "Das ist normal beim Arzt.",
+   "ar": "هذا طبيعي عند الطبيب.",
+   "start": 210.24,
+   "end": 212.56
+  },
+  {
+   "n": 53,
+   "speaker": "Anna",
+   "en": "Im Wartezimmer war es still. Alle haben auf ihr Handy geschaut.",
+   "ar": "كانت غرفة الانتظار هادئة. كان الجميع ينظرون إلى هواتفهم.",
+   "start": 212.91,
+   "end": 217.95
+  },
+  {
+   "n": 54,
+   "speaker": "Jonas",
+   "en": "Und du?",
+   "ar": "وأنت؟",
+   "start": 218.3,
+   "end": 219.46
+  },
+  {
+   "n": 55,
+   "speaker": "Anna",
+   "en": "Ich habe die Wörter geübt. Kopf, Hals, Rücken, Bauch.",
+   "ar": "تدرّبت على الكلمات. الرأس، الحلق، الظهر، البطن.",
+   "start": 219.81,
+   "end": 226.89
+  },
+  {
+   "n": 56,
+   "speaker": "Jonas",
+   "en": "Sehr gut. Und dann?",
+   "ar": "ممتاز. ثم ماذا؟",
+   "start": 227.24,
+   "end": 229.88
+  },
+  {
+   "n": 57,
+   "speaker": "Anna",
+   "en": "Dann hat die Ärztin meinen Namen gerufen.",
+   "ar": "ثم نادت الطبيبة اسمي.",
+   "start": 230.23,
+   "end": 233.67
+  },
+  {
+   "n": 58,
+   "speaker": "Jonas",
+   "en": "Und du hast alles verstanden?",
+   "ar": "وهل فهمتِ كل شيء؟",
+   "start": 234.02,
+   "end": 236.06
+  },
+  {
+   "n": 59,
+   "speaker": "Anna",
+   "en": "Fast alles. Sie hat gefragt: Wo tut es weh?",
+   "ar": "كل شيء تقريباً. سألت: أين يؤلمك؟",
+   "start": 236.41,
+   "end": 240.77
+  },
+  {
+   "n": 60,
+   "speaker": "Jonas",
+   "en": "Und du?",
+   "ar": "وأنت؟",
+   "start": 241.12,
+   "end": 242.24
+  },
+  {
+   "n": 61,
+   "speaker": "Anna",
+   "en": "Ich habe gesagt: Hier oben, links. Seit drei Tagen.",
+   "ar": "قلت: هنا في الأعلى، على اليسار. منذ ثلاثة أيام.",
+   "start": 242.59,
+   "end": 247.07
+  },
+  {
+   "n": 62,
+   "speaker": "Jonas",
+   "en": "Und dann?",
+   "ar": "ثم ماذا؟",
+   "start": 247.42,
+   "end": 248.78
+  },
+  {
+   "n": 63,
+   "speaker": "Anna",
+   "en": "Sie hat gesagt: Sie haben zu wenig geschlafen und zu viel gearbeitet.",
+   "ar": "قالت: لقد نمتِ قليلاً جداً وعملتِ كثيراً جداً.",
+   "start": 249.13,
+   "end": 254.57
+  },
+  {
+   "n": 64,
+   "speaker": "Jonas",
+   "en": "Das stimmt doch, oder?",
+   "ar": "هذا صحيح، أليس كذلك؟",
+   "start": 254.92,
+   "end": 256.76
+  },
+  {
+   "n": 65,
+   "speaker": "Anna",
+   "en": "Ja. Ich stehe um fünf auf und arbeite bis drei. Und abends lerne ich Deutsch.",
+   "ar": "نعم. أستيقظ في الخامسة وأعمل حتى الثالثة. وفي المساء أتعلم الألمانية.",
+   "start": 257.11,
+   "end": 264.03
+  },
+  {
+   "n": 66,
+   "speaker": "Jonas",
+   "en": "Und die Kinder?",
+   "ar": "والأطفال؟",
+   "start": 264.38,
+   "end": 265.86
+  },
+  {
+   "n": 67,
+   "speaker": "Anna",
+   "en": "Die Kinder auch. Aber sie schlafen mehr als ich.",
+   "ar": "الأطفال أيضاً. لكنهم ينامون أكثر مني.",
+   "start": 266.21,
+   "end": 269.93
+  },
+  {
+   "n": 68,
+   "speaker": "Jonas",
+   "en": "Was hat die Ärztin gesagt?",
+   "ar": "وماذا قالت الطبيبة؟",
+   "start": 270.28,
+   "end": 272.44
+  },
+  {
+   "n": 69,
+   "speaker": "Anna",
+   "en": "Sie hat gesagt, dass ich mehr schlafen soll. Und weniger Kaffee trinken.",
+   "ar": "قالت إنه يجب أن أنام أكثر. وأن أشرب قهوة أقل.",
+   "start": 272.79,
+   "end": 277.95
+  },
+  {
+   "n": 70,
+   "speaker": "Jonas",
+   "en": "Wie viel Kaffee trinkst du?",
+   "ar": "كم قهوة تشربين؟",
+   "start": 278.3,
+   "end": 280.58
+  },
+  {
+   "n": 71,
+   "speaker": "Anna",
+   "en": "Vier Tassen am Tag. Manchmal fünf.",
+   "ar": "أربعة أكواب في اليوم. أحياناً خمسة.",
+   "start": 280.93,
+   "end": 284.53
+  },
+  {
+   "n": 72,
+   "speaker": "Jonas",
+   "en": "Fünf Tassen? Das ist viel.",
+   "ar": "خمسة أكواب؟ هذا كثير.",
+   "start": 284.88,
+   "end": 288.2
+  },
+  {
+   "n": 73,
+   "speaker": "Anna",
+   "en": "Sie hat gesagt: Trinken Sie nur zwei Tassen, und gehen Sie um zehn ins Bett.",
+   "ar": "قالت: اشربي كوبين فقط، ونامي في العاشرة.",
+   "start": 288.55,
+   "end": 294.23
+  },
+  {
+   "n": 74,
+   "speaker": "Jonas",
+   "en": "Um zehn ins Bett. Kannst du das?",
+   "ar": "النوم في العاشرة. هل تستطيعين؟",
+   "start": 294.58,
+   "end": 297.62
+  },
+  {
+   "n": 75,
+   "speaker": "Anna",
+   "en": "Ich versuche es. Aber es ist schwer.",
+   "ar": "سأحاول. لكنه صعب.",
+   "start": 298.62,
+   "end": 301.66
+  },
+  {
+   "n": 76,
+   "speaker": "Anna",
+   "en": "Das war der zweite Teil. Die wichtigen Sätze noch einmal.",
+   "ar": "كان هذا الجزء الثاني. الجمل المهمة مرة أخرى.",
+   "start": 302.01,
+   "end": 306.25
+  },
+  {
+   "n": 77,
+   "speaker": "Anna",
+   "en": "Ich habe eine Stunde gewartet.",
+   "ar": "انتظرت ساعة.",
+   "start": 306.6,
+   "end": 309.36
+  },
+  {
+   "n": 78,
+   "speaker": "Anna",
+   "en": "Im Wartezimmer war es still.",
+   "ar": "كانت غرفة الانتظار هادئة.",
+   "start": 309.71,
+   "end": 311.99
+  },
+  {
+   "n": 79,
+   "speaker": "Anna",
+   "en": "Die Ärztin hat meinen Namen gerufen.",
+   "ar": "نادت الطبيبة اسمي.",
+   "start": 312.34,
+   "end": 315.38
+  },
+  {
+   "n": 80,
+   "speaker": "Anna",
+   "en": "Wo tut es weh? Hier oben, links.",
+   "ar": "أين يؤلمك؟ هنا في الأعلى، على اليسار.",
+   "start": 315.73,
+   "end": 319.17
+  },
+  {
+   "n": 81,
+   "speaker": "Anna",
+   "en": "Sie hat gesagt, dass ich mehr schlafen soll.",
+   "ar": "قالت إنه يجب أن أنام أكثر.",
+   "start": 319.52,
+   "end": 322.92
+  },
+  {
+   "n": 82,
+   "speaker": "Anna",
+   "en": "Der Imperativ mit «Sie»: Trinken Sie nur zwei Tassen.",
+   "ar": "صيغة الأمر مع «Sie»: اشربي كوبين فقط.",
+   "start": 323.27,
+   "end": 327.71
+  },
+  {
+   "n": 83,
+   "speaker": "Anna",
+   "en": "Der Imperativ mit «Sie»: Gehen Sie um zehn ins Bett.",
+   "ar": "صيغة الأمر مع «Sie»: نامي في العاشرة.",
+   "start": 328.06,
+   "end": 332.74
+  },
+  {
+   "n": 84,
+   "speaker": "Anna",
+   "en": "Der Imperativ mit «Sie»: Nehmen Sie diese Tabletten.",
+   "ar": "صيغة الأمر مع «Sie»: خذي هذه الأقراص.",
+   "start": 333.09,
+   "end": 338.41
+  },
+  {
+   "n": 85,
+   "speaker": "Anna",
+   "en": "Vier Tassen Kaffee sind zu viel.",
+   "ar": "أربعة أكواب قهوة كثيرة جداً.",
+   "start": 339.41,
+   "end": 342.33
+  },
+  {
+   "n": 86,
+   "speaker": "Jonas",
+   "en": "Hat die Ärztin dir etwas gegeben?",
+   "ar": "هل أعطتك الطبيبة شيئاً؟",
+   "start": 342.68,
+   "end": 345.08
+  },
+  {
+   "n": 87,
+   "speaker": "Anna",
+   "en": "Ja, ein Rezept. Ich muss in die Apotheke gehen.",
+   "ar": "نعم، وصفة طبية. يجب أن أذهب إلى الصيدلية.",
+   "start": 345.43,
+   "end": 349.19
+  },
+  {
+   "n": 88,
+   "speaker": "Jonas",
+   "en": "In die Apotheke? Du arbeitest doch in einer Apotheke.",
+   "ar": "إلى الصيدلية؟ أنت تعملين في صيدلية.",
+   "start": 349.54,
+   "end": 353.74
+  },
+  {
+   "n": 89,
+   "speaker": "Anna",
+   "en": "Ich arbeite dort. Aber ich kann nicht in meiner Apotheke kaufen.",
+   "ar": "أعمل هناك. لكنني لا أستطيع الشراء من صيدليتي.",
+   "start": 354.09,
+   "end": 358.69
+  },
+  {
+   "n": 90,
+   "speaker": "Jonas",
+   "en": "Warum nicht?",
+   "ar": "ولماذا لا؟",
+   "start": 359.04,
+   "end": 360.44
+  },
+  {
+   "n": 91,
+   "speaker": "Anna",
+   "en": "Meine Kollegen würden lachen. Ich gehe in eine andere.",
+   "ar": "سيضحك زملائي. سأذهب إلى أخرى.",
+   "start": 360.79,
+   "end": 365.11
+  },
+  {
+   "n": 92,
+   "speaker": "Jonas",
+   "en": "Das verstehe ich. Und was ist auf dem Rezept?",
+   "ar": "أفهم ذلك. وماذا في الوصفة؟",
+   "start": 365.46,
+   "end": 369.74
+  },
+  {
+   "n": 93,
+   "speaker": "Anna",
+   "en": "Tabletten. Zweimal am Tag, nach dem Essen.",
+   "ar": "أقراص. مرتين في اليوم، بعد الأكل.",
+   "start": 370.09,
+   "end": 374.09
+  },
+  {
+   "n": 94,
+   "speaker": "Jonas",
+   "en": "Zweimal am Tag. Und wie lange?",
+   "ar": "مرتين في اليوم. ولكم من الوقت؟",
+   "start": 374.44,
+   "end": 377.64
+  },
+  {
+   "n": 95,
+   "speaker": "Anna",
+   "en": "Fünf Tage. Dann muss ich wieder zur Ärztin.",
+   "ar": "خمسة أيام. ثم يجب أن أعود إلى الطبيبة.",
+   "start": 377.99,
+   "end": 381.83
+  },
+  {
+   "n": 96,
+   "speaker": "Jonas",
+   "en": "Und die Tabletten helfen?",
+   "ar": "وهل تساعد الأقراص؟",
+   "start": 382.18,
+   "end": 384.3
+  },
+  {
+   "n": 97,
+   "speaker": "Anna",
+   "en": "Ich hoffe es. Ich nehme sie seit heute Morgen.",
+   "ar": "آمل ذلك. أتناولها منذ هذا الصباح.",
+   "start": 384.65,
+   "end": 387.93
+  },
+  {
+   "n": 98,
+   "speaker": "Jonas",
+   "en": "Und der Kaffee?",
+   "ar": "والقهوة؟",
+   "start": 388.28,
+   "end": 389.68
+  },
+  {
+   "n": 99,
+   "speaker": "Anna",
+   "en": "Nur zwei Tassen. Heute habe ich eine getrunken.",
+   "ar": "كوبان فقط. اليوم شربت كوباً واحداً.",
+   "start": 390.03,
+   "end": 394.27
+  },
+  {
+   "n": 100,
+   "speaker": "Jonas",
+   "en": "Sehr gut! Und gestern?",
+   "ar": "ممتاز! وأمس؟",
+   "start": 394.62,
+   "end": 397.06
+  },
+  {
+   "n": 101,
+   "speaker": "Anna",
+   "en": "Gestern waren es vier. Aber heute ist heute.",
+   "ar": "أمس كانت أربعة. لكن اليوم هو اليوم.",
+   "start": 397.41,
+   "end": 401.49
+  },
+  {
+   "n": 102,
+   "speaker": "Jonas",
+   "en": "So funktioniert das nicht.",
+   "ar": "الأمر لا يعمل هكذا.",
+   "start": 401.84,
+   "end": 403.92
+  },
+  {
+   "n": 103,
+   "speaker": "Anna",
+   "en": "Ich weiß. Ich lerne es.",
+   "ar": "أعرف. أنا أتعلمه.",
+   "start": 404.27,
+   "end": 406.63
+  },
+  {
+   "n": 104,
+   "speaker": "Jonas",
+   "en": "Und die Arbeit? Kannst du langsamer machen?",
+   "ar": "والعمل؟ هل تستطيعين أن تخففي السرعة؟",
+   "start": 406.98,
+   "end": 410.18
+  },
+  {
+   "n": 105,
+   "speaker": "Anna",
+   "en": "Ich habe mit meiner Chefin gesprochen. Sie hat gesagt, dass ich am Mittwoch frei bekomme.",
+   "ar": "تحدثت مع مديرتي. قالت إنني سأحصل على يوم الأربعاء عطلة.",
+   "start": 410.53,
+   "end": 416.13
+  },
+  {
+   "n": 106,
+   "speaker": "Jonas",
+   "en": "Ein Tag frei. Das hilft.",
+   "ar": "يوم عطلة. هذا يساعد.",
+   "start": 416.48,
+   "end": 418.96
+  },
+  {
+   "n": 107,
+   "speaker": "Anna",
+   "en": "Am Mittwoch schlafe ich bis neun.",
+   "ar": "يوم الأربعاء سأنام حتى التاسعة.",
+   "start": 419.31,
+   "end": 422.31
+  },
+  {
+   "n": 108,
+   "speaker": "Jonas",
+   "en": "Bis neun? Das ist fast ein halber Tag.",
+   "ar": "حتى التاسعة؟ هذا تقريباً نصف يوم.",
+   "start": 422.66,
+   "end": 426.34
+  },
+  {
+   "n": 109,
+   "speaker": "Anna",
+   "en": "Ich weiß. Ich freue mich darauf.",
+   "ar": "أعرف. أنا أتطلع إلى ذلك.",
+   "start": 426.69,
+   "end": 429.57
+  },
+  {
+   "n": 110,
+   "speaker": "Jonas",
+   "en": "Und ich mache am Mittwoch Frühstück.",
+   "ar": "وسأعدّ الفطور يوم الأربعاء.",
+   "start": 429.92,
+   "end": 432.56
+  },
+  {
+   "n": 111,
+   "speaker": "Anna",
+   "en": "Wirklich? Mit Eiern?",
+   "ar": "حقاً؟ مع بيض؟",
+   "start": 432.91,
+   "end": 434.91
+  },
+  {
+   "n": 112,
+   "speaker": "Jonas",
+   "en": "Mit Eiern und Tee. Kein Kaffee.",
+   "ar": "مع بيض وشاي. بدون قهوة.",
+   "start": 435.26,
+   "end": 438.54
+  },
+  {
+   "n": 113,
+   "speaker": "Anna",
+   "en": "Kein Kaffee. Einverstanden.",
+   "ar": "بدون قهوة. موافقة.",
+   "start": 439.54,
+   "end": 442.02
+  },
+  {
+   "n": 114,
+   "speaker": "Anna",
+   "en": "Das war der dritte Teil. Die wichtigen Sätze noch einmal.",
+   "ar": "كان هذا الجزء الثالث. الجمل المهمة مرة أخرى.",
+   "start": 442.37,
+   "end": 446.09
+  },
+  {
+   "n": 115,
+   "speaker": "Anna",
+   "en": "Ich muss in die Apotheke gehen.",
+   "ar": "يجب أن أذهب إلى الصيدلية.",
+   "start": 446.44,
+   "end": 449.08
+  },
+  {
+   "n": 116,
+   "speaker": "Anna",
+   "en": "Zweimal am Tag, nach dem Essen.",
+   "ar": "مرتين في اليوم، بعد الأكل.",
+   "start": 449.43,
+   "end": 452.51
+  },
+  {
+   "n": 117,
+   "speaker": "Anna",
+   "en": "Fünf Tage, dann muss ich wieder zur Ärztin.",
+   "ar": "خمسة أيام، ثم يجب أن أعود إلى الطبيبة.",
+   "start": 452.86,
+   "end": 456.18
+  },
+  {
+   "n": 118,
+   "speaker": "Anna",
+   "en": "Ich nehme sie seit heute Morgen.",
+   "ar": "أتناولها منذ هذا الصباح.",
+   "start": 456.53,
+   "end": 458.69
+  },
+  {
+   "n": 119,
+   "speaker": "Anna",
+   "en": "Ich habe am Mittwoch frei.",
+   "ar": "لديّ عطلة يوم الأربعاء.",
+   "start": 459.04,
+   "end": 461.28
+  },
+  {
+   "n": 120,
+   "speaker": "Anna",
+   "en": "«Zur Ärztin» heißt: zu der Ärztin. «Zum Arzt» heißt: zu dem Arzt.",
+   "ar": "«إلى الطبيبة» تعني: إلى عند الطبيبة. و«إلى الطبيب» تعني: إلى عند الطبيب.",
+   "start": 461.63,
+   "end": 469.55
+  },
+  {
+   "n": 121,
+   "speaker": "Anna",
+   "en": "«In die Apotheke» ist eine Bewegung, «in der Apotheke» ist ein Ort.",
+   "ar": "«إلى الصيدلية» حركة، و«في الصيدلية» مكان.",
+   "start": 469.9,
+   "end": 475.94
+  },
+  {
+   "n": 122,
+   "speaker": "Anna",
+   "en": "«Nach dem Essen» steht mit dem Dativ.",
+   "ar": "«بعد الأكل» يأتي مع حالة الجر.",
+   "start": 476.29,
+   "end": 479.57
+  },
+  {
+   "n": 123,
+   "speaker": "Anna",
+   "en": "Ich freue mich darauf.",
+   "ar": "أنا أتطلع إلى ذلك.",
+   "start": 480.57,
+   "end": 482.45
+  },
+  {
+   "n": 124,
+   "speaker": "Anna",
+   "en": "Jetzt eine kurze Übung zum Hören. Zuerst langsam.",
+   "ar": "الآن تمرين قصير على الاستماع. أولاً ببطء.",
+   "start": 482.8,
+   "end": 487.68
+  },
+  {
+   "n": 125,
+   "speaker": "Jonas",
+   "en": "Warst du beim Arzt?",
+   "ar": "هل ذهبتِ إلى الطبيب؟",
+   "start": 488.03,
+   "end": 489.67
+  },
+  {
+   "n": 126,
+   "speaker": "Anna",
+   "en": "Ja. Ich habe eine Stunde gewartet, aber die Ärztin war nett.",
+   "ar": "نعم. انتظرت ساعة، لكن الطبيبة كانت لطيفة.",
+   "start": 490.02,
+   "end": 494.34
+  },
+  {
+   "n": 127,
+   "speaker": "Jonas",
+   "en": "Was hat sie gesagt?",
+   "ar": "وماذا قالت؟",
+   "start": 494.69,
+   "end": 496.37
+  },
+  {
+   "n": 128,
+   "speaker": "Anna",
+   "en": "Mehr schlafen, weniger Kaffee, und Tabletten für fünf Tage.",
+   "ar": "أنام أكثر، وأشرب قهوة أقل، وأتناول أقراصاً خمسة أيام.",
+   "start": 496.72,
+   "end": 502.4
+  },
+  {
+   "n": 129,
+   "speaker": "Jonas",
+   "en": "Und wann hast du frei?",
+   "ar": "ومتى لديك عطلة؟",
+   "start": 502.75,
+   "end": 504.63
+  },
+  {
+   "n": 130,
+   "speaker": "Anna",
+   "en": "Am Mittwoch. Ich schlafe bis neun.",
+   "ar": "يوم الأربعاء. سأنام حتى التاسعة.",
+   "start": 505.63,
+   "end": 508.51
+  },
+  {
+   "n": 131,
+   "speaker": "Anna",
+   "en": "Und jetzt noch einmal, etwas schneller.",
+   "ar": "والآن مرة أخرى، أسرع قليلاً.",
+   "start": 508.86,
+   "end": 511.5
+  },
+  {
+   "n": 132,
+   "speaker": "Jonas",
+   "en": "Warst du beim Arzt?",
+   "ar": "هل ذهبتِ إلى الطبيب؟",
+   "start": 511.85,
+   "end": 513.69
+  },
+  {
+   "n": 133,
+   "speaker": "Anna",
+   "en": "Ja. Ich habe eine Stunde gewartet, aber die Ärztin war nett.",
+   "ar": "نعم. انتظرت ساعة، لكن الطبيبة كانت لطيفة.",
+   "start": 514.04,
+   "end": 518.6
+  },
+  {
+   "n": 134,
+   "speaker": "Jonas",
+   "en": "Was hat sie gesagt?",
+   "ar": "وماذا قالت؟",
+   "start": 518.95,
+   "end": 520.59
+  },
+  {
+   "n": 135,
+   "speaker": "Anna",
+   "en": "Mehr schlafen, weniger Kaffee, und Tabletten für fünf Tage.",
+   "ar": "أنام أكثر، وأشرب قهوة أقل، وأتناول أقراصاً خمسة أيام.",
+   "start": 520.94,
+   "end": 526.14
+  },
+  {
+   "n": 136,
+   "speaker": "Jonas",
+   "en": "Und wann hast du frei?",
+   "ar": "ومتى لديك عطلة؟",
+   "start": 526.49,
+   "end": 528.61
+  },
+  {
+   "n": 137,
+   "speaker": "Anna",
+   "en": "Am Mittwoch. Ich schlafe bis neun.",
+   "ar": "يوم الأربعاء. سأنام حتى التاسعة.",
+   "start": 529.61,
+   "end": 532.85
+  },
+  {
+   "n": 138,
+   "speaker": "Anna",
+   "en": "Schnelle Wiederholung. Vier Fragen zur Geschichte, und ihr antwortet laut.",
+   "ar": "تكرار سريع. أربعة أسئلة عن القصة، وأنتم تجيبون بصوت عالٍ.",
+   "start": 533.2,
+   "end": 538.84
+  },
+  {
+   "n": 139,
+   "speaker": "Anna",
+   "en": "Was hat Anna seit drei Tagen? Ihre Runde.",
+   "ar": "ماذا لديها منذ ثلاثة أيام؟ دوركم.",
+   "start": 539.19,
+   "end": 543.11
+  },
+  {
+   "n": 140,
+   "speaker": "Anna",
+   "en": "Kopfschmerzen.",
+   "ar": "صداع.",
+   "start": 548.79,
+   "end": 550.47
+  },
+  {
+   "n": 141,
+   "speaker": "Anna",
+   "en": "Wie lange hat sie gewartet? Ihre Runde.",
+   "ar": "كم انتظرت؟ دوركم.",
+   "start": 550.82,
+   "end": 554.14
+  },
+  {
+   "n": 142,
+   "speaker": "Anna",
+   "en": "Eine Stunde.",
+   "ar": "ساعة.",
+   "start": 559.82,
+   "end": 561.5
+  },
+  {
+   "n": 143,
+   "speaker": "Anna",
+   "en": "Wie viel Kaffee soll sie trinken? Ihre Runde.",
+   "ar": "كم قهوة يجب أن تشرب؟ دوركم.",
+   "start": 561.85,
+   "end": 565.69
+  },
+  {
+   "n": 144,
+   "speaker": "Anna",
+   "en": "Zwei Tassen am Tag.",
+   "ar": "كوبان في اليوم.",
+   "start": 571.37,
+   "end": 573.65
+  },
+  {
+   "n": 145,
+   "speaker": "Anna",
+   "en": "Wann hat sie frei? Ihre Runde.",
+   "ar": "متى لديها عطلة؟ دوركم.",
+   "start": 574.0,
+   "end": 576.8
+  },
+  {
+   "n": 146,
+   "speaker": "Anna",
+   "en": "Am Mittwoch.",
+   "ar": "يوم الأربعاء.",
+   "start": 577.8,
+   "end": 579.12
+  },
+  {
+   "n": 147,
+   "speaker": "Anna",
+   "en": "Ein letzter Punkt: der Imperativ mit «Sie». Hört die Beispiele.",
+   "ar": "نقطة أخيرة: صيغة الأمر مع «Sie». استمعوا إلى الأمثلة.",
+   "start": 579.47,
+   "end": 584.31
+  },
+  {
+   "n": 148,
+   "speaker": "Anna",
+   "en": "Trinken Sie nur zwei Tassen.",
+   "ar": "اشربي كوبين فقط.",
+   "start": 584.66,
+   "end": 587.1
+  },
+  {
+   "n": 149,
+   "speaker": "Anna",
+   "en": "Gehen Sie um zehn ins Bett.",
+   "ar": "نامي في العاشرة.",
+   "start": 587.45,
+   "end": 590.05
+  },
+  {
+   "n": 150,
+   "speaker": "Anna",
+   "en": "Nehmen Sie diese Tabletten zweimal am Tag.",
+   "ar": "خذي هذه الأقراص مرتين في اليوم.",
+   "start": 590.4,
+   "end": 594.08
+  },
+  {
+   "n": 151,
+   "speaker": "Anna",
+   "en": "Kommen Sie morgen um neun.",
+   "ar": "تعالي غداً في التاسعة.",
+   "start": 594.43,
+   "end": 596.51
+  },
+  {
+   "n": 152,
+   "speaker": "Anna",
+   "en": "Der Imperativ mit «Sie»: Verb zuerst, dann «Sie».",
+   "ar": "صيغة الأمر مع «Sie»: الفعل أولاً، ثم «Sie».",
+   "start": 596.86,
+   "end": 602.5
+  },
+  {
+   "n": 153,
+   "speaker": "Anna",
+   "en": "Achtung: Der Imperativ mit «Sie» hat kein «du» und kein «e».",
+   "ar": "انتبهوا: صيغة الأمر مع «Sie» لا تستخدم «du» ولا حرف النهاية.",
+   "start": 603.5,
+   "end": 609.06
+  },
+  {
+   "n": 154,
+   "speaker": "Anna",
+   "en": "Acht Sätze zum Schluss. Sprecht nach, ohne zu lesen.",
+   "ar": "ثماني جمل في الختام. كرّروا دون أن تقرؤوا.",
+   "start": 609.41,
+   "end": 613.61
+  },
+  {
+   "n": 155,
+   "speaker": "Anna",
+   "en": "Ich habe seit drei Tagen Kopfschmerzen.",
+   "ar": "لديّ صداع منذ ثلاثة أيام.",
+   "start": 613.96,
+   "end": 616.88
+  },
+  {
+   "n": 156,
+   "speaker": "Anna",
+   "en": "Ich möchte einen Termin beim Arzt.",
+   "ar": "أريد موعداً عند الطبيب.",
+   "start": 617.23,
+   "end": 620.15
+  },
+  {
+   "n": 157,
+   "speaker": "Anna",
+   "en": "Was fehlt Ihnen denn?",
+   "ar": "ما الذي يشكو منه؟",
+   "start": 620.5,
+   "end": 622.5
+  },
+  {
+   "n": 158,
+   "speaker": "Anna",
+   "en": "Wo tut es weh? Hier oben, links.",
+   "ar": "أين يؤلمك؟ هنا في الأعلى، على اليسار.",
+   "start": 622.85,
+   "end": 627.09
+  },
+  {
+   "n": 159,
+   "speaker": "Anna",
+   "en": "Ich habe eine Stunde gewartet.",
+   "ar": "انتظرت ساعة.",
+   "start": 627.44,
+   "end": 630.32
+  },
+  {
+   "n": 160,
+   "speaker": "Anna",
+   "en": "Sie hat gesagt, dass ich mehr schlafen soll.",
+   "ar": "قالت إنه يجب أن أنام أكثر.",
+   "start": 630.67,
+   "end": 633.83
+  },
+  {
+   "n": 161,
+   "speaker": "Anna",
+   "en": "Nehmen Sie die Tabletten zweimal am Tag.",
+   "ar": "خذي الأقراص مرتين في اليوم.",
+   "start": 634.18,
+   "end": 637.62
+  },
+  {
+   "n": 162,
+   "speaker": "Anna",
+   "en": "Am Mittwoch habe ich frei.",
+   "ar": "يوم الأربعاء لديّ عطلة.",
+   "start": 638.62,
+   "end": 641.18
+  },
+  {
+   "n": 163,
+   "speaker": "Anna",
+   "en": "Letzte Übung: sechs Sätze über Gesundheit.",
+   "ar": "التمرين الأخير: ست جمل عن الصحة.",
+   "start": 641.53,
+   "end": 645.45
+  },
+  {
+   "n": 164,
+   "speaker": "Anna",
+   "en": "Ich schlafe sieben Stunden pro Nacht.",
+   "ar": "أنام سبع ساعات في الليلة.",
+   "start": 645.8,
+   "end": 649.24
+  },
+  {
+   "n": 165,
+   "speaker": "Anna",
+   "en": "Manchmal habe ich Rückenschmerzen.",
+   "ar": "أحياناً أشعر بألم في الظهر.",
+   "start": 649.59,
+   "end": 652.59
+  },
+  {
+   "n": 166,
+   "speaker": "Anna",
+   "en": "Ich trinke zu viel Kaffee.",
+   "ar": "أشرب قهوة أكثر من اللازم.",
+   "start": 652.94,
+   "end": 655.3
+  },
+  {
+   "n": 167,
+   "speaker": "Anna",
+   "en": "Am Wochenende gehe ich spazieren.",
+   "ar": "في نهاية الأسبوع أتمشى.",
+   "start": 655.65,
+   "end": 658.73
+  },
+  {
+   "n": 168,
+   "speaker": "Anna",
+   "en": "Beim Arzt muss ich oft lange warten.",
+   "ar": "عند الطبيب يجب أن أنتظر طويلاً غالباً.",
+   "start": 659.08,
+   "end": 662.44
+  },
+  {
+   "n": 169,
+   "speaker": "Anna",
+   "en": "Gesundheit ist wichtiger als Arbeit.",
+   "ar": "الصحة أهم من العمل.",
+   "start": 663.44,
+   "end": 666.68
+  },
+  {
+   "n": 170,
+   "speaker": "Anna",
+   "en": "Jetzt ist Zeit für die Wiederholung. Zehn wichtige Sätze.",
+   "ar": "الآن وقت التكرار. عشر جمل مهمة.",
+   "start": 667.03,
+   "end": 671.79
+  },
+  {
+   "n": 171,
+   "speaker": "Anna",
+   "en": "Ich sage jeden Satz zweimal. Beim zweiten Mal sprecht ihr mit.",
+   "ar": "أقول كل جملة مرتين. في المرة الثانية تكرّرون معي.",
+   "start": 672.14,
+   "end": 677.02
+  },
+  {
+   "n": 172,
+   "speaker": "Anna",
+   "en": "Nummer eins. Ich habe Kopfschmerzen.",
+   "ar": "الجملة الأولى: لديّ صداع.",
+   "start": 677.37,
+   "end": 680.73
+  },
+  {
+   "n": 173,
+   "speaker": "Anna",
+   "en": "Noch einmal: Ich habe Kopfschmerzen. Ihre Runde.",
+   "ar": "ومرة أخرى: لديّ صداع. دوركم.",
+   "start": 681.08,
+   "end": 685.68
+  },
+  {
+   "n": 174,
+   "speaker": "Anna",
+   "en": "Nummer zwei. Ich möchte einen Termin beim Arzt.",
+   "ar": "الجملة الثانية: أريد موعداً عند الطبيب.",
+   "start": 691.36,
+   "end": 695.8
+  },
+  {
+   "n": 175,
+   "speaker": "Anna",
+   "en": "Noch einmal: Ich möchte einen Termin beim Arzt. Ihre Runde.",
+   "ar": "ومرة أخرى: أريد موعداً عند الطبيب. دوركم.",
+   "start": 696.15,
+   "end": 701.63
+  },
+  {
+   "n": 176,
+   "speaker": "Anna",
+   "en": "Nummer drei. Was fehlt Ihnen denn?",
+   "ar": "الجملة الثالثة: ما الذي يشكو منه؟",
+   "start": 707.31,
+   "end": 710.55
+  },
+  {
+   "n": 177,
+   "speaker": "Anna",
+   "en": "Noch einmal: Was fehlt Ihnen denn? Ihre Runde.",
+   "ar": "ومرة أخرى: ما الذي يشكو منه؟ دوركم.",
+   "start": 710.9,
+   "end": 715.58
+  },
+  {
+   "n": 178,
+   "speaker": "Anna",
+   "en": "Nummer vier. Seit wann haben Sie das?",
+   "ar": "الجملة الرابعة: منذ متى لديكم هذا؟",
+   "start": 721.26,
+   "end": 724.78
+  },
+  {
+   "n": 179,
+   "speaker": "Anna",
+   "en": "Noch einmal: Seit wann haben Sie das? Ihre Runde.",
+   "ar": "ومرة أخرى: منذ متى لديكم هذا؟ دوركم.",
+   "start": 725.13,
+   "end": 729.37
+  },
+  {
+   "n": 180,
+   "speaker": "Anna",
+   "en": "Nummer fünf. Ich habe eine Stunde gewartet.",
+   "ar": "الجملة الخامسة: انتظرت ساعة.",
+   "start": 735.05,
+   "end": 739.33
+  },
+  {
+   "n": 181,
+   "speaker": "Anna",
+   "en": "Noch einmal: Ich habe eine Stunde gewartet. Ihre Runde.",
+   "ar": "ومرة أخرى: انتظرت ساعة. دوركم.",
+   "start": 739.68,
+   "end": 745.28
+  },
+  {
+   "n": 182,
+   "speaker": "Anna",
+   "en": "Nummer sechs. Trinken Sie nur zwei Tassen Kaffee.",
+   "ar": "الجملة السادسة: اشربي كوبين فقط من القهوة.",
+   "start": 750.96,
+   "end": 755.2
+  },
+  {
+   "n": 183,
+   "speaker": "Anna",
+   "en": "Noch einmal: Trinken Sie nur zwei Tassen Kaffee. Ihre Runde.",
+   "ar": "ومرة أخرى: اشربي كوبين فقط من القهوة. دوركم.",
+   "start": 755.55,
+   "end": 760.79
+  },
+  {
+   "n": 184,
+   "speaker": "Anna",
+   "en": "Nummer sieben. Nehmen Sie die Tabletten nach dem Essen.",
+   "ar": "الجملة السابعة: خذي الأقراص بعد الأكل.",
+   "start": 766.47,
+   "end": 771.19
+  },
+  {
+   "n": 185,
+   "speaker": "Anna",
+   "en": "Noch einmal: Nehmen Sie die Tabletten nach dem Essen. Ihre Runde.",
+   "ar": "ومرة أخرى: خذي الأقراص بعد الأكل. دوركم.",
+   "start": 771.54,
+   "end": 777.54
+  },
+  {
+   "n": 186,
+   "speaker": "Anna",
+   "en": "Nummer acht. Ich muss in die Apotheke gehen.",
+   "ar": "الجملة الثامنة: يجب أن أذهب إلى الصيدلية.",
+   "start": 783.22,
+   "end": 786.94
+  },
+  {
+   "n": 187,
+   "speaker": "Anna",
+   "en": "Noch einmal: Ich muss in die Apotheke gehen. Ihre Runde.",
+   "ar": "ومرة أخرى: يجب أن أذهب إلى الصيدلية. دوركم.",
+   "start": 787.29,
+   "end": 792.57
+  },
+  {
+   "n": 188,
+   "speaker": "Anna",
+   "en": "Nummer neun. Am Mittwoch habe ich frei.",
+   "ar": "الجملة التاسعة: يوم الأربعاء لديّ عطلة.",
+   "start": 798.25,
+   "end": 802.01
+  },
+  {
+   "n": 189,
+   "speaker": "Anna",
+   "en": "Noch einmal: Am Mittwoch habe ich frei. Ihre Runde.",
+   "ar": "ومرة أخرى: يوم الأربعاء لديّ عطلة. دوركم.",
+   "start": 802.36,
+   "end": 807.12
+  },
+  {
+   "n": 190,
+   "speaker": "Anna",
+   "en": "Nummer zehn. Gesundheit ist wichtiger als Arbeit.",
+   "ar": "الجملة العاشرة: الصحة أهم من العمل.",
+   "start": 812.8,
+   "end": 816.92
+  },
+  {
+   "n": 191,
+   "speaker": "Anna",
+   "en": "Noch einmal: Gesundheit ist wichtiger als Arbeit. Ihre Runde.",
+   "ar": "ومرة أخرى: الصحة أهم من العمل. دوركم.",
+   "start": 817.92,
+   "end": 823.88
+  },
+  {
+   "n": 192,
+   "speaker": "Anna",
+   "en": "Das sind eure Hausaufgaben für heute.",
+   "ar": "هذه واجباتكم لليوم.",
+   "start": 829.56,
+   "end": 832.32
+  },
+  {
+   "n": 193,
+   "speaker": "Anna",
+   "en": "Aufgabe eins: schreibt fünf Sätze über eure Gesundheit.",
+   "ar": "المهمة الأولى: اكتبوا خمس جمل عن صحتكم.",
+   "start": 832.67,
+   "end": 837.71
+  },
+  {
+   "n": 194,
+   "speaker": "Anna",
+   "en": "Aufgabe zwei: übt den Anruf beim Arzt laut.",
+   "ar": "المهمة الثانية: تدرّبوا على الاتصال بالطبيب بصوت عالٍ.",
+   "start": 838.06,
+   "end": 842.78
+  },
+  {
+   "n": 195,
+   "speaker": "Anna",
+   "en": "Aufgabe drei: schreibt drei Sätze mit «seit».",
+   "ar": "المهمة الثالثة: اكتبوا ثلاث جمل باستخدام «seit».",
+   "start": 843.13,
+   "end": 848.33
+  },
+  {
+   "n": 196,
+   "speaker": "Anna",
+   "en": "Aufgabe vier: hört diese Folge noch einmal, ohne den Text zu lesen.",
+   "ar": "المهمة الرابعة: استمعوا إلى هذه الحلقة مرة أخرى دون أن تقرؤوا النص.",
+   "start": 848.68,
+   "end": 854.56
+  },
+  {
+   "n": 197,
+   "speaker": "Anna",
+   "en": "Sprecht eure Sätze heute dreimal laut. Laut ist wichtig.",
+   "ar": "قولوا جملكم بصوت عالٍ ثلاث مرات اليوم. الصوت العالي مهم.",
+   "start": 854.91,
+   "end": 859.55
+  },
+  {
+   "n": 198,
+   "speaker": "Anna",
+   "en": "Wenn einige Teile schwierig waren, hört die Folge morgen noch einmal.",
+   "ar": "إذا كانت بعض الأجزاء صعبة، فاستمعوا إلى الحلقة غداً مرة أخرى.",
+   "start": 859.9,
+   "end": 865.06
+  },
+  {
+   "n": 199,
+   "speaker": "Anna",
+   "en": "In der nächsten Folge fährt Anna mit dem Zug zu ihrer Schwester, und der Zug hat Verspätung.",
+   "ar": "في الحلقة القادمة تسافر آنا بالقطار إلى أختها، ويتأخر القطار.",
+   "start": 865.41,
+   "end": 871.89
+  },
+  {
+   "n": 200,
+   "speaker": "Anna",
+   "en": "Dieser Podcast ist Teil eurer Reise mit euren täglichen Videos.",
+   "ar": "هذا البودكاست جزء من رحلتكم مع فيديوهاتكم اليومية.",
+   "start": 872.24,
+   "end": 877.72
+  },
+  {
+   "n": 201,
+   "speaker": "Anna",
+   "en": "Seht euer Video jeden Tag, lernt eure Sätze und sprecht laut.",
+   "ar": "شاهدوا فيديوهاتكم كل يوم، وتعلّموا جملكم، وتحدثوا بصوت عالٍ.",
+   "start": 878.07,
+   "end": 884.07
+  },
+  {
+   "n": 202,
+   "speaker": "Anna",
+   "en": "Stück für Stück, Tag für Tag werdet ihr Deutsch sprechen.",
+   "ar": "قطعة بعد قطعة، ويوماً بعد يوم، ستتحدثون الألمانية.",
+   "start": 884.42,
+   "end": 889.18
+  },
+  {
+   "n": 203,
+   "speaker": "Anna",
+   "en": "Danke, dass ihr «Deutsch Einfach» gehört habt, Niveau A2.",
+   "ar": "شكراً لاستماعكم إلى «دويتش أينفاخ»، المستوى المبتدئ الثاني.",
+   "start": 889.53,
+   "end": 894.21
+  },
+  {
+   "n": 204,
+   "speaker": "Anna",
+   "en": "Weiter üben, weiter lächeln, bis bald.",
+   "ar": "واصلوا التمرين، وواصلوا الابتسام، إلى اللقاء قريباً.",
+   "start": 894.56,
+   "end": 898.08
+  },
+  {
+   "n": 205,
+   "speaker": "Anna",
+   "en": "Ein letztes Mal unser Motto: hören, wiederholen, behalten.",
+   "ar": "وللمرة الأخيرة شعارنا: استمعوا، وكرّروا، واحفظوا.",
+   "start": 898.43,
+   "end": 903.79
+  },
+  {
+   "n": 206,
+   "speaker": "Anna",
+   "en": "Hören. Wiederholen. Behalten.",
+   "ar": "استمعوا. كرّروا. احفظوا.",
+   "start": 904.14,
+   "end": 907.94
+  },
+  {
+   "n": 207,
+   "speaker": "Anna",
+   "en": "Bis zur nächsten Folge bei «Deutsch Einfach».",
+   "ar": "إلى الحلقة القادمة في «دويتش أينفاخ».",
+   "start": 908.29,
+   "end": 911.45
+  }
+ ],
+ "lineAudio": {
+  "base": "https://raw.githubusercontent.com/ahmedelzeaky85/german-podcasts-a2/main/ep05/lines/",
+  "ext": "mp3",
+  "count": 207,
+  "ver": "5bf913d3",
+  "prefix": "de-a2-ep05"
+ }
+}
