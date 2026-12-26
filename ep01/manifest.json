@@ -1,0 +1,41 @@
+{
+ "id": "de-a2-ep01",
+ "order": 1,
+ "level": "A2",
+ "language": "de",
+ "titleEn": "Der erste Tag im neuen Job",
+ "titleAr": "أول يوم في العمل الجديد",
+ "durationSeconds": 930.19,
+ "renditions": {
+  "720p": {
+   "file": "720.mp4",
+   "bytes": 22346494,
+   "sha256": "1ad24e15fe245af74d3bd3c78d4b19cc02392200a8a7d86d21fc4fd6eaad064b"
+  },
+  "480p": {
+   "file": "480.mp4",
+   "bytes": 15521816,
+   "sha256": "5555abc4b3a7deccae6cfd06f3e38cbebc126e0be3666658b8aa4ad903e5ffbd"
+  },
+  "240p": {
+   "file": "240.mp4",
+   "bytes": 12529666,
+   "sha256": "78f41d0630506f9ce890c04d7345f84b24c07366dc1ce08173187b2fe542d946"
+  }
+ },
+ "width": 720,
+ "height": 1280,
+ "fps": 15,
+ "lines": 205,
+ "lineAudio": {
+  "base": "https://raw.githubusercontent.com/ahmedelzeaky85/german-podcasts-a2/main/ep01/lines/",
+  "ext": "mp3",
+  "count": 205,
+  "ver": "6b0aab51",
+  "prefix": "de-a2-ep01"
+ },
+ "arVtt": "ep01.ar.vtt",
+ "arVttBytes": 20020,
+ "arVttSha256": "845dd2689127f640df2d1685db346f8c153e47ae7037dd9a63e643c5b58897d7",
+ "arabicLatinLines": []
+}
