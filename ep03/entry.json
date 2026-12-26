@@ -1,0 +1,1690 @@
+{
+ "id": "de-a2-ep03",
+ "kind": "podcast",
+ "level": "A2",
+ "order": 3,
+ "titleEn": "Die Wohnungssuche",
+ "titleAr": "البحث عن شقة",
+ "productionStatus": "ready",
+ "voiceRevision": "de-aoede-charon-1",
+ "producerReleaseHold": false,
+ "releaseStatus": "preview_ready",
+ "holdReasons": [],
+ "durationSeconds": 947.73,
+ "renditions": [],
+ "missing": [
+  "quizzes"
+ ],
+ "sentences": [],
+ "quiz": [],
+ "quizAvailable": false,
+ "arVtt": null,
+ "mediaNeedsReverify": false,
+ "contentMissing": false,
+ "format": "dialogue",
+ "transcript": [
+  {
+   "n": 1,
+   "speaker": "Anna",
+   "en": "Hallo und willkommen zurück bei «Deutsch Einfach», dem Podcast, der euch Deutsch Schritt für Schritt beibringt.",
+   "ar": "أهلاً بعودتكم إلى «دويتش أينفاخ»، البودكاست الذي يعلّمكم الألمانية خطوة بخطوة.",
+   "start": 0.0,
+   "end": 7.4
+  },
+  {
+   "n": 2,
+   "speaker": "Anna",
+   "en": "Das ist Niveau A2, Folge drei.",
+   "ar": "هذا المستوى المبتدئ الثاني، الحلقة الثالثة.",
+   "start": 7.75,
+   "end": 11.19
+  },
+  {
+   "n": 3,
+   "speaker": "Anna",
+   "en": "Anna wohnt noch bei ihrer Mutter. Jetzt sucht sie eine eigene Wohnung.",
+   "ar": "ما زالت آنا تسكن عند والدتها. والآن تبحث عن شقة خاصة بها.",
+   "start": 11.54,
+   "end": 16.94
+  },
+  {
+   "n": 4,
+   "speaker": "Anna",
+   "en": "Aber die Wohnungen in der Stadt sind teuer. Manchmal zu teuer.",
+   "ar": "لكن الشقق في المدينة غالية. وأحياناً أغلى من الممكن.",
+   "start": 17.29,
+   "end": 22.25
+  },
+  {
+   "n": 5,
+   "speaker": "Anna",
+   "en": "Die Geschichte heißt «Die Wohnungssuche».",
+   "ar": "القصة عنوانها «البحث عن شقة».",
+   "start": 22.6,
+   "end": 25.76
+  },
+  {
+   "n": 6,
+   "speaker": "Anna",
+   "en": "Jonas hilft Anna beim Suchen, und sie besichtigen zusammen eine Wohnung.",
+   "ar": "يساعد يوناس آنا في البحث، ويزوران معاً شقة.",
+   "start": 26.11,
+   "end": 31.79
+  },
+  {
+   "n": 7,
+   "speaker": "Anna",
+   "en": "Hört das Gespräch, dann hört es noch einmal und sprecht laut nach.",
+   "ar": "استمعوا إلى المحادثة، ثم استمعوا إليها مرة أخرى وكرّروا بصوت عالٍ.",
+   "start": 32.14,
+   "end": 37.9
+  },
+  {
+   "n": 8,
+   "speaker": "Anna",
+   "en": "Die Geschichte hat drei Teile. Nach jedem Teil wiederhole ich die wichtigen Sätze.",
+   "ar": "القصة من ثلاثة أجزاء. بعد كل جزء أكرّر الجمل المهمة.",
+   "start": 38.25,
+   "end": 43.93
+  },
+  {
+   "n": 9,
+   "speaker": "Anna",
+   "en": "Am Ende wiederholen wir zusammen zehn Sätze, und ihr antwortet laut.",
+   "ar": "في النهاية نكرّر معاً عشر جمل، وأنتم تجيبون بصوت عالٍ.",
+   "start": 44.28,
+   "end": 50.28
+  },
+  {
+   "n": 10,
+   "speaker": "Anna",
+   "en": "Seid ihr bereit? Fangen wir an.",
+   "ar": "هل أنتم مستعدون؟ لنبدأ.",
+   "start": 51.28,
+   "end": 54.08
+  },
+  {
+   "n": 11,
+   "speaker": "Anna",
+   "en": "Jonas, ich habe heute drei Wohnungen gefunden. Schau mal.",
+   "ar": "يوناس، وجدت اليوم ثلاث شقق. انظر.",
+   "start": 54.43,
+   "end": 58.83
+  },
+  {
+   "n": 12,
+   "speaker": "Jonas",
+   "en": "Zeig her. Wie groß sind sie?",
+   "ar": "أرِني. كم مساحتها؟",
+   "start": 59.18,
+   "end": 61.82
+  },
+  {
+   "n": 13,
+   "speaker": "Anna",
+   "en": "Die erste hat zwei Zimmer und fünfundfünfzig Quadratmeter.",
+   "ar": "الأولى فيها غرفتان وخمسة وخمسون متراً مربعاً.",
+   "start": 62.17,
+   "end": 67.33
+  },
+  {
+   "n": 14,
+   "speaker": "Jonas",
+   "en": "Das ist gut für dich und die Kinder.",
+   "ar": "هذا مناسب لك وللأطفال.",
+   "start": 67.68,
+   "end": 70.2
+  },
+  {
+   "n": 15,
+   "speaker": "Anna",
+   "en": "Aber sie kostet elfhundert Euro. Das ist zu teuer.",
+   "ar": "لكنها تكلّف ألف ومئة يورو. هذا أغلى من الممكن.",
+   "start": 70.55,
+   "end": 75.11
+  },
+  {
+   "n": 16,
+   "speaker": "Jonas",
+   "en": "Elfhundert? Für zwei Zimmer? Das ist wirklich viel.",
+   "ar": "ألف ومئة؟ لغرفتين؟ هذا كثير فعلاً.",
+   "start": 75.46,
+   "end": 80.38
+  },
+  {
+   "n": 17,
+   "speaker": "Anna",
+   "en": "Die zweite ist kleiner. Nur ein Zimmer, dreißig Quadratmeter.",
+   "ar": "الثانية أصغر. غرفة واحدة فقط، ثلاثون متراً مربعاً.",
+   "start": 80.73,
+   "end": 86.61
+  },
+  {
+   "n": 18,
+   "speaker": "Jonas",
+   "en": "Und was kostet sie?",
+   "ar": "وكم تكلّف؟",
+   "start": 86.96,
+   "end": 88.8
+  },
+  {
+   "n": 19,
+   "speaker": "Anna",
+   "en": "Sechshundert Euro. Sie ist billiger, aber zu klein für drei Personen.",
+   "ar": "ست مئة يورو. هي أرخص، لكنها صغيرة جداً لثلاثة أشخاص.",
+   "start": 89.15,
+   "end": 94.95
+  },
+  {
+   "n": 20,
+   "speaker": "Jonas",
+   "en": "Zu klein, ja. Ihr braucht mindestens zwei Zimmer.",
+   "ar": "صغيرة جداً، نعم. تحتاجون غرفتين على الأقل.",
+   "start": 95.3,
+   "end": 99.22
+  },
+  {
+   "n": 21,
+   "speaker": "Anna",
+   "en": "Die dritte ist die interessanteste. Siebzig Quadratmeter, drei Zimmer.",
+   "ar": "الثالثة هي الأكثر إثارة للاهتمام. سبعون متراً مربعاً، ثلاث غرف.",
+   "start": 99.57,
+   "end": 104.89
+  },
+  {
+   "n": 22,
+   "speaker": "Jonas",
+   "en": "Drei Zimmer? Und der Preis?",
+   "ar": "ثلاث غرف؟ والسعر؟",
+   "start": 105.24,
+   "end": 108.12
+  },
+  {
+   "n": 23,
+   "speaker": "Anna",
+   "en": "Neunhundertfünfzig Euro. Sie ist billiger als die erste und größer als die zweite.",
+   "ar": "تسع مئة وخمسون يورو. هي أرخص من الأولى وأكبر من الثانية.",
+   "start": 108.47,
+   "end": 115.31
+  },
+  {
+   "n": 24,
+   "speaker": "Jonas",
+   "en": "Das klingt gut. Wo ist sie?",
+   "ar": "هذا يبدو جيداً. أين هي؟",
+   "start": 115.66,
+   "end": 118.38
+  },
+  {
+   "n": 25,
+   "speaker": "Anna",
+   "en": "In der Nähe vom Bahnhof. Zehn Minuten zu Fuß.",
+   "ar": "قرب محطة القطار. عشر دقائق سيراً على الأقدام.",
+   "start": 118.73,
+   "end": 122.53
+  },
+  {
+   "n": 26,
+   "speaker": "Jonas",
+   "en": "Das ist praktisch. Und die Schule für die Kinder?",
+   "ar": "هذا عملي. ومدرسة الأطفال؟",
+   "start": 122.88,
+   "end": 126.6
+  },
+  {
+   "n": 27,
+   "speaker": "Anna",
+   "en": "Die Schule ist auch in der Nähe. Fünf Minuten mit dem Fahrrad.",
+   "ar": "المدرسة قريبة أيضاً. خمس دقائق بالدراجة.",
+   "start": 126.95,
+   "end": 131.31
+  },
+  {
+   "n": 28,
+   "speaker": "Jonas",
+   "en": "Dann rufen wir an. Heute noch.",
+   "ar": "إذاً نتصل. اليوم نفسه.",
+   "start": 131.66,
+   "end": 134.06
+  },
+  {
+   "n": 29,
+   "speaker": "Anna",
+   "en": "Ich habe schon angerufen. Die Wohnung ist noch frei.",
+   "ar": "لقد اتصلت بالفعل. الشقة ما زالت متاحة.",
+   "start": 134.41,
+   "end": 138.05
+  },
+  {
+   "n": 30,
+   "speaker": "Jonas",
+   "en": "Wirklich? Und?",
+   "ar": "حقاً؟ وماذا بعد؟",
+   "start": 138.4,
+   "end": 140.04
+  },
+  {
+   "n": 31,
+   "speaker": "Anna",
+   "en": "Am Samstag um elf können wir sie besichtigen.",
+   "ar": "يوم السبت في الحادية عشرة يمكننا زيارتها.",
+   "start": 140.39,
+   "end": 143.71
+  },
+  {
+   "n": 32,
+   "speaker": "Jonas",
+   "en": "Samstag um elf. Ich komme mit.",
+   "ar": "السبت في الحادية عشرة. سآتي معك.",
+   "start": 144.06,
+   "end": 147.02
+  },
+  {
+   "n": 33,
+   "speaker": "Anna",
+   "en": "Danke. Allein ist es schwieriger.",
+   "ar": "شكراً. الأمر أصعب وحدي.",
+   "start": 147.37,
+   "end": 150.13
+  },
+  {
+   "n": 34,
+   "speaker": "Jonas",
+   "en": "Du verstehst doch schon viel. Aber zu zweit ist es besser.",
+   "ar": "أنت تفهمين الكثير بالفعل. لكن معاً أفضل.",
+   "start": 150.48,
+   "end": 154.72
+  },
+  {
+   "n": 35,
+   "speaker": "Anna",
+   "en": "Und ich habe Angst vor dem Gespräch mit dem Vermieter.",
+   "ar": "وأخاف من الحديث مع المالك.",
+   "start": 155.07,
+   "end": 158.67
+  },
+  {
+   "n": 36,
+   "speaker": "Jonas",
+   "en": "Der Vermieter ist auch nur ein Mensch.",
+   "ar": "المالك إنسان أيضاً.",
+   "start": 159.02,
+   "end": 161.7
+  },
+  {
+   "n": 37,
+   "speaker": "Anna",
+   "en": "Ein Mensch, der entscheidet, ob ich die Wohnung bekomme.",
+   "ar": "إنسان يقرر إن كنت سأحصل على الشقة.",
+   "start": 162.05,
+   "end": 165.57
+  },
+  {
+   "n": 38,
+   "speaker": "Jonas",
+   "en": "Dann üben wir das Gespräch. Wie beim Amt.",
+   "ar": "إذاً نتدرّب على الحديث. كما في الدائرة الرسمية.",
+   "start": 165.92,
+   "end": 169.24
+  },
+  {
+   "n": 39,
+   "speaker": "Anna",
+   "en": "Gute Idee. Samstag um elf.",
+   "ar": "فكرة جيدة. السبت في الحادية عشرة.",
+   "start": 170.24,
+   "end": 173.12
+  },
+  {
+   "n": 40,
+   "speaker": "Anna",
+   "en": "Das war der erste Teil. Hören wir die wichtigen Sätze noch einmal.",
+   "ar": "كان هذا الجزء الأول. لنسمع الجمل المهمة مرة أخرى.",
+   "start": 173.47,
+   "end": 178.19
+  },
+  {
+   "n": 41,
+   "speaker": "Anna",
+   "en": "Ich habe heute drei Wohnungen gefunden.",
+   "ar": "وجدت اليوم ثلاث شقق.",
+   "start": 178.54,
+   "end": 181.54
+  },
+  {
+   "n": 42,
+   "speaker": "Anna",
+   "en": "Die erste ist zu teuer.",
+   "ar": "الأولى أغلى من الممكن.",
+   "start": 181.89,
+   "end": 184.05
+  },
+  {
+   "n": 43,
+   "speaker": "Anna",
+   "en": "Die zweite ist zu klein für drei Personen.",
+   "ar": "الثانية صغيرة جداً لثلاثة أشخاص.",
+   "start": 184.4,
+   "end": 187.6
+  },
+  {
+   "n": 44,
+   "speaker": "Anna",
+   "en": "Die dritte ist billiger und größer.",
+   "ar": "الثالثة أرخص وأكبر.",
+   "start": 187.95,
+   "end": 191.23
+  },
+  {
+   "n": 45,
+   "speaker": "Anna",
+   "en": "Die Wohnung ist noch frei.",
+   "ar": "الشقة ما زالت متاحة.",
+   "start": 191.58,
+   "end": 193.66
+  },
+  {
+   "n": 46,
+   "speaker": "Anna",
+   "en": "Der Komparativ: billig, billiger, am billigsten.",
+   "ar": "صيغة المقارنة: رخيص، أرخص، الأرخص.",
+   "start": 194.01,
+   "end": 199.41
+  },
+  {
+   "n": 47,
+   "speaker": "Anna",
+   "en": "Der Komparativ: groß, größer, am größten.",
+   "ar": "صيغة المقارنة: كبير، أكبر، الأكبر.",
+   "start": 199.76,
+   "end": 205.36
+  },
+  {
+   "n": 48,
+   "speaker": "Anna",
+   "en": "Mit «als» vergleicht man: Sie ist billiger als die erste.",
+   "ar": "بأداة المقارنة «als» نقارن: هي أرخص من الأولى.",
+   "start": 205.71,
+   "end": 210.87
+  },
+  {
+   "n": 49,
+   "speaker": "Anna",
+   "en": "«Zu» plus Adjektiv heißt: mehr als gut ist. Zu teuer, zu klein.",
+   "ar": "«zu» مع الصفة تعني: أكثر من اللازم. أغلى من اللازم، أصغر من اللازم.",
+   "start": 211.87,
+   "end": 218.79
+  },
+  {
+   "n": 50,
+   "speaker": "Jonas",
+   "en": "Und? Wie war die Besichtigung am Samstag?",
+   "ar": "وماذا؟ كيف كانت الزيارة يوم السبت؟",
+   "start": 219.14,
+   "end": 222.06
+  },
+  {
+   "n": 51,
+   "speaker": "Anna",
+   "en": "Die Wohnung ist schön. Aber es gibt ein Problem.",
+   "ar": "الشقة جميلة. لكن هناك مشكلة.",
+   "start": 222.41,
+   "end": 226.61
+  },
+  {
+   "n": 52,
+   "speaker": "Jonas",
+   "en": "Welches Problem?",
+   "ar": "أي مشكلة؟",
+   "start": 226.96,
+   "end": 228.72
+  },
+  {
+   "n": 53,
+   "speaker": "Anna",
+   "en": "Die Küche ist sehr alt. Der Kühlschrank funktioniert nicht.",
+   "ar": "المطبخ قديم جداً. والثلاجة لا تعمل.",
+   "start": 229.07,
+   "end": 233.99
+  },
+  {
+   "n": 54,
+   "speaker": "Jonas",
+   "en": "Das ist nicht gut. Was sagt der Vermieter?",
+   "ar": "هذا ليس جيداً. وماذا يقول المالك؟",
+   "start": 234.34,
+   "end": 237.5
+  },
+  {
+   "n": 55,
+   "speaker": "Anna",
+   "en": "Er sagt: «Die Küche ist alt, aber sie ist sauber.»",
+   "ar": "يقول: «المطبخ قديم، لكنه نظيف.»",
+   "start": 237.85,
+   "end": 242.33
+  },
+  {
+   "n": 56,
+   "speaker": "Jonas",
+   "en": "Und die Heizung?",
+   "ar": "والتدفئة؟",
+   "start": 242.68,
+   "end": 244.12
+  },
+  {
+   "n": 57,
+   "speaker": "Anna",
+   "en": "Die Heizung ist neu. Das ist gut.",
+   "ar": "التدفئة جديدة. هذا جيد.",
+   "start": 244.47,
+   "end": 247.59
+  },
+  {
+   "n": 58,
+   "speaker": "Jonas",
+   "en": "Und die Nachbarn?",
+   "ar": "والجيران؟",
+   "start": 247.94,
+   "end": 249.46
+  },
+  {
+   "n": 59,
+   "speaker": "Anna",
+   "en": "Ich habe eine Frau getroffen. Sie war sehr freundlich.",
+   "ar": "قابلت سيدة. كانت لطيفة جداً.",
+   "start": 249.81,
+   "end": 254.05
+  },
+  {
+   "n": 60,
+   "speaker": "Jonas",
+   "en": "Und die Lage?",
+   "ar": "والموقع؟",
+   "start": 254.4,
+   "end": 255.96
+  },
+  {
+   "n": 61,
+   "speaker": "Anna",
+   "en": "Die Lage ist perfekt. Näher als die anderen Wohnungen.",
+   "ar": "الموقع مثالي. أقرب من الشقق الأخرى.",
+   "start": 256.31,
+   "end": 260.47
+  },
+  {
+   "n": 62,
+   "speaker": "Jonas",
+   "en": "Dann ist nur die Küche ein Problem.",
+   "ar": "إذاً المطبخ وحده مشكلة.",
+   "start": 260.82,
+   "end": 263.42
+  },
+  {
+   "n": 63,
+   "speaker": "Anna",
+   "en": "Die Küche und der Preis. Er will tausend Euro.",
+   "ar": "المطبخ والسعر. يريد ألف يورو.",
+   "start": 263.77,
+   "end": 267.97
+  },
+  {
+   "n": 64,
+   "speaker": "Jonas",
+   "en": "Tausend? In der Anzeige stand neunhundertfünfzig.",
+   "ar": "ألف؟ في الإعلان كان مكتوباً تسع مئة وخمسون.",
+   "start": 268.32,
+   "end": 272.48
+  },
+  {
+   "n": 65,
+   "speaker": "Anna",
+   "en": "Er sagt, die Nebenkosten sind höher geworden.",
+   "ar": "يقول إن التكاليف الإضافية ارتفعت.",
+   "start": 272.83,
+   "end": 276.43
+  },
+  {
+   "n": 66,
+   "speaker": "Jonas",
+   "en": "Dann musst du verhandeln.",
+   "ar": "إذاً يجب أن تتفاوضي.",
+   "start": 276.78,
+   "end": 278.82
+  },
+  {
+   "n": 67,
+   "speaker": "Anna",
+   "en": "Verhandeln? Auf Deutsch? Das ist zu schwer für mich.",
+   "ar": "أتفاوض؟ بالألمانية؟ هذا صعب جداً عليّ.",
+   "start": 279.17,
+   "end": 283.49
+  },
+  {
+   "n": 68,
+   "speaker": "Jonas",
+   "en": "Nein, das ist nicht schwer. Du sagst einfach: Die Wohnung ist schön, aber die Küche ist alt.",
+   "ar": "لا، هذا ليس صعباً. تقولين ببساطة: الشقة جميلة، لكن المطبخ قديم.",
+   "start": 283.84,
+   "end": 290.72
+  },
+  {
+   "n": 69,
+   "speaker": "Anna",
+   "en": "Die Wohnung ist schön, aber die Küche ist alt.",
+   "ar": "الشقة جميلة، لكن المطبخ قديم.",
+   "start": 291.07,
+   "end": 295.15
+  },
+  {
+   "n": 70,
+   "speaker": "Jonas",
+   "en": "Und dann: Könnten wir über den Preis sprechen?",
+   "ar": "ثم: هل يمكننا التحدث عن السعر؟",
+   "start": 295.5,
+   "end": 299.74
+  },
+  {
+   "n": 71,
+   "speaker": "Anna",
+   "en": "Könnten wir über den Preis sprechen?",
+   "ar": "هل يمكننا التحدث عن السعر؟",
+   "start": 300.09,
+   "end": 302.85
+  },
+  {
+   "n": 72,
+   "speaker": "Jonas",
+   "en": "Sehr gut. Und wenn er «nein» sagt?",
+   "ar": "ممتاز. وإذا قال «لا»؟",
+   "start": 303.2,
+   "end": 306.48
+  },
+  {
+   "n": 73,
+   "speaker": "Anna",
+   "en": "Dann suche ich weiter. Es gibt andere Wohnungen.",
+   "ar": "إذاً أبحث أكثر. هناك شقق أخرى.",
+   "start": 306.83,
+   "end": 309.99
+  },
+  {
+   "n": 74,
+   "speaker": "Jonas",
+   "en": "Genau. Du musst nicht die erste Wohnung nehmen.",
+   "ar": "بالضبط. لا يجب أن تأخذي أول شقة.",
+   "start": 310.34,
+   "end": 314.26
+  },
+  {
+   "n": 75,
+   "speaker": "Anna",
+   "en": "Aber diese Wohnung ist wirklich die schönste.",
+   "ar": "لكن هذه الشقة هي الأجمل فعلاً.",
+   "start": 314.61,
+   "end": 317.53
+  },
+  {
+   "n": 76,
+   "speaker": "Jonas",
+   "en": "Dann verhandle gut. Und ruhig.",
+   "ar": "إذاً تفاوضي جيداً. وبهدوء.",
+   "start": 317.88,
+   "end": 321.0
+  },
+  {
+   "n": 77,
+   "speaker": "Anna",
+   "en": "Ich versuche es. Am Montag rufe ich an.",
+   "ar": "سأحاول. يوم الاثنين سأتصل.",
+   "start": 322.0,
+   "end": 325.32
+  },
+  {
+   "n": 78,
+   "speaker": "Anna",
+   "en": "Das war der zweite Teil. Die wichtigen Sätze noch einmal.",
+   "ar": "كان هذا الجزء الثاني. الجمل المهمة مرة أخرى.",
+   "start": 325.67,
+   "end": 330.23
+  },
+  {
+   "n": 79,
+   "speaker": "Anna",
+   "en": "Die Wohnung ist schön, aber die Küche ist alt.",
+   "ar": "الشقة جميلة، لكن المطبخ قديم.",
+   "start": 330.58,
+   "end": 335.06
+  },
+  {
+   "n": 80,
+   "speaker": "Anna",
+   "en": "Der Kühlschrank funktioniert nicht.",
+   "ar": "الثلاجة لا تعمل.",
+   "start": 335.41,
+   "end": 338.09
+  },
+  {
+   "n": 81,
+   "speaker": "Anna",
+   "en": "Die Heizung ist neu.",
+   "ar": "التدفئة جديدة.",
+   "start": 338.44,
+   "end": 340.6
+  },
+  {
+   "n": 82,
+   "speaker": "Anna",
+   "en": "Die Lage ist perfekt.",
+   "ar": "الموقع مثالي.",
+   "start": 340.95,
+   "end": 343.11
+  },
+  {
+   "n": 83,
+   "speaker": "Anna",
+   "en": "Er will tausend Euro.",
+   "ar": "يريد ألف يورو.",
+   "start": 343.46,
+   "end": 345.46
+  },
+  {
+   "n": 84,
+   "speaker": "Anna",
+   "en": "Der Superlativ: schön, schöner, am schönsten.",
+   "ar": "صيغة التفضيل: جميل، أجمل، الأجمل.",
+   "start": 345.81,
+   "end": 351.41
+  },
+  {
+   "n": 85,
+   "speaker": "Anna",
+   "en": "Der Superlativ mit «am»: Diese Wohnung ist am schönsten.",
+   "ar": "صيغة التفضيل مع «am»: هذه الشقة هي الأجمل.",
+   "start": 351.76,
+   "end": 356.92
+  },
+  {
+   "n": 86,
+   "speaker": "Anna",
+   "en": "«Näher als» und «billiger als»: der Komparativ mit «als».",
+   "ar": "«أقرب من» و«أرخص من»: صيغة المقارنة مع «als».",
+   "start": 357.27,
+   "end": 362.83
+  },
+  {
+   "n": 87,
+   "speaker": "Anna",
+   "en": "Du musst nicht die erste Wohnung nehmen.",
+   "ar": "لا يجب أن تأخذي أول شقة.",
+   "start": 363.83,
+   "end": 366.75
+  },
+  {
+   "n": 88,
+   "speaker": "Jonas",
+   "en": "Und? Hast du angerufen?",
+   "ar": "وماذا؟ هل اتصلت؟",
+   "start": 367.1,
+   "end": 369.5
+  },
+  {
+   "n": 89,
+   "speaker": "Anna",
+   "en": "Ja, am Montag. Wir haben zwanzig Minuten gesprochen.",
+   "ar": "نعم، يوم الاثنين. تحدثنا عشرين دقيقة.",
+   "start": 369.85,
+   "end": 374.37
+  },
+  {
+   "n": 90,
+   "speaker": "Jonas",
+   "en": "Zwanzig Minuten? Über den Preis?",
+   "ar": "عشرين دقيقة؟ عن السعر؟",
+   "start": 374.72,
+   "end": 377.84
+  },
+  {
+   "n": 91,
+   "speaker": "Anna",
+   "en": "Zuerst über die Wohnung. Dann über den Preis.",
+   "ar": "أولاً عن الشقة. ثم عن السعر.",
+   "start": 378.19,
+   "end": 382.23
+  },
+  {
+   "n": 92,
+   "speaker": "Jonas",
+   "en": "Und? Was ist passiert?",
+   "ar": "وماذا؟ ماذا حدث؟",
+   "start": 382.58,
+   "end": 384.78
+  },
+  {
+   "n": 93,
+   "speaker": "Anna",
+   "en": "Er hat gesagt: «Die Küche ist alt, das stimmt.»",
+   "ar": "قال: «المطبخ قديم، هذا صحيح.»",
+   "start": 385.13,
+   "end": 388.97
+  },
+  {
+   "n": 94,
+   "speaker": "Jonas",
+   "en": "Und dann?",
+   "ar": "ثم ماذا؟",
+   "start": 389.32,
+   "end": 390.44
+  },
+  {
+   "n": 95,
+   "speaker": "Anna",
+   "en": "Dann habe ich gefragt: Könnten wir über den Preis sprechen?",
+   "ar": "ثم سألت: هل يمكننا التحدث عن السعر؟",
+   "start": 390.79,
+   "end": 394.99
+  },
+  {
+   "n": 96,
+   "speaker": "Jonas",
+   "en": "Und er?",
+   "ar": "وهو؟",
+   "start": 395.34,
+   "end": 396.58
+  },
+  {
+   "n": 97,
+   "speaker": "Anna",
+   "en": "Er hat gelacht und gesagt: «Sie verhandeln gut.»",
+   "ar": "ضحك وقال: «أنتِ تتفاوضين جيداً.»",
+   "start": 396.93,
+   "end": 400.81
+  },
+  {
+   "n": 98,
+   "speaker": "Jonas",
+   "en": "Wirklich? Und der Preis?",
+   "ar": "حقاً؟ والسعر؟",
+   "start": 401.16,
+   "end": 403.8
+  },
+  {
+   "n": 99,
+   "speaker": "Anna",
+   "en": "Neunhundert Euro. Und er repariert den Kühlschrank.",
+   "ar": "تسع مئة يورو. وسيصلح الثلاجة.",
+   "start": 404.15,
+   "end": 409.23
+  },
+  {
+   "n": 100,
+   "speaker": "Jonas",
+   "en": "Neunhundert? Das ist besser als die Anzeige!",
+   "ar": "تسع مئة؟ هذا أفضل من الإعلان!",
+   "start": 409.58,
+   "end": 413.26
+  },
+  {
+   "n": 101,
+   "speaker": "Anna",
+   "en": "Ich habe es geschafft. Ich habe eine Wohnung.",
+   "ar": "لقد نجحت. لديّ شقة.",
+   "start": 413.61,
+   "end": 417.01
+  },
+  {
+   "n": 102,
+   "speaker": "Jonas",
+   "en": "Du hast es geschafft! Und ganz allein verhandelt.",
+   "ar": "لقد نجحتِ! وتفاوضتِ وحدك تماماً.",
+   "start": 417.36,
+   "end": 421.04
+  },
+  {
+   "n": 103,
+   "speaker": "Anna",
+   "en": "Nicht ganz allein. Du hast mir die Sätze gegeben.",
+   "ar": "ليس وحدي تماماً. أنت أعطيتني الجمل.",
+   "start": 421.39,
+   "end": 425.31
+  },
+  {
+   "n": 104,
+   "speaker": "Jonas",
+   "en": "Die Sätze ja. Aber gesprochen hast du.",
+   "ar": "الجمل نعم. لكن أنت من تحدث.",
+   "start": 425.66,
+   "end": 428.94
+  },
+  {
+   "n": 105,
+   "speaker": "Anna",
+   "en": "Am ersten Mai kann ich einziehen.",
+   "ar": "في الأول من مايو أستطيع الانتقال.",
+   "start": 429.29,
+   "end": 431.93
+  },
+  {
+   "n": 106,
+   "speaker": "Jonas",
+   "en": "Das ist in drei Wochen. Hast du Möbel?",
+   "ar": "هذا بعد ثلاثة أسابيع. هل لديك أثاث؟",
+   "start": 432.28,
+   "end": 435.28
+  },
+  {
+   "n": 107,
+   "speaker": "Anna",
+   "en": "Nein. Ich brauche ein Bett, einen Tisch und vier Stühle.",
+   "ar": "لا. أحتاج سريراً وطاولة وأربعة كراسي.",
+   "start": 435.63,
+   "end": 440.67
+  },
+  {
+   "n": 108,
+   "speaker": "Jonas",
+   "en": "Ein Bett ist am wichtigsten.",
+   "ar": "السرير هو الأهم.",
+   "start": 441.02,
+   "end": 443.34
+  },
+  {
+   "n": 109,
+   "speaker": "Anna",
+   "en": "Und ein Schrank. Und eine Lampe für die Küche.",
+   "ar": "وخزانة. ومصباحاً للمطبخ.",
+   "start": 443.69,
+   "end": 447.61
+  },
+  {
+   "n": 110,
+   "speaker": "Jonas",
+   "en": "Dann gehen wir am Wochenende in ein Möbelhaus.",
+   "ar": "إذاً نذهب في نهاية الأسبوع إلى متجر أثاث.",
+   "start": 447.96,
+   "end": 451.2
+  },
+  {
+   "n": 111,
+   "speaker": "Anna",
+   "en": "Gern. Aber ich habe nicht viel Geld.",
+   "ar": "بكل سرور. لكن ليس لديّ مال كثير.",
+   "start": 451.55,
+   "end": 454.35
+  },
+  {
+   "n": 112,
+   "speaker": "Jonas",
+   "en": "Es gibt auch gebrauchte Möbel. Sie sind billiger.",
+   "ar": "هناك أثاث مستعمل أيضاً. إنه أرخص.",
+   "start": 454.7,
+   "end": 458.38
+  },
+  {
+   "n": 113,
+   "speaker": "Anna",
+   "en": "Gute Idee. Alles Stück für Stück.",
+   "ar": "فكرة جيدة. كل شيء قطعة بعد قطعة.",
+   "start": 459.38,
+   "end": 462.7
+  },
+  {
+   "n": 114,
+   "speaker": "Anna",
+   "en": "Das war der dritte Teil. Die wichtigen Sätze noch einmal.",
+   "ar": "كان هذا الجزء الثالث. الجمل المهمة مرة أخرى.",
+   "start": 463.05,
+   "end": 467.69
+  },
+  {
+   "n": 115,
+   "speaker": "Anna",
+   "en": "Wir haben zwanzig Minuten gesprochen.",
+   "ar": "تحدثنا عشرين دقيقة.",
+   "start": 468.04,
+   "end": 470.8
+  },
+  {
+   "n": 116,
+   "speaker": "Anna",
+   "en": "Könnten wir über den Preis sprechen?",
+   "ar": "هل يمكننا التحدث عن السعر؟",
+   "start": 471.15,
+   "end": 473.87
+  },
+  {
+   "n": 117,
+   "speaker": "Anna",
+   "en": "Neunhundert Euro. Und er repariert den Kühlschrank.",
+   "ar": "تسع مئة يورو. وسيصلح الثلاجة.",
+   "start": 474.22,
+   "end": 478.3
+  },
+  {
+   "n": 118,
+   "speaker": "Anna",
+   "en": "Ich habe eine Wohnung.",
+   "ar": "لديّ شقة.",
+   "start": 478.65,
+   "end": 480.81
+  },
+  {
+   "n": 119,
+   "speaker": "Anna",
+   "en": "Am ersten Mai kann ich einziehen.",
+   "ar": "في الأول من مايو أستطيع الانتقال.",
+   "start": 481.16,
+   "end": 483.72
+  },
+  {
+   "n": 120,
+   "speaker": "Anna",
+   "en": "«Einziehen» ist trennbar: ich ziehe ein, ich bin eingezogen.",
+   "ar": "«einziehen» فعل منفصل: أنتقل، وانتقلت في الماضي.",
+   "start": 484.07,
+   "end": 490.35
+  },
+  {
+   "n": 121,
+   "speaker": "Anna",
+   "en": "«Reparieren» hat kein «ge»: er repariert, er hat repariert.",
+   "ar": "الفعل «reparieren» لا يأخذ السابقة «ge»: يصلح، أصلح.",
+   "start": 490.7,
+   "end": 496.82
+  },
+  {
+   "n": 122,
+   "speaker": "Anna",
+   "en": "«Gebraucht» heißt: nicht neu, schon benutzt.",
+   "ar": "كلمة «gebraucht» تعني: ليس جديداً، مستعملاً من قبل.",
+   "start": 497.17,
+   "end": 501.05
+  },
+  {
+   "n": 123,
+   "speaker": "Anna",
+   "en": "Alles Stück für Stück.",
+   "ar": "كل شيء قطعة بعد قطعة.",
+   "start": 502.05,
+   "end": 504.13
+  },
+  {
+   "n": 124,
+   "speaker": "Anna",
+   "en": "Jetzt eine kurze Übung zum Hören. Zuerst langsam.",
+   "ar": "الآن تمرين قصير على الاستماع. أولاً ببطء.",
+   "start": 504.48,
+   "end": 509.48
+  },
+  {
+   "n": 125,
+   "speaker": "Jonas",
+   "en": "Hast du die Wohnung bekommen?",
+   "ar": "هل حصلتِ على الشقة؟",
+   "start": 509.83,
+   "end": 511.71
+  },
+  {
+   "n": 126,
+   "speaker": "Anna",
+   "en": "Ja. Neunhundert Euro, und der Vermieter repariert den Kühlschrank.",
+   "ar": "نعم. تسع مئة يورو، والمالك يصلح الثلاجة.",
+   "start": 512.06,
+   "end": 518.18
+  },
+  {
+   "n": 127,
+   "speaker": "Jonas",
+   "en": "Und wann ziehst du ein?",
+   "ar": "ومتى تنتقلين؟",
+   "start": 518.53,
+   "end": 520.49
+  },
+  {
+   "n": 128,
+   "speaker": "Anna",
+   "en": "Am ersten Mai. Ich brauche noch Möbel.",
+   "ar": "في الأول من مايو. ما زلت أحتاج أثاثاً.",
+   "start": 520.84,
+   "end": 524.52
+  },
+  {
+   "n": 129,
+   "speaker": "Jonas",
+   "en": "Kommst du am Wochenende mit ins Möbelhaus?",
+   "ar": "هل تأتين معي في نهاية الأسبوع إلى متجر الأثاث؟",
+   "start": 524.87,
+   "end": 527.79
+  },
+  {
+   "n": 130,
+   "speaker": "Anna",
+   "en": "Ja, gern. Gebrauchte Möbel sind billiger.",
+   "ar": "نعم، بكل سرور. الأثاث المستعمل أرخص.",
+   "start": 528.79,
+   "end": 533.07
+  },
+  {
+   "n": 131,
+   "speaker": "Anna",
+   "en": "Und jetzt noch einmal, etwas schneller.",
+   "ar": "والآن مرة أخرى، أسرع قليلاً.",
+   "start": 533.42,
+   "end": 536.1
+  },
+  {
+   "n": 132,
+   "speaker": "Jonas",
+   "en": "Hast du die Wohnung bekommen?",
+   "ar": "هل حصلتِ على الشقة؟",
+   "start": 536.45,
+   "end": 538.45
+  },
+  {
+   "n": 133,
+   "speaker": "Anna",
+   "en": "Ja. Neunhundert Euro, und der Vermieter repariert den Kühlschrank.",
+   "ar": "نعم. تسع مئة يورو، والمالك يصلح الثلاجة.",
+   "start": 538.8,
+   "end": 544.6
+  },
+  {
+   "n": 134,
+   "speaker": "Jonas",
+   "en": "Und wann ziehst du ein?",
+   "ar": "ومتى تنتقلين؟",
+   "start": 544.95,
+   "end": 546.55
+  },
+  {
+   "n": 135,
+   "speaker": "Anna",
+   "en": "Am ersten Mai. Ich brauche noch Möbel.",
+   "ar": "في الأول من مايو. ما زلت أحتاج أثاثاً.",
+   "start": 546.9,
+   "end": 550.66
+  },
+  {
+   "n": 136,
+   "speaker": "Jonas",
+   "en": "Kommst du am Wochenende mit ins Möbelhaus?",
+   "ar": "هل تأتين معي في نهاية الأسبوع إلى متجر الأثاث؟",
+   "start": 551.01,
+   "end": 553.97
+  },
+  {
+   "n": 137,
+   "speaker": "Anna",
+   "en": "Ja, gern. Gebrauchte Möbel sind billiger.",
+   "ar": "نعم، بكل سرور. الأثاث المستعمل أرخص.",
+   "start": 554.97,
+   "end": 558.73
+  },
+  {
+   "n": 138,
+   "speaker": "Anna",
+   "en": "Schnelle Wiederholung. Vier Fragen zur Geschichte, und ihr antwortet laut.",
+   "ar": "تكرار سريع. أربعة أسئلة عن القصة، وأنتم تجيبون بصوت عالٍ.",
+   "start": 559.08,
+   "end": 564.64
+  },
+  {
+   "n": 139,
+   "speaker": "Anna",
+   "en": "Wie viele Zimmer hat die dritte Wohnung? Ihre Runde.",
+   "ar": "كم غرفة في الشقة الثالثة؟ دوركم.",
+   "start": 564.99,
+   "end": 569.39
+  },
+  {
+   "n": 140,
+   "speaker": "Anna",
+   "en": "Drei Zimmer.",
+   "ar": "ثلاث غرف.",
+   "start": 575.07,
+   "end": 576.59
+  },
+  {
+   "n": 141,
+   "speaker": "Anna",
+   "en": "Was kostet die Wohnung am Anfang? Ihre Runde.",
+   "ar": "كم تكلّف الشقة في البداية؟ دوركم.",
+   "start": 576.94,
+   "end": 581.42
+  },
+  {
+   "n": 142,
+   "speaker": "Anna",
+   "en": "Tausend Euro.",
+   "ar": "ألف يورو.",
+   "start": 587.1,
+   "end": 588.98
+  },
+  {
+   "n": 143,
+   "speaker": "Anna",
+   "en": "Was ist in der Wohnung alt? Ihre Runde.",
+   "ar": "ما القديم في الشقة؟ دوركم.",
+   "start": 589.33,
+   "end": 593.45
+  },
+  {
+   "n": 144,
+   "speaker": "Anna",
+   "en": "Die Küche.",
+   "ar": "المطبخ.",
+   "start": 599.13,
+   "end": 600.49
+  },
+  {
+   "n": 145,
+   "speaker": "Anna",
+   "en": "Wann zieht Anna ein? Ihre Runde.",
+   "ar": "متى تنتقل آنا؟ دوركم.",
+   "start": 600.84,
+   "end": 604.44
+  },
+  {
+   "n": 146,
+   "speaker": "Anna",
+   "en": "Am ersten Mai.",
+   "ar": "في الأول من مايو.",
+   "start": 605.44,
+   "end": 607.16
+  },
+  {
+   "n": 147,
+   "speaker": "Anna",
+   "en": "Ein letzter Punkt: der Komparativ. Hört die Beispiele.",
+   "ar": "نقطة أخيرة: صيغة المقارنة. استمعوا إلى الأمثلة.",
+   "start": 607.51,
+   "end": 612.71
+  },
+  {
+   "n": 148,
+   "speaker": "Anna",
+   "en": "billig, billiger, am billigsten.",
+   "ar": "رخيص، أرخص، الأرخص.",
+   "start": 613.06,
+   "end": 616.5
+  },
+  {
+   "n": 149,
+   "speaker": "Anna",
+   "en": "groß, größer, am größten.",
+   "ar": "كبير، أكبر، الأكبر.",
+   "start": 616.85,
+   "end": 620.69
+  },
+  {
+   "n": 150,
+   "speaker": "Anna",
+   "en": "gut, besser, am besten.",
+   "ar": "جيد، أفضل، الأفضل.",
+   "start": 621.04,
+   "end": 624.72
+  },
+  {
+   "n": 151,
+   "speaker": "Anna",
+   "en": "Mit «als» vergleicht man: Diese Wohnung ist billiger als die erste.",
+   "ar": "بأداة «als» نقارن: هذه الشقة أرخص من الأولى.",
+   "start": 625.07,
+   "end": 630.75
+  },
+  {
+   "n": 152,
+   "speaker": "Anna",
+   "en": "Mit «am» sagt man den Superlativ: Diese Wohnung ist am schönsten.",
+   "ar": "بأداة «am» نستخدم التفضيل: هذه الشقة هي الأجمل.",
+   "start": 631.1,
+   "end": 637.34
+  },
+  {
+   "n": 153,
+   "speaker": "Anna",
+   "en": "Achtung: «zu teuer» ist nicht «teurer». «Zu teuer» heißt: Ich kann es nicht bezahlen.",
+   "ar": "انتبهوا: «zu teuer» ليست صيغة مقارنة، بل تعني أن السعر أعلى من قدرتي على الدفع.",
+   "start": 638.34,
+   "end": 645.34
+  },
+  {
+   "n": 154,
+   "speaker": "Anna",
+   "en": "Acht Sätze zum Schluss. Sprecht nach, ohne zu lesen.",
+   "ar": "ثماني جمل في الختام. كرّروا دون أن تقرؤوا.",
+   "start": 645.69,
+   "end": 650.21
+  },
+  {
+   "n": 155,
+   "speaker": "Anna",
+   "en": "Ich suche eine Wohnung für meine Familie.",
+   "ar": "أبحث عن شقة لعائلتي.",
+   "start": 650.56,
+   "end": 653.96
+  },
+  {
+   "n": 156,
+   "speaker": "Anna",
+   "en": "Die erste Wohnung ist zu teuer.",
+   "ar": "الشقة الأولى أغلى من الممكن.",
+   "start": 654.31,
+   "end": 656.95
+  },
+  {
+   "n": 157,
+   "speaker": "Anna",
+   "en": "Die zweite ist billiger, aber zu klein.",
+   "ar": "الثانية أرخص، لكنها صغيرة جداً.",
+   "start": 657.3,
+   "end": 661.26
+  },
+  {
+   "n": 158,
+   "speaker": "Anna",
+   "en": "Die dritte ist die schönste.",
+   "ar": "الثالثة هي الأجمل.",
+   "start": 661.61,
+   "end": 663.85
+  },
+  {
+   "n": 159,
+   "speaker": "Anna",
+   "en": "Die Küche ist alt, aber die Heizung ist neu.",
+   "ar": "المطبخ قديم، لكن التدفئة جديدة.",
+   "start": 664.2,
+   "end": 667.88
+  },
+  {
+   "n": 160,
+   "speaker": "Anna",
+   "en": "Könnten wir über den Preis sprechen?",
+   "ar": "هل يمكننا التحدث عن السعر؟",
+   "start": 668.23,
+   "end": 671.23
+  },
+  {
+   "n": 161,
+   "speaker": "Anna",
+   "en": "Ich habe eine Wohnung.",
+   "ar": "لديّ شقة.",
+   "start": 671.58,
+   "end": 673.42
+  },
+  {
+   "n": 162,
+   "speaker": "Anna",
+   "en": "Am ersten Mai ziehe ich ein.",
+   "ar": "في الأول من مايو أنتقل.",
+   "start": 674.42,
+   "end": 676.98
+  },
+  {
+   "n": 163,
+   "speaker": "Anna",
+   "en": "Letzte Übung: sechs Sätze über eure Wohnung.",
+   "ar": "التمرين الأخير: ست جمل عن شقتكم.",
+   "start": 677.33,
+   "end": 681.53
+  },
+  {
+   "n": 164,
+   "speaker": "Anna",
+   "en": "Meine Wohnung hat zwei Zimmer.",
+   "ar": "شقتي فيها غرفتان.",
+   "start": 681.88,
+   "end": 684.56
+  },
+  {
+   "n": 165,
+   "speaker": "Anna",
+   "en": "Sie ist nicht groß, aber sie ist hell.",
+   "ar": "ليست كبيرة، لكنها مضيئة.",
+   "start": 684.91,
+   "end": 687.99
+  },
+  {
+   "n": 166,
+   "speaker": "Anna",
+   "en": "Die Küche ist klein und alt.",
+   "ar": "المطبخ صغير وقديم.",
+   "start": 688.34,
+   "end": 691.3
+  },
+  {
+   "n": 167,
+   "speaker": "Anna",
+   "en": "Die Miete ist nicht billig.",
+   "ar": "الإيجار ليس رخيصاً.",
+   "start": 691.65,
+   "end": 694.41
+  },
+  {
+   "n": 168,
+   "speaker": "Anna",
+   "en": "Meine Nachbarn sind freundlich.",
+   "ar": "جيراني لطفاء.",
+   "start": 694.76,
+   "end": 697.6
+  },
+  {
+   "n": 169,
+   "speaker": "Anna",
+   "en": "Ich wohne gern hier.",
+   "ar": "أحب السكن هنا.",
+   "start": 698.6,
+   "end": 700.52
+  },
+  {
+   "n": 170,
+   "speaker": "Anna",
+   "en": "Jetzt ist Zeit für die Wiederholung. Zehn wichtige Sätze.",
+   "ar": "الآن وقت التكرار. عشر جمل مهمة.",
+   "start": 700.87,
+   "end": 705.39
+  },
+  {
+   "n": 171,
+   "speaker": "Anna",
+   "en": "Ich sage jeden Satz zweimal. Beim zweiten Mal sprecht ihr mit.",
+   "ar": "أقول كل جملة مرتين. في المرة الثانية تكرّرون معي.",
+   "start": 705.74,
+   "end": 710.78
+  },
+  {
+   "n": 172,
+   "speaker": "Anna",
+   "en": "Nummer eins. Ich suche eine Wohnung.",
+   "ar": "الجملة الأولى: أبحث عن شقة.",
+   "start": 711.13,
+   "end": 715.01
+  },
+  {
+   "n": 173,
+   "speaker": "Anna",
+   "en": "Noch einmal: Ich suche eine Wohnung. Ihre Runde.",
+   "ar": "ومرة أخرى: أبحث عن شقة. دوركم.",
+   "start": 715.36,
+   "end": 720.24
+  },
+  {
+   "n": 174,
+   "speaker": "Anna",
+   "en": "Nummer zwei. Die Wohnung ist zu teuer.",
+   "ar": "الجملة الثانية: الشقة أغلى من الممكن.",
+   "start": 725.92,
+   "end": 729.72
+  },
+  {
+   "n": 175,
+   "speaker": "Anna",
+   "en": "Noch einmal: Die Wohnung ist zu teuer. Ihre Runde.",
+   "ar": "ومرة أخرى: الشقة أغلى من الممكن. دوركم.",
+   "start": 730.07,
+   "end": 735.19
+  },
+  {
+   "n": 176,
+   "speaker": "Anna",
+   "en": "Nummer drei. Sie ist billiger als die erste.",
+   "ar": "الجملة الثالثة: هي أرخص من الأولى.",
+   "start": 740.87,
+   "end": 744.51
+  },
+  {
+   "n": 177,
+   "speaker": "Anna",
+   "en": "Noch einmal: Sie ist billiger als die erste. Ihre Runde.",
+   "ar": "ومرة أخرى: هي أرخص من الأولى. دوركم.",
+   "start": 744.86,
+   "end": 750.14
+  },
+  {
+   "n": 178,
+   "speaker": "Anna",
+   "en": "Nummer vier. Diese Wohnung ist die schönste.",
+   "ar": "الجملة الرابعة: هذه الشقة هي الأجمل.",
+   "start": 755.82,
+   "end": 759.82
+  },
+  {
+   "n": 179,
+   "speaker": "Anna",
+   "en": "Noch einmal: Diese Wohnung ist die schönste. Ihre Runde.",
+   "ar": "ومرة أخرى: هذه الشقة هي الأجمل. دوركم.",
+   "start": 760.17,
+   "end": 765.73
+  },
+  {
+   "n": 180,
+   "speaker": "Anna",
+   "en": "Nummer fünf. Die Küche ist alt, die Heizung ist neu.",
+   "ar": "الجملة الخامسة: المطبخ قديم، والتدفئة جديدة.",
+   "start": 771.41,
+   "end": 776.85
+  },
+  {
+   "n": 181,
+   "speaker": "Anna",
+   "en": "Noch einmal: Die Küche ist alt, die Heizung ist neu. Ihre Runde.",
+   "ar": "ومرة أخرى: المطبخ قديم، والتدفئة جديدة. دوركم.",
+   "start": 777.2,
+   "end": 783.68
+  },
+  {
+   "n": 182,
+   "speaker": "Anna",
+   "en": "Nummer sechs. Könnten wir über den Preis sprechen?",
+   "ar": "الجملة السادسة: هل يمكننا التحدث عن السعر؟",
+   "start": 789.36,
+   "end": 793.32
+  },
+  {
+   "n": 183,
+   "speaker": "Anna",
+   "en": "Noch einmal: Könnten wir über den Preis sprechen? Ihre Runde.",
+   "ar": "ومرة أخرى: هل يمكننا التحدث عن السعر؟ دوركم.",
+   "start": 793.67,
+   "end": 798.47
+  },
+  {
+   "n": 184,
+   "speaker": "Anna",
+   "en": "Nummer sieben. Der Vermieter repariert den Kühlschrank.",
+   "ar": "الجملة السابعة: المالك يصلح الثلاجة.",
+   "start": 804.15,
+   "end": 808.63
+  },
+  {
+   "n": 185,
+   "speaker": "Anna",
+   "en": "Noch einmal: Der Vermieter repariert den Kühlschrank. Ihre Runde.",
+   "ar": "ومرة أخرى: المالك يصلح الثلاجة. دوركم.",
+   "start": 808.98,
+   "end": 814.1
+  },
+  {
+   "n": 186,
+   "speaker": "Anna",
+   "en": "Nummer acht. Ich habe die Wohnung bekommen.",
+   "ar": "الجملة الثامنة: حصلت على الشقة.",
+   "start": 819.78,
+   "end": 823.14
+  },
+  {
+   "n": 187,
+   "speaker": "Anna",
+   "en": "Noch einmal: Ich habe die Wohnung bekommen. Ihre Runde.",
+   "ar": "ومرة أخرى: حصلت على الشقة. دوركم.",
+   "start": 823.49,
+   "end": 828.45
+  },
+  {
+   "n": 188,
+   "speaker": "Anna",
+   "en": "Nummer neun. Am ersten Mai ziehe ich ein.",
+   "ar": "الجملة التاسعة: في الأول من مايو أنتقل.",
+   "start": 834.13,
+   "end": 838.77
+  },
+  {
+   "n": 189,
+   "speaker": "Anna",
+   "en": "Noch einmal: Am ersten Mai ziehe ich ein. Ihre Runde.",
+   "ar": "ومرة أخرى: في الأول من مايو أنتقل. دوركم.",
+   "start": 839.12,
+   "end": 844.68
+  },
+  {
+   "n": 190,
+   "speaker": "Anna",
+   "en": "Nummer zehn. Ich brauche noch Möbel.",
+   "ar": "الجملة العاشرة: ما زلت أحتاج أثاثاً.",
+   "start": 850.36,
+   "end": 853.88
+  },
+  {
+   "n": 191,
+   "speaker": "Anna",
+   "en": "Noch einmal: Ich brauche noch Möbel. Ihre Runde.",
+   "ar": "ومرة أخرى: ما زلت أحتاج أثاثاً. دوركم.",
+   "start": 854.88,
+   "end": 859.48
+  },
+  {
+   "n": 192,
+   "speaker": "Anna",
+   "en": "Das sind eure Hausaufgaben für heute.",
+   "ar": "هذه واجباتكم لليوم.",
+   "start": 865.16,
+   "end": 867.96
+  },
+  {
+   "n": 193,
+   "speaker": "Anna",
+   "en": "Aufgabe eins: schreibt fünf Sätze über eure Wohnung.",
+   "ar": "المهمة الأولى: اكتبوا خمس جمل عن شقتكم.",
+   "start": 868.31,
+   "end": 872.83
+  },
+  {
+   "n": 194,
+   "speaker": "Anna",
+   "en": "Aufgabe zwei: vergleicht zwei Wohnungen mit «billiger als» und «größer als».",
+   "ar": "المهمة الثانية: قارنوا بين شقتين باستخدام «أرخص من» و«أكبر من».",
+   "start": 873.18,
+   "end": 880.34
+  },
+  {
+   "n": 195,
+   "speaker": "Anna",
+   "en": "Aufgabe drei: übt den Satz «Könnten wir über den Preis sprechen?»",
+   "ar": "المهمة الثالثة: تدرّبوا على جملة «هل يمكننا التحدث عن السعر؟»",
+   "start": 880.69,
+   "end": 886.45
+  },
+  {
+   "n": 196,
+   "speaker": "Anna",
+   "en": "Aufgabe vier: hört diese Folge noch einmal, ohne den Text zu lesen.",
+   "ar": "المهمة الرابعة: استمعوا إلى هذه الحلقة مرة أخرى دون أن تقرؤوا النص.",
+   "start": 886.8,
+   "end": 892.52
+  },
+  {
+   "n": 197,
+   "speaker": "Anna",
+   "en": "Sprecht eure Sätze heute dreimal laut. Laut ist wichtig.",
+   "ar": "قولوا جملكم بصوت عالٍ ثلاث مرات اليوم. الصوت العالي مهم.",
+   "start": 892.87,
+   "end": 898.43
+  },
+  {
+   "n": 198,
+   "speaker": "Anna",
+   "en": "Wenn einige Teile schwierig waren, hört die Folge morgen noch einmal.",
+   "ar": "إذا كانت بعض الأجزاء صعبة، فاستمعوا إلى الحلقة غداً مرة أخرى.",
+   "start": 898.78,
+   "end": 903.98
+  },
+  {
+   "n": 199,
+   "speaker": "Anna",
+   "en": "In der nächsten Folge ist Anna beim ersten Elternabend in der Schule.",
+   "ar": "في الحلقة القادمة تحضر آنا أول اجتماع للآباء في المدرسة.",
+   "start": 904.33,
+   "end": 909.21
+  },
+  {
+   "n": 200,
+   "speaker": "Anna",
+   "en": "Dieser Podcast ist Teil eurer Reise mit euren täglichen Videos.",
+   "ar": "هذا البودكاست جزء من رحلتكم مع فيديوهاتكم اليومية.",
+   "start": 909.56,
+   "end": 914.4
+  },
+  {
+   "n": 201,
+   "speaker": "Anna",
+   "en": "Seht euer Video jeden Tag, lernt eure Sätze und sprecht laut.",
+   "ar": "شاهدوا فيديوهاتكم كل يوم، وتعلّموا جملكم، وتحدثوا بصوت عالٍ.",
+   "start": 914.75,
+   "end": 920.55
+  },
+  {
+   "n": 202,
+   "speaker": "Anna",
+   "en": "Stück für Stück, Tag für Tag werdet ihr Deutsch sprechen.",
+   "ar": "قطعة بعد قطعة، ويوماً بعد يوم، ستتحدثون الألمانية.",
+   "start": 920.9,
+   "end": 925.26
+  },
+  {
+   "n": 203,
+   "speaker": "Anna",
+   "en": "Danke, dass ihr «Deutsch Einfach» gehört habt, Niveau A2.",
+   "ar": "شكراً لاستماعكم إلى «دويتش أينفاخ»، المستوى المبتدئ الثاني.",
+   "start": 925.61,
+   "end": 930.53
+  },
+  {
+   "n": 204,
+   "speaker": "Anna",
+   "en": "Weiter üben, weiter lächeln, bis bald.",
+   "ar": "واصلوا التمرين، وواصلوا الابتسام، إلى اللقاء قريباً.",
+   "start": 930.88,
+   "end": 934.88
+  },
+  {
+   "n": 205,
+   "speaker": "Anna",
+   "en": "Ein letztes Mal unser Motto: hören, wiederholen, behalten.",
+   "ar": "وللمرة الأخيرة شعارنا: استمعوا، وكرّروا، واحفظوا.",
+   "start": 935.23,
+   "end": 940.39
+  },
+  {
+   "n": 206,
+   "speaker": "Anna",
+   "en": "Hören. Wiederholen. Behalten.",
+   "ar": "استمعوا. كرّروا. احفظوا.",
+   "start": 940.74,
+   "end": 944.22
+  },
+  {
+   "n": 207,
+   "speaker": "Anna",
+   "en": "Bis zur nächsten Folge bei «Deutsch Einfach».",
+   "ar": "إلى الحلقة القادمة في «دويتش أينفاخ».",
+   "start": 944.57,
+   "end": 947.73
+  }
+ ],
+ "lineAudio": {
+  "base": "https://raw.githubusercontent.com/ahmedelzeaky85/german-podcasts-a2/main/ep03/lines/",
+  "ext": "mp3",
+  "count": 207,
+  "ver": "f79882ae",
+  "prefix": "de-a2-ep03"
+ }
+}

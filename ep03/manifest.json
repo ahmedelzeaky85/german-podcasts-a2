@@ -1,0 +1,41 @@
+{
+ "id": "de-a2-ep03",
+ "order": 3,
+ "level": "A2",
+ "language": "de",
+ "titleEn": "Die Wohnungssuche",
+ "titleAr": "البحث عن شقة",
+ "durationSeconds": 947.73,
+ "renditions": {
+  "720p": {
+   "file": "720.mp4",
+   "bytes": 22615735,
+   "sha256": "f839b670f29814738b7041ace2b44fedd898dcebd273ef946927e259064c1909"
+  },
+  "480p": {
+   "file": "480.mp4",
+   "bytes": 15726248,
+   "sha256": "2f3d7efc5c47f99e8d11816744d2f7a73d53483598d83a121fe411a1975d305e"
+  },
+  "240p": {
+   "file": "240.mp4",
+   "bytes": 12720447,
+   "sha256": "1cf77ff75821e054b4c236914477cfee523950514d2ef0c76d7147bd12ed857d"
+  }
+ },
+ "width": 720,
+ "height": 1280,
+ "fps": 15,
+ "lines": 207,
+ "lineAudio": {
+  "base": "https://raw.githubusercontent.com/ahmedelzeaky85/german-podcasts-a2/main/ep03/lines/",
+  "ext": "mp3",
+  "count": 207,
+  "ver": "f79882ae",
+  "prefix": "de-a2-ep03"
+ },
+ "arVtt": "ep03.ar.vtt",
+ "arVttBytes": 19691,
+ "arVttSha256": "6d10b0b8c1e7f3e11909490752441bb25d281cb6fea24a3c2cc48d6ba18429cc",
+ "arabicLatinLines": []
+}
