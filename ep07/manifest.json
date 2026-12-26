@@ -1,0 +1,41 @@
+{
+ "id": "de-a2-ep07",
+ "order": 7,
+ "level": "A2",
+ "language": "de",
+ "titleEn": "Ein Geschenk für die Schwester",
+ "titleAr": "هدية لأختي",
+ "durationSeconds": 873.96,
+ "renditions": {
+  "720p": {
+   "file": "720.mp4",
+   "bytes": 20904725,
+   "sha256": "f5942bf52f3bde604d2c55e05e72c1bdd9c861a6155368964117dd2f35f2969b"
+  },
+  "480p": {
+   "file": "480.mp4",
+   "bytes": 14409277,
+   "sha256": "5de28da6a25a423c51c960986f9eabb8eb9a824e9e2381871bc7ecd0d442437a"
+  },
+  "240p": {
+   "file": "240.mp4",
+   "bytes": 11572671,
+   "sha256": "dc1d250605188419beaa652b7d58204d266a6ef0a2d776a67dc36167681aa228"
+  }
+ },
+ "width": 720,
+ "height": 1280,
+ "fps": 15,
+ "lines": 204,
+ "lineAudio": {
+  "base": "https://raw.githubusercontent.com/ahmedelzeaky85/german-podcasts-a2/main/ep07/lines/",
+  "ext": "mp3",
+  "count": 204,
+  "ver": "0c5d154c",
+  "prefix": "de-a2-ep07"
+ },
+ "arVtt": "ep07.ar.vtt",
+ "arVttBytes": 18121,
+ "arVttSha256": "ff2cab9c2bc45228f46238b590dbd2c570e4b22f5f9ddf9b63db06ae3a21f17f",
+ "arabicLatinLines": []
+}

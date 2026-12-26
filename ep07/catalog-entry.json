@@ -1,0 +1,1688 @@
+{
+ "id": "de-a2-ep07",
+ "kind": "podcast",
+ "level": "A2",
+ "order": 7,
+ "titleEn": "Ein Geschenk für die Schwester",
+ "titleAr": "هدية لأختي",
+ "productionStatus": "ready",
+ "voiceRevision": "de-aoede-charon-1",
+ "producerReleaseHold": false,
+ "releaseStatus": "preview_ready",
+ "holdReasons": [],
+ "durationSeconds": 873.96,
+ "renditions": [
+  {
+   "quality": "720p",
+   "url": "https://raw.githubusercontent.com/ahmedelzeaky85/german-podcasts-a2/main/ep07/720.mp4",
+   "bytes": 20904725,
+   "producerVerified": false,
+   "sha256": "f5942bf52f3bde604d2c55e05e72c1bdd9c861a6155368964117dd2f35f2969b"
+  },
+  {
+   "quality": "480p",
+   "url": "https://raw.githubusercontent.com/ahmedelzeaky85/german-podcasts-a2/main/ep07/480.mp4",
+   "bytes": 14409277,
+   "producerVerified": false,
+   "sha256": "5de28da6a25a423c51c960986f9eabb8eb9a824e9e2381871bc7ecd0d442437a"
+  },
+  {
+   "quality": "240p",
+   "url": "https://raw.githubusercontent.com/ahmedelzeaky85/german-podcasts-a2/main/ep07/240.mp4",
+   "bytes": 11572671,
+   "producerVerified": false,
+   "sha256": "dc1d250605188419beaa652b7d58204d266a6ef0a2d776a67dc36167681aa228"
+  }
+ ],
+ "missing": [
+  "quizzes"
+ ],
+ "sentences": [],
+ "quiz": [],
+ "quizAvailable": false,
+ "arVtt": "https://raw.githubusercontent.com/ahmedelzeaky85/german-podcasts-a2/main/ep07/ep07.ar.vtt",
+ "mediaNeedsReverify": false,
+ "contentMissing": false,
+ "format": "dialogue",
+ "transcript": [
+  {
+   "n": 1,
+   "speaker": "Anna",
+   "en": "Hallo und willkommen zurück bei «Deutsch Einfach», dem Podcast, der euch Deutsch Schritt für Schritt beibringt.",
+   "ar": "أهلاً بعودتكم إلى «دويتش أينفاخ»، البودكاست الذي يعلّمكم الألمانية خطوة بخطوة.",
+   "start": 0.0,
+   "end": 8.04
+  },
+  {
+   "n": 2,
+   "speaker": "Anna",
+   "en": "Das ist Niveau A2, Folge sieben.",
+   "ar": "هذا المستوى المبتدئ الثاني، الحلقة السابعة.",
+   "start": 8.39,
+   "end": 11.95
+  },
+  {
+   "n": 3,
+   "speaker": "Anna",
+   "en": "Anna ist in Hamburg bei ihrer Schwester. Am Samstag will sie ein Geschenk kaufen.",
+   "ar": "آنا في هامبورغ عند أختها. ويوم السبت تريد أن تشتري هدية.",
+   "start": 12.3,
+   "end": 18.62
+  },
+  {
+   "n": 4,
+   "speaker": "Anna",
+   "en": "Aber die Geschäfte sind voll, und sie weiß nicht, was ihre Schwester mag.",
+   "ar": "لكن المحلات مزدحمة، وهي لا تعرف ماذا تحب أختها.",
+   "start": 18.97,
+   "end": 24.09
+  },
+  {
+   "n": 5,
+   "speaker": "Anna",
+   "en": "Die Geschichte heißt «Ein Geschenk für die Schwester».",
+   "ar": "القصة عنوانها «هدية لأختي».",
+   "start": 24.44,
+   "end": 28.76
+  },
+  {
+   "n": 6,
+   "speaker": "Anna",
+   "en": "Jonas ruft an, und Anna fragt ihn um Rat.",
+   "ar": "يتصل يوناس، وتسأله آنا المشورة.",
+   "start": 29.11,
+   "end": 33.15
+  },
+  {
+   "n": 7,
+   "speaker": "Anna",
+   "en": "Hört das Gespräch, dann hört es noch einmal und sprecht laut nach.",
+   "ar": "استمعوا إلى المحادثة، ثم استمعوا إليها مرة أخرى وكرّروا بصوت عالٍ.",
+   "start": 33.5,
+   "end": 39.46
+  },
+  {
+   "n": 8,
+   "speaker": "Anna",
+   "en": "Die Geschichte hat drei Teile. Nach jedem Teil wiederhole ich die wichtigen Sätze.",
+   "ar": "القصة من ثلاثة أجزاء. بعد كل جزء أكرّر الجمل المهمة.",
+   "start": 39.81,
+   "end": 46.21
+  },
+  {
+   "n": 9,
+   "speaker": "Anna",
+   "en": "Am Ende wiederholen wir zusammen zehn Sätze, und ihr antwortet laut.",
+   "ar": "في النهاية نكرّر معاً عشر جمل، وأنتم تجيبون بصوت عالٍ.",
+   "start": 46.56,
+   "end": 51.76
+  },
+  {
+   "n": 10,
+   "speaker": "Anna",
+   "en": "Seid ihr bereit? Fangen wir an.",
+   "ar": "هل أنتم مستعدون؟ لنبدأ.",
+   "start": 52.76,
+   "end": 55.36
+  },
+  {
+   "n": 11,
+   "speaker": "Jonas",
+   "en": "Anna? Wie ist es in Hamburg?",
+   "ar": "آنا؟ كيف الحال في هامبورغ؟",
+   "start": 55.71,
+   "end": 58.39
+  },
+  {
+   "n": 12,
+   "speaker": "Anna",
+   "en": "Gut, aber die Stadt ist voll. Überall sind Menschen.",
+   "ar": "جيد، لكن المدينة مزدحمة. الناس في كل مكان.",
+   "start": 58.74,
+   "end": 63.74
+  },
+  {
+   "n": 13,
+   "speaker": "Jonas",
+   "en": "Samstag in der Innenstadt. Das ist normal.",
+   "ar": "يوم السبت في وسط المدينة. هذا طبيعي.",
+   "start": 64.09,
+   "end": 67.77
+  },
+  {
+   "n": 14,
+   "speaker": "Anna",
+   "en": "Ich will meiner Schwester etwas schenken. Aber ich weiß nicht, was.",
+   "ar": "أريد أن أهدي أختي شيئاً. لكنني لا أعرف ماذا.",
+   "start": 68.12,
+   "end": 73.32
+  },
+  {
+   "n": 15,
+   "speaker": "Jonas",
+   "en": "Was mag sie denn?",
+   "ar": "وماذا تحب؟",
+   "start": 73.67,
+   "end": 75.19
+  },
+  {
+   "n": 16,
+   "speaker": "Anna",
+   "en": "Sie mag Bücher. Und sie mag Kaffee. Und sie mag Blumen.",
+   "ar": "تحب الكتب. وتحب القهوة. وتحب الزهور.",
+   "start": 75.54,
+   "end": 83.02
+  },
+  {
+   "n": 17,
+   "speaker": "Jonas",
+   "en": "Dann kauf ihr ein Buch.",
+   "ar": "إذاً اشتري لها كتاباً.",
+   "start": 83.37,
+   "end": 85.29
+  },
+  {
+   "n": 18,
+   "speaker": "Anna",
+   "en": "Ich bin in einer Buchhandlung. Aber es gibt zu viele Bücher.",
+   "ar": "أنا في مكتبة. لكن هناك كتب كثيرة جداً.",
+   "start": 85.64,
+   "end": 90.48
+  },
+  {
+   "n": 19,
+   "speaker": "Jonas",
+   "en": "Was liest sie gern?",
+   "ar": "وماذا تحب أن تقرأ؟",
+   "start": 90.83,
+   "end": 92.39
+  },
+  {
+   "n": 20,
+   "speaker": "Anna",
+   "en": "Romane. Aber ich kenne die deutschen Autoren nicht.",
+   "ar": "روايات. لكنني لا أعرف المؤلفين الألمان.",
+   "start": 92.74,
+   "end": 96.7
+  },
+  {
+   "n": 21,
+   "speaker": "Jonas",
+   "en": "Dann frag jemanden. Die Verkäuferin hilft dir.",
+   "ar": "إذاً اسألي أحداً. البائعة ستساعدك.",
+   "start": 97.05,
+   "end": 100.73
+  },
+  {
+   "n": 22,
+   "speaker": "Anna",
+   "en": "Die Verkäuferin? Was sage ich?",
+   "ar": "البائعة؟ وماذا أقول؟",
+   "start": 101.08,
+   "end": 103.8
+  },
+  {
+   "n": 23,
+   "speaker": "Jonas",
+   "en": "Sag: Ich suche ein Buch für meine Schwester. Sie liest gern Romane.",
+   "ar": "قولي: أبحث عن كتاب لأختي. إنها تحب قراءة الروايات.",
+   "start": 104.15,
+   "end": 110.11
+  },
+  {
+   "n": 24,
+   "speaker": "Anna",
+   "en": "Ich suche ein Buch für meine Schwester. Sie liest gern Romane.",
+   "ar": "أبحث عن كتاب لأختي. إنها تحب قراءة الروايات.",
+   "start": 110.46,
+   "end": 115.42
+  },
+  {
+   "n": 25,
+   "speaker": "Jonas",
+   "en": "Sehr gut. Und dann fragst du: Welches Buch empfehlen Sie?",
+   "ar": "ممتاز. ثم تسألين: أي كتاب تنصحين به؟",
+   "start": 115.77,
+   "end": 120.69
+  },
+  {
+   "n": 26,
+   "speaker": "Anna",
+   "en": "Welches Buch empfehlen Sie? Das ist ein neues Wort: empfehlen.",
+   "ar": "أي كتاب تنصحين به؟ هذه كلمة جديدة: ينصح.",
+   "start": 121.04,
+   "end": 125.64
+  },
+  {
+   "n": 27,
+   "speaker": "Jonas",
+   "en": "Empfehlen heißt: sagen, was gut ist.",
+   "ar": "«ينصح» تعني: يقول ما هو جيد.",
+   "start": 125.99,
+   "end": 129.39
+  },
+  {
+   "n": 28,
+   "speaker": "Anna",
+   "en": "Okay. Ich gehe jetzt zur Verkäuferin.",
+   "ar": "حسناً. سأذهب الآن إلى البائعة.",
+   "start": 129.74,
+   "end": 132.74
+  },
+  {
+   "n": 29,
+   "speaker": "Jonas",
+   "en": "Viel Glück! Und ruf mich später an.",
+   "ar": "حظاً سعيداً! واتصلي بي لاحقاً.",
+   "start": 133.09,
+   "end": 135.97
+  },
+  {
+   "n": 30,
+   "speaker": "Anna",
+   "en": "Danke. Bis später.",
+   "ar": "شكراً. إلى وقت لاحق.",
+   "start": 136.32,
+   "end": 138.48
+  },
+  {
+   "n": 31,
+   "speaker": "Jonas",
+   "en": "Und Anna? Kauf nicht das erste Buch.",
+   "ar": "وآنا؟ لا تشتري أول كتاب.",
+   "start": 138.83,
+   "end": 142.19
+  },
+  {
+   "n": 32,
+   "speaker": "Anna",
+   "en": "Warum nicht?",
+   "ar": "ولماذا لا؟",
+   "start": 142.54,
+   "end": 143.98
+  },
+  {
+   "n": 33,
+   "speaker": "Jonas",
+   "en": "Weil das erste Buch immer das teuerste ist.",
+   "ar": "لأن أول كتاب هو دائماً الأغلى.",
+   "start": 144.33,
+   "end": 148.09
+  },
+  {
+   "n": 34,
+   "speaker": "Anna",
+   "en": "Das ist ein guter Rat.",
+   "ar": "هذه نصيحة جيدة.",
+   "start": 148.44,
+   "end": 150.6
+  },
+  {
+   "n": 35,
+   "speaker": "Jonas",
+   "en": "Und schau auf den Preis. Du hast nicht viel Geld.",
+   "ar": "وانظري إلى السعر. ليس لديك مال كثير.",
+   "start": 150.95,
+   "end": 154.59
+  },
+  {
+   "n": 36,
+   "speaker": "Anna",
+   "en": "Ich schaue auf den Preis. Versprochen.",
+   "ar": "سأنظر إلى السعر. أوعدك.",
+   "start": 154.94,
+   "end": 157.74
+  },
+  {
+   "n": 37,
+   "speaker": "Jonas",
+   "en": "Dann viel Erfolg.",
+   "ar": "إذاً حظاً موفقاً.",
+   "start": 158.09,
+   "end": 159.85
+  },
+  {
+   "n": 38,
+   "speaker": "Anna",
+   "en": "Danke, Jonas. Du hilfst mir immer.",
+   "ar": "شكراً يا يوناس. أنت تساعدني دائماً.",
+   "start": 160.2,
+   "end": 162.96
+  },
+  {
+   "n": 39,
+   "speaker": "Jonas",
+   "en": "Dafür sind Nachbarn da.",
+   "ar": "لهذا يوجد الجيران.",
+   "start": 163.96,
+   "end": 166.04
+  },
+  {
+   "n": 40,
+   "speaker": "Anna",
+   "en": "Das war der erste Teil. Hören wir die wichtigen Sätze noch einmal.",
+   "ar": "كان هذا الجزء الأول. لنسمع الجمل المهمة مرة أخرى.",
+   "start": 166.39,
+   "end": 171.15
+  },
+  {
+   "n": 41,
+   "speaker": "Anna",
+   "en": "Die Stadt ist voll.",
+   "ar": "المدينة مزدحمة.",
+   "start": 171.5,
+   "end": 173.58
+  },
+  {
+   "n": 42,
+   "speaker": "Anna",
+   "en": "Ich will meiner Schwester etwas schenken.",
+   "ar": "أريد أن أهدي أختي شيئاً.",
+   "start": 173.93,
+   "end": 176.97
+  },
+  {
+   "n": 43,
+   "speaker": "Anna",
+   "en": "Sie mag Bücher und Kaffee.",
+   "ar": "تحب الكتب والقهوة.",
+   "start": 177.32,
+   "end": 180.36
+  },
+  {
+   "n": 44,
+   "speaker": "Anna",
+   "en": "Ich suche ein Buch für meine Schwester.",
+   "ar": "أبحث عن كتاب لأختي.",
+   "start": 180.71,
+   "end": 183.35
+  },
+  {
+   "n": 45,
+   "speaker": "Anna",
+   "en": "Welches Buch empfehlen Sie?",
+   "ar": "أي كتاب تنصحين به؟",
+   "start": 183.7,
+   "end": 186.06
+  },
+  {
+   "n": 46,
+   "speaker": "Anna",
+   "en": "«Schenken» braucht zwei Objekte: Ich schenke meiner Schwester ein Buch.",
+   "ar": "الفعل «يهدي» يحتاج مفعولين: أهدي أختي كتاباً.",
+   "start": 186.41,
+   "end": 192.45
+  },
+  {
+   "n": 47,
+   "speaker": "Anna",
+   "en": "Die Schwester ist im Dativ: meiner Schwester.",
+   "ar": "الأخت في حالة الجر: لأختي.",
+   "start": 192.8,
+   "end": 197.04
+  },
+  {
+   "n": 48,
+   "speaker": "Anna",
+   "en": "Das Buch ist im Akkusativ: ein Buch.",
+   "ar": "الكتاب في حالة النصب: كتاباً.",
+   "start": 197.39,
+   "end": 201.23
+  },
+  {
+   "n": 49,
+   "speaker": "Anna",
+   "en": "Das erste Buch ist immer das teuerste.",
+   "ar": "أول كتاب هو دائماً الأغلى.",
+   "start": 202.23,
+   "end": 205.27
+  },
+  {
+   "n": 50,
+   "speaker": "Jonas",
+   "en": "Und? Hast du ein Buch gefunden?",
+   "ar": "وماذا؟ هل وجدتِ كتاباً؟",
+   "start": 205.62,
+   "end": 208.22
+  },
+  {
+   "n": 51,
+   "speaker": "Anna",
+   "en": "Ja. Die Verkäuferin war sehr nett. Sie hat mir drei Bücher gezeigt.",
+   "ar": "نعم. كانت البائعة لطيفة جداً. أرَتْني ثلاثة كتب.",
+   "start": 208.57,
+   "end": 214.05
+  },
+  {
+   "n": 52,
+   "speaker": "Jonas",
+   "en": "Und welches gefällt dir?",
+   "ar": "وأيها يعجبك؟",
+   "start": 214.4,
+   "end": 216.68
+  },
+  {
+   "n": 53,
+   "speaker": "Anna",
+   "en": "Das zweite. Es ist ein Roman über eine Familie in Berlin.",
+   "ar": "الثاني. إنه رواية عن عائلة في برلين.",
+   "start": 217.03,
+   "end": 221.83
+  },
+  {
+   "n": 54,
+   "speaker": "Jonas",
+   "en": "Und der Preis?",
+   "ar": "والسعر؟",
+   "start": 222.18,
+   "end": 223.54
+  },
+  {
+   "n": 55,
+   "speaker": "Anna",
+   "en": "Vierzehn Euro. Das ist in Ordnung, oder?",
+   "ar": "أربعة عشر يورو. هذا مقبول، أليس كذلك؟",
+   "start": 223.89,
+   "end": 227.29
+  },
+  {
+   "n": 56,
+   "speaker": "Jonas",
+   "en": "Vierzehn Euro sind gut für ein Buch.",
+   "ar": "أربعة عشر يورو جيدة لكتاب.",
+   "start": 227.64,
+   "end": 230.56
+  },
+  {
+   "n": 57,
+   "speaker": "Anna",
+   "en": "Aber ich habe noch etwas gesehen.",
+   "ar": "لكنني رأيت شيئاً آخر.",
+   "start": 230.91,
+   "end": 233.35
+  },
+  {
+   "n": 58,
+   "speaker": "Jonas",
+   "en": "Was denn?",
+   "ar": "وماذا؟",
+   "start": 233.7,
+   "end": 234.86
+  },
+  {
+   "n": 59,
+   "speaker": "Anna",
+   "en": "Eine schöne Tasse. Mit Blumen darauf.",
+   "ar": "فنجاناً جميلاً. عليه زهور.",
+   "start": 235.21,
+   "end": 238.89
+  },
+  {
+   "n": 60,
+   "speaker": "Jonas",
+   "en": "Eine Tasse? Deine Schwester mag Kaffee, oder?",
+   "ar": "فنجاناً؟ أختك تحب القهوة، أليس كذلك؟",
+   "start": 239.24,
+   "end": 242.68
+  },
+  {
+   "n": 61,
+   "speaker": "Anna",
+   "en": "Ja. Und die Tasse kostet nur neun Euro.",
+   "ar": "نعم. والفنجان يكلّف تسعة يورو فقط.",
+   "start": 243.03,
+   "end": 246.55
+  },
+  {
+   "n": 62,
+   "speaker": "Jonas",
+   "en": "Dann kauf das Buch und die Tasse.",
+   "ar": "إذاً اشتري الكتاب والفنجان.",
+   "start": 246.9,
+   "end": 249.9
+  },
+  {
+   "n": 63,
+   "speaker": "Anna",
+   "en": "Beides? Das sind dreiundzwanzig Euro.",
+   "ar": "الاثنين؟ هذا ثلاثة وعشرون يورو.",
+   "start": 250.25,
+   "end": 253.85
+  },
+  {
+   "n": 64,
+   "speaker": "Jonas",
+   "en": "Das ist nicht zu viel für ein Geschenk.",
+   "ar": "هذا ليس كثيراً لهدية.",
+   "start": 254.2,
+   "end": 256.88
+  },
+  {
+   "n": 65,
+   "speaker": "Anna",
+   "en": "Du hast recht. Ich nehme beides.",
+   "ar": "أنت محق. سآخذ الاثنين.",
+   "start": 257.23,
+   "end": 259.87
+  },
+  {
+   "n": 66,
+   "speaker": "Jonas",
+   "en": "Und eine Karte?",
+   "ar": "وبطاقة؟",
+   "start": 260.22,
+   "end": 262.1
+  },
+  {
+   "n": 67,
+   "speaker": "Anna",
+   "en": "Eine Karte?",
+   "ar": "بطاقة؟",
+   "start": 262.45,
+   "end": 264.05
+  },
+  {
+   "n": 68,
+   "speaker": "Jonas",
+   "en": "Eine Geburtstagskarte oder eine kleine Karte mit einem Satz.",
+   "ar": "بطاقة عيد ميلاد أو بطاقة صغيرة بجملة واحدة.",
+   "start": 264.4,
+   "end": 269.6
+  },
+  {
+   "n": 69,
+   "speaker": "Anna",
+   "en": "Ist heute ein besonderer Tag?",
+   "ar": "هل اليوم يوم خاص؟",
+   "start": 269.95,
+   "end": 272.15
+  },
+  {
+   "n": 70,
+   "speaker": "Jonas",
+   "en": "Nein, aber eine Karte ist immer schön.",
+   "ar": "لا، لكن البطاقة جميلة دائماً.",
+   "start": 272.5,
+   "end": 275.74
+  },
+  {
+   "n": 71,
+   "speaker": "Anna",
+   "en": "Ich schreibe: Danke, dass du immer für mich da bist.",
+   "ar": "سأكتب: شكراً لأنك دائماً بجانبي.",
+   "start": 276.09,
+   "end": 280.17
+  },
+  {
+   "n": 72,
+   "speaker": "Jonas",
+   "en": "Das ist ein sehr guter Satz.",
+   "ar": "هذه جملة جيدة جداً.",
+   "start": 280.52,
+   "end": 282.84
+  },
+  {
+   "n": 73,
+   "speaker": "Anna",
+   "en": "Ich habe ihn selbst geschrieben.",
+   "ar": "لقد كتبتها بنفسي.",
+   "start": 283.19,
+   "end": 285.31
+  },
+  {
+   "n": 74,
+   "speaker": "Jonas",
+   "en": "Dann ist das Geschenk perfekt.",
+   "ar": "إذاً الهدية مثالية.",
+   "start": 285.66,
+   "end": 287.94
+  },
+  {
+   "n": 75,
+   "speaker": "Anna",
+   "en": "Ich hoffe, dass sie sich freut.",
+   "ar": "آمل أن تسعد بها.",
+   "start": 288.29,
+   "end": 291.05
+  },
+  {
+   "n": 76,
+   "speaker": "Jonas",
+   "en": "Sie freut sich bestimmt.",
+   "ar": "ستسعد بالتأكيد.",
+   "start": 292.05,
+   "end": 294.05
+  },
+  {
+   "n": 77,
+   "speaker": "Anna",
+   "en": "Das war der zweite Teil. Die wichtigen Sätze noch einmal.",
+   "ar": "كان هذا الجزء الثاني. الجمل المهمة مرة أخرى.",
+   "start": 294.4,
+   "end": 298.6
+  },
+  {
+   "n": 78,
+   "speaker": "Anna",
+   "en": "Die Verkäuferin hat mir drei Bücher gezeigt.",
+   "ar": "أرتني البائعة ثلاثة كتب.",
+   "start": 298.95,
+   "end": 302.55
+  },
+  {
+   "n": 79,
+   "speaker": "Anna",
+   "en": "Welches Buch gefällt dir?",
+   "ar": "أي كتاب يعجبك؟",
+   "start": 302.9,
+   "end": 305.14
+  },
+  {
+   "n": 80,
+   "speaker": "Anna",
+   "en": "Das zweite ist ein Roman über eine Familie.",
+   "ar": "الثاني رواية عن عائلة.",
+   "start": 305.49,
+   "end": 309.77
+  },
+  {
+   "n": 81,
+   "speaker": "Anna",
+   "en": "Vierzehn Euro sind in Ordnung.",
+   "ar": "أربعة عشر يورو مقبولة.",
+   "start": 310.12,
+   "end": 312.68
+  },
+  {
+   "n": 82,
+   "speaker": "Anna",
+   "en": "Ich nehme das Buch und die Tasse.",
+   "ar": "سآخذ الكتاب والفنجان.",
+   "start": 313.03,
+   "end": 316.27
+  },
+  {
+   "n": 83,
+   "speaker": "Anna",
+   "en": "«Gefallen» braucht den Dativ: Das Buch gefällt mir.",
+   "ar": "الفعل «يعجب» يحتاج حالة الجر: الكتاب يعجبني.",
+   "start": 316.62,
+   "end": 320.86
+  },
+  {
+   "n": 84,
+   "speaker": "Anna",
+   "en": "«Gefällt dir das Buch?» und «Das Buch gefällt mir gut».",
+   "ar": "«هل يعجبك الكتاب؟» و«الكتاب يعجبني كثيراً».",
+   "start": 321.21,
+   "end": 326.05
+  },
+  {
+   "n": 85,
+   "speaker": "Anna",
+   "en": "«Welches» fragt nach dem Buch: Welches Buch?",
+   "ar": "أداة «welches» تسأل عن الكتاب: أي كتاب؟",
+   "start": 326.4,
+   "end": 330.68
+  },
+  {
+   "n": 86,
+   "speaker": "Anna",
+   "en": "Danke, dass du immer für mich da bist.",
+   "ar": "شكراً لأنك دائماً بجانبي.",
+   "start": 331.68,
+   "end": 334.52
+  },
+  {
+   "n": 87,
+   "speaker": "Jonas",
+   "en": "Und? Hat sie sich gefreut?",
+   "ar": "وماذا؟ هل سعدت؟",
+   "start": 334.87,
+   "end": 337.23
+  },
+  {
+   "n": 88,
+   "speaker": "Anna",
+   "en": "Sehr. Sie hat das Buch sofort aufgemacht.",
+   "ar": "كثيراً. فتحت الكتاب فوراً.",
+   "start": 337.58,
+   "end": 341.9
+  },
+  {
+   "n": 89,
+   "speaker": "Jonas",
+   "en": "Und die Tasse?",
+   "ar": "والفنجان؟",
+   "start": 342.25,
+   "end": 343.89
+  },
+  {
+   "n": 90,
+   "speaker": "Anna",
+   "en": "Die Tasse hat ihr auch gefallen. Sie hat gesagt: Die ist schön!",
+   "ar": "أعجبها الفنجان أيضاً. قالت: هذا جميل!",
+   "start": 344.24,
+   "end": 348.6
+  },
+  {
+   "n": 91,
+   "speaker": "Jonas",
+   "en": "Und die Karte?",
+   "ar": "والبطاقة؟",
+   "start": 348.95,
+   "end": 350.51
+  },
+  {
+   "n": 92,
+   "speaker": "Anna",
+   "en": "Die Karte hat sie gelesen und dann hat sie mich umarmt.",
+   "ar": "قرأت البطاقة ثم عانقتني.",
+   "start": 350.86,
+   "end": 354.98
+  },
+  {
+   "n": 93,
+   "speaker": "Jonas",
+   "en": "Das ist das beste Geschenk: eine Karte mit eigenen Worten.",
+   "ar": "هذه أفضل هدية: بطاقة بكلماتك أنت.",
+   "start": 355.33,
+   "end": 359.73
+  },
+  {
+   "n": 94,
+   "speaker": "Anna",
+   "en": "Sie hat gesagt, dass sie mich im Sommer besucht.",
+   "ar": "قالت إنها ستزورني في الصيف.",
+   "start": 360.08,
+   "end": 363.6
+  },
+  {
+   "n": 95,
+   "speaker": "Jonas",
+   "en": "Das ist schön. Dann sehen sich die Kinder auch.",
+   "ar": "هذا جميل. حينها يرى الأطفال بعضهم أيضاً.",
+   "start": 363.95,
+   "end": 367.35
+  },
+  {
+   "n": 96,
+   "speaker": "Anna",
+   "en": "Ja. Und ich muss dann kochen.",
+   "ar": "نعم. وحينها يجب أن أطبخ أنا.",
+   "start": 367.7,
+   "end": 370.22
+  },
+  {
+   "n": 97,
+   "speaker": "Jonas",
+   "en": "Kannst du kochen?",
+   "ar": "هل تستطيعين الطبخ؟",
+   "start": 370.57,
+   "end": 372.25
+  },
+  {
+   "n": 98,
+   "speaker": "Anna",
+   "en": "Ein bisschen. Reis, Suppe, Hähnchen.",
+   "ar": "قليلاً. أرز، شوربة، دجاج.",
+   "start": 372.6,
+   "end": 376.4
+  },
+  {
+   "n": 99,
+   "speaker": "Jonas",
+   "en": "Das ist genug. Niemand erwartet ein Restaurant.",
+   "ar": "هذا يكفي. لا أحد يتوقع مطعماً.",
+   "start": 376.75,
+   "end": 380.27
+  },
+  {
+   "n": 100,
+   "speaker": "Anna",
+   "en": "Meine Schwester kocht besser als ich.",
+   "ar": "أختي تطبخ أفضل مني.",
+   "start": 380.62,
+   "end": 383.94
+  },
+  {
+   "n": 101,
+   "speaker": "Jonas",
+   "en": "Dann kocht sie, und du kaufst das Geschenk.",
+   "ar": "إذاً هي تطبخ، وأنت تشترين الهدية.",
+   "start": 384.29,
+   "end": 387.85
+  },
+  {
+   "n": 102,
+   "speaker": "Anna",
+   "en": "Abgemacht.",
+   "ar": "اتفقنا.",
+   "start": 388.2,
+   "end": 389.52
+  },
+  {
+   "n": 103,
+   "speaker": "Jonas",
+   "en": "Und wann fährst du zurück?",
+   "ar": "ومتى تعودين؟",
+   "start": 389.87,
+   "end": 391.75
+  },
+  {
+   "n": 104,
+   "speaker": "Anna",
+   "en": "Morgen um sieben. Der Zug ist um sieben Uhr zehn.",
+   "ar": "غداً في السابعة. القطار في السابعة وعشر دقائق.",
+   "start": 392.1,
+   "end": 396.54
+  },
+  {
+   "n": 105,
+   "speaker": "Jonas",
+   "en": "Hast du schon eine Fahrkarte?",
+   "ar": "هل لديك تذكرة بالفعل؟",
+   "start": 396.89,
+   "end": 398.77
+  },
+  {
+   "n": 106,
+   "speaker": "Anna",
+   "en": "Ja, ich habe sie gestern gekauft. Diesmal ohne Umsteigen.",
+   "ar": "نعم، اشتريتها أمس. هذه المرة بدون تغيير قطار.",
+   "start": 399.12,
+   "end": 403.88
+  },
+  {
+   "n": 107,
+   "speaker": "Jonas",
+   "en": "Ohne Umsteigen ist besser.",
+   "ar": "بدون تغيير أفضل.",
+   "start": 404.23,
+   "end": 406.67
+  },
+  {
+   "n": 108,
+   "speaker": "Anna",
+   "en": "Viel besser. Ich muss nicht rennen.",
+   "ar": "أفضل بكثير. لن أضطر إلى الركض.",
+   "start": 407.02,
+   "end": 409.74
+  },
+  {
+   "n": 109,
+   "speaker": "Jonas",
+   "en": "Und das Geschenk hat sie bekommen.",
+   "ar": "وقد حصلت على الهدية.",
+   "start": 410.09,
+   "end": 412.41
+  },
+  {
+   "n": 110,
+   "speaker": "Anna",
+   "en": "Ja. Ich bin zufrieden.",
+   "ar": "نعم. أنا راضية.",
+   "start": 413.41,
+   "end": 415.73
+  },
+  {
+   "n": 111,
+   "speaker": "Anna",
+   "en": "Das war der dritte Teil. Die wichtigen Sätze noch einmal.",
+   "ar": "كان هذا الجزء الثالث. الجمل المهمة مرة أخرى.",
+   "start": 416.08,
+   "end": 420.12
+  },
+  {
+   "n": 112,
+   "speaker": "Anna",
+   "en": "Sie hat das Buch sofort aufgemacht.",
+   "ar": "فتحت الكتاب فوراً.",
+   "start": 420.47,
+   "end": 423.39
+  },
+  {
+   "n": 113,
+   "speaker": "Anna",
+   "en": "Die Tasse hat ihr auch gefallen.",
+   "ar": "أعجبها الفنجان أيضاً.",
+   "start": 423.74,
+   "end": 425.98
+  },
+  {
+   "n": 114,
+   "speaker": "Anna",
+   "en": "Die Karte hat sie gelesen.",
+   "ar": "قرأت البطاقة.",
+   "start": 426.33,
+   "end": 428.69
+  },
+  {
+   "n": 115,
+   "speaker": "Anna",
+   "en": "Sie hat gesagt, dass sie mich im Sommer besucht.",
+   "ar": "قالت إنها ستزورني في الصيف.",
+   "start": 429.04,
+   "end": 432.36
+  },
+  {
+   "n": 116,
+   "speaker": "Anna",
+   "en": "Ich fahre morgen um sieben zurück.",
+   "ar": "سأعود غداً في السابعة.",
+   "start": 432.71,
+   "end": 435.71
+  },
+  {
+   "n": 117,
+   "speaker": "Anna",
+   "en": "«Umarmen» heißt: die Arme um jemanden legen.",
+   "ar": "الفعل «يعانق» يعني: أن تضع ذراعيك حول أحد.",
+   "start": 436.06,
+   "end": 440.34
+  },
+  {
+   "n": 118,
+   "speaker": "Anna",
+   "en": "«Besuchen» heißt: zu jemandem kommen.",
+   "ar": "الفعل «يزور» يعني: أن تأتي إلى أحد.",
+   "start": 440.69,
+   "end": 444.37
+  },
+  {
+   "n": 119,
+   "speaker": "Anna",
+   "en": "Diesmal ohne Umsteigen.",
+   "ar": "هذه المرة بدون تغيير قطار.",
+   "start": 444.72,
+   "end": 447.0
+  },
+  {
+   "n": 120,
+   "speaker": "Anna",
+   "en": "Ich bin zufrieden.",
+   "ar": "أنا راضية.",
+   "start": 448.0,
+   "end": 449.64
+  },
+  {
+   "n": 121,
+   "speaker": "Anna",
+   "en": "Jetzt eine kurze Übung zum Hören. Zuerst langsam.",
+   "ar": "الآن تمرين قصير على الاستماع. أولاً ببطء.",
+   "start": 449.99,
+   "end": 454.59
+  },
+  {
+   "n": 122,
+   "speaker": "Jonas",
+   "en": "Was hast du deiner Schwester geschenkt?",
+   "ar": "ماذا أهديتِ أختك؟",
+   "start": 454.94,
+   "end": 457.34
+  },
+  {
+   "n": 123,
+   "speaker": "Anna",
+   "en": "Ein Buch, eine Tasse und eine Karte.",
+   "ar": "كتاباً وفنجاناً وبطاقة.",
+   "start": 457.69,
+   "end": 461.85
+  },
+  {
+   "n": 124,
+   "speaker": "Jonas",
+   "en": "Hat es ihr gefallen?",
+   "ar": "هل أعجبها؟",
+   "start": 462.2,
+   "end": 463.84
+  },
+  {
+   "n": 125,
+   "speaker": "Anna",
+   "en": "Ja, sehr. Sie hat sich gefreut.",
+   "ar": "نعم، كثيراً. لقد سعدت.",
+   "start": 464.19,
+   "end": 467.39
+  },
+  {
+   "n": 126,
+   "speaker": "Jonas",
+   "en": "Und wann kommst du zurück?",
+   "ar": "ومتى تعودين؟",
+   "start": 467.74,
+   "end": 469.62
+  },
+  {
+   "n": 127,
+   "speaker": "Anna",
+   "en": "Morgen um sieben, ohne Umsteigen.",
+   "ar": "غداً في السابعة، بدون تغيير قطار.",
+   "start": 470.62,
+   "end": 474.06
+  },
+  {
+   "n": 128,
+   "speaker": "Anna",
+   "en": "Und jetzt noch einmal, etwas schneller.",
+   "ar": "والآن مرة أخرى، أسرع قليلاً.",
+   "start": 474.41,
+   "end": 477.29
+  },
+  {
+   "n": 129,
+   "speaker": "Jonas",
+   "en": "Was hast du deiner Schwester geschenkt?",
+   "ar": "ماذا أهديتِ أختك؟",
+   "start": 477.64,
+   "end": 480.04
+  },
+  {
+   "n": 130,
+   "speaker": "Anna",
+   "en": "Ein Buch, eine Tasse und eine Karte.",
+   "ar": "كتاباً وفنجاناً وبطاقة.",
+   "start": 480.39,
+   "end": 484.79
+  },
+  {
+   "n": 131,
+   "speaker": "Jonas",
+   "en": "Hat es ihr gefallen?",
+   "ar": "هل أعجبها؟",
+   "start": 485.14,
+   "end": 486.7
+  },
+  {
+   "n": 132,
+   "speaker": "Anna",
+   "en": "Ja, sehr. Sie hat sich gefreut.",
+   "ar": "نعم، كثيراً. لقد سعدت.",
+   "start": 487.05,
+   "end": 490.29
+  },
+  {
+   "n": 133,
+   "speaker": "Jonas",
+   "en": "Und wann kommst du zurück?",
+   "ar": "ومتى تعودين؟",
+   "start": 490.64,
+   "end": 492.72
+  },
+  {
+   "n": 134,
+   "speaker": "Anna",
+   "en": "Morgen um sieben, ohne Umsteigen.",
+   "ar": "غداً في السابعة، بدون تغيير قطار.",
+   "start": 493.72,
+   "end": 497.08
+  },
+  {
+   "n": 135,
+   "speaker": "Anna",
+   "en": "Schnelle Wiederholung. Vier Fragen zur Geschichte, und ihr antwortet laut.",
+   "ar": "تكرار سريع. أربعة أسئلة عن القصة، وأنتم تجيبون بصوت عالٍ.",
+   "start": 497.43,
+   "end": 502.83
+  },
+  {
+   "n": 136,
+   "speaker": "Anna",
+   "en": "Was will Anna ihrer Schwester schenken? Ihre Runde.",
+   "ar": "ماذا تريد آنا أن تهدي أختها؟ دوركم.",
+   "start": 503.18,
+   "end": 507.54
+  },
+  {
+   "n": 137,
+   "speaker": "Anna",
+   "en": "Ein Buch und eine Tasse.",
+   "ar": "كتاباً وفنجاناً.",
+   "start": 513.22,
+   "end": 516.02
+  },
+  {
+   "n": 138,
+   "speaker": "Anna",
+   "en": "Wie viel kostet das Buch? Ihre Runde.",
+   "ar": "كم يكلّف الكتاب؟ دوركم.",
+   "start": 516.37,
+   "end": 520.13
+  },
+  {
+   "n": 139,
+   "speaker": "Anna",
+   "en": "Vierzehn Euro.",
+   "ar": "أربعة عشر يورو.",
+   "start": 525.81,
+   "end": 527.57
+  },
+  {
+   "n": 140,
+   "speaker": "Anna",
+   "en": "Was steht auf der Karte? Ihre Runde.",
+   "ar": "وماذا في البطاقة؟ دوركم.",
+   "start": 527.92,
+   "end": 530.96
+  },
+  {
+   "n": 141,
+   "speaker": "Anna",
+   "en": "Danke, dass du immer für mich da bist.",
+   "ar": "شكراً لأنك دائماً بجانبي.",
+   "start": 536.64,
+   "end": 539.6
+  },
+  {
+   "n": 142,
+   "speaker": "Anna",
+   "en": "Wann fährt Anna zurück? Ihre Runde.",
+   "ar": "متى تعود آنا؟ دوركم.",
+   "start": 539.95,
+   "end": 543.47
+  },
+  {
+   "n": 143,
+   "speaker": "Anna",
+   "en": "Morgen um sieben.",
+   "ar": "غداً في السابعة.",
+   "start": 544.47,
+   "end": 546.47
+  },
+  {
+   "n": 144,
+   "speaker": "Anna",
+   "en": "Ein letzter Punkt: das Verb «gefallen». Hört die Beispiele.",
+   "ar": "نقطة أخيرة: الفعل «يعجب». استمعوا إلى الأمثلة.",
+   "start": 546.82,
+   "end": 551.86
+  },
+  {
+   "n": 145,
+   "speaker": "Anna",
+   "en": "Das Buch gefällt mir.",
+   "ar": "الكتاب يعجبني.",
+   "start": 552.21,
+   "end": 554.25
+  },
+  {
+   "n": 146,
+   "speaker": "Anna",
+   "en": "Die Tasse gefällt mir auch.",
+   "ar": "الفنجان يعجبني أيضاً.",
+   "start": 554.6,
+   "end": 556.72
+  },
+  {
+   "n": 147,
+   "speaker": "Anna",
+   "en": "Gefällt dir das Buch?",
+   "ar": "هل يعجبك الكتاب؟",
+   "start": 557.07,
+   "end": 558.99
+  },
+  {
+   "n": 148,
+   "speaker": "Anna",
+   "en": "Das Buch gefällt meiner Schwester.",
+   "ar": "الكتاب يعجب أختي.",
+   "start": 559.34,
+   "end": 562.46
+  },
+  {
+   "n": 149,
+   "speaker": "Anna",
+   "en": "«Gefallen» braucht den Dativ: mir, dir, ihm, ihr.",
+   "ar": "الفعل «gefallen» يحتاج حالة الجر: لي، لك، له، لها.",
+   "start": 562.81,
+   "end": 569.13
+  },
+  {
+   "n": 150,
+   "speaker": "Anna",
+   "en": "Achtung: Das Subjekt ist das Ding. «Das Buch gefällt mir», nicht «ich gefalle das Buch».",
+   "ar": "انتبهوا: الفاعل هو الشيء، لا الشخص.",
+   "start": 570.13,
+   "end": 577.85
+  },
+  {
+   "n": 151,
+   "speaker": "Anna",
+   "en": "Acht Sätze zum Schluss. Sprecht nach, ohne zu lesen.",
+   "ar": "ثماني جمل في الختام. كرّروا دون أن تقرؤوا.",
+   "start": 578.2,
+   "end": 582.68
+  },
+  {
+   "n": 152,
+   "speaker": "Anna",
+   "en": "Ich will meiner Schwester etwas schenken.",
+   "ar": "أريد أن أهدي أختي شيئاً.",
+   "start": 583.03,
+   "end": 585.71
+  },
+  {
+   "n": 153,
+   "speaker": "Anna",
+   "en": "Die Stadt ist voll.",
+   "ar": "المدينة مزدحمة.",
+   "start": 586.06,
+   "end": 588.18
+  },
+  {
+   "n": 154,
+   "speaker": "Anna",
+   "en": "Ich suche ein Buch für meine Schwester.",
+   "ar": "أبحث عن كتاب لأختي.",
+   "start": 588.53,
+   "end": 591.33
+  },
+  {
+   "n": 155,
+   "speaker": "Anna",
+   "en": "Welches Buch empfehlen Sie?",
+   "ar": "أي كتاب تنصحين به؟",
+   "start": 591.68,
+   "end": 594.16
+  },
+  {
+   "n": 156,
+   "speaker": "Anna",
+   "en": "Das Buch gefällt mir.",
+   "ar": "الكتاب يعجبني.",
+   "start": 594.51,
+   "end": 596.35
+  },
+  {
+   "n": 157,
+   "speaker": "Anna",
+   "en": "Ich nehme das Buch und die Tasse.",
+   "ar": "سآخذ الكتاب والفنجان.",
+   "start": 596.7,
+   "end": 599.74
+  },
+  {
+   "n": 158,
+   "speaker": "Anna",
+   "en": "Sie hat sich gefreut.",
+   "ar": "لقد سعدت.",
+   "start": 600.09,
+   "end": 602.01
+  },
+  {
+   "n": 159,
+   "speaker": "Anna",
+   "en": "Ich fahre morgen zurück.",
+   "ar": "سأعود غداً.",
+   "start": 603.01,
+   "end": 605.09
+  },
+  {
+   "n": 160,
+   "speaker": "Anna",
+   "en": "Letzte Übung: sechs Sätze über Geschenke.",
+   "ar": "التمرين الأخير: ست جمل عن الهدايا.",
+   "start": 605.44,
+   "end": 609.64
+  },
+  {
+   "n": 161,
+   "speaker": "Anna",
+   "en": "Ich schenke meiner Mutter Blumen.",
+   "ar": "أهدي أمي زهوراً.",
+   "start": 609.99,
+   "end": 612.55
+  },
+  {
+   "n": 162,
+   "speaker": "Anna",
+   "en": "Meinem Bruder schenke ich ein Buch.",
+   "ar": "أهدي أخي كتاباً.",
+   "start": 612.9,
+   "end": 615.78
+  },
+  {
+   "n": 163,
+   "speaker": "Anna",
+   "en": "Diese Tasse gefällt mir sehr.",
+   "ar": "هذا الفنجان يعجبني كثيراً.",
+   "start": 616.13,
+   "end": 618.57
+  },
+  {
+   "n": 164,
+   "speaker": "Anna",
+   "en": "Eine Karte mit eigenen Worten ist schön.",
+   "ar": "البطاقة بكلماتك أنت جميلة.",
+   "start": 618.92,
+   "end": 622.16
+  },
+  {
+   "n": 165,
+   "speaker": "Anna",
+   "en": "Geschenke müssen nicht teuer sein.",
+   "ar": "الهدايا لا يجب أن تكون غالية.",
+   "start": 622.51,
+   "end": 625.23
+  },
+  {
+   "n": 166,
+   "speaker": "Anna",
+   "en": "Ich kaufe gern kleine Sachen.",
+   "ar": "أحب شراء الأشياء الصغيرة.",
+   "start": 626.23,
+   "end": 629.11
+  },
+  {
+   "n": 167,
+   "speaker": "Anna",
+   "en": "Jetzt ist Zeit für die Wiederholung. Zehn wichtige Sätze.",
+   "ar": "الآن وقت التكرار. عشر جمل مهمة.",
+   "start": 629.46,
+   "end": 633.9
+  },
+  {
+   "n": 168,
+   "speaker": "Anna",
+   "en": "Ich sage jeden Satz zweimal. Beim zweiten Mal sprecht ihr mit.",
+   "ar": "أقول كل جملة مرتين. في المرة الثانية تكرّرون معي.",
+   "start": 634.25,
+   "end": 639.33
+  },
+  {
+   "n": 169,
+   "speaker": "Anna",
+   "en": "Nummer eins. Ich will meiner Schwester etwas schenken.",
+   "ar": "الجملة الأولى: أريد أن أهدي أختي شيئاً.",
+   "start": 639.68,
+   "end": 644.2
+  },
+  {
+   "n": 170,
+   "speaker": "Anna",
+   "en": "Noch einmal: Ich will meiner Schwester etwas schenken. Ihre Runde.",
+   "ar": "ومرة أخرى: أريد أن أهدي أختي شيئاً. دوركم.",
+   "start": 644.55,
+   "end": 650.11
+  },
+  {
+   "n": 171,
+   "speaker": "Anna",
+   "en": "Nummer zwei. Die Stadt ist voll.",
+   "ar": "الجملة الثانية: المدينة مزدحمة.",
+   "start": 655.79,
+   "end": 658.79
+  },
+  {
+   "n": 172,
+   "speaker": "Anna",
+   "en": "Noch einmal: Die Stadt ist voll. Ihre Runde.",
+   "ar": "ومرة أخرى: المدينة مزدحمة. دوركم.",
+   "start": 659.14,
+   "end": 663.34
+  },
+  {
+   "n": 173,
+   "speaker": "Anna",
+   "en": "Nummer drei. Ich suche ein Buch für meine Schwester.",
+   "ar": "الجملة الثالثة: أبحث عن كتاب لأختي.",
+   "start": 669.02,
+   "end": 673.3
+  },
+  {
+   "n": 174,
+   "speaker": "Anna",
+   "en": "Noch einmal: Ich suche ein Buch für meine Schwester. Ihre Runde.",
+   "ar": "ومرة أخرى: أبحث عن كتاب لأختي. دوركم.",
+   "start": 673.65,
+   "end": 680.37
+  },
+  {
+   "n": 175,
+   "speaker": "Anna",
+   "en": "Nummer vier. Welches Buch empfehlen Sie?",
+   "ar": "الجملة الرابعة: أي كتاب تنصحين به؟",
+   "start": 686.05,
+   "end": 689.41
+  },
+  {
+   "n": 176,
+   "speaker": "Anna",
+   "en": "Noch einmal: Welches Buch empfehlen Sie? Ihre Runde.",
+   "ar": "ومرة أخرى: أي كتاب تنصحين به؟ دوركم.",
+   "start": 689.76,
+   "end": 694.68
+  },
+  {
+   "n": 177,
+   "speaker": "Anna",
+   "en": "Nummer fünf. Das Buch gefällt mir.",
+   "ar": "الجملة الخامسة: الكتاب يعجبني.",
+   "start": 700.36,
+   "end": 703.72
+  },
+  {
+   "n": 178,
+   "speaker": "Anna",
+   "en": "Noch einmal: Das Buch gefällt mir. Ihre Runde.",
+   "ar": "ومرة أخرى: الكتاب يعجبني. دوركم.",
+   "start": 704.07,
+   "end": 709.03
+  },
+  {
+   "n": 179,
+   "speaker": "Anna",
+   "en": "Nummer sechs. Die Tasse kostet neun Euro.",
+   "ar": "الجملة السادسة: الفنجان يكلّف تسعة يورو.",
+   "start": 714.71,
+   "end": 719.19
+  },
+  {
+   "n": 180,
+   "speaker": "Anna",
+   "en": "Noch einmal: Die Tasse kostet neun Euro. Ihre Runde.",
+   "ar": "ومرة أخرى: الفنجان يكلّف تسعة يورو. دوركم.",
+   "start": 719.54,
+   "end": 725.14
+  },
+  {
+   "n": 181,
+   "speaker": "Anna",
+   "en": "Nummer sieben. Ich nehme das Buch und die Tasse.",
+   "ar": "الجملة السابعة: سآخذ الكتاب والفنجان.",
+   "start": 730.82,
+   "end": 735.18
+  },
+  {
+   "n": 182,
+   "speaker": "Anna",
+   "en": "Noch einmal: Ich nehme das Buch und die Tasse. Ihre Runde.",
+   "ar": "ومرة أخرى: سآخذ الكتاب والفنجان. دوركم.",
+   "start": 735.53,
+   "end": 741.45
+  },
+  {
+   "n": 183,
+   "speaker": "Anna",
+   "en": "Nummer acht. Sie hat sich gefreut.",
+   "ar": "الجملة الثامنة: لقد سعدت.",
+   "start": 747.13,
+   "end": 750.25
+  },
+  {
+   "n": 184,
+   "speaker": "Anna",
+   "en": "Noch einmal: Sie hat sich gefreut. Ihre Runde.",
+   "ar": "ومرة أخرى: لقد سعدت. دوركم.",
+   "start": 750.6,
+   "end": 755.08
+  },
+  {
+   "n": 185,
+   "speaker": "Anna",
+   "en": "Nummer neun. Ich fahre morgen zurück.",
+   "ar": "الجملة التاسعة: سأعود غداً.",
+   "start": 760.76,
+   "end": 764.28
+  },
+  {
+   "n": 186,
+   "speaker": "Anna",
+   "en": "Noch einmal: Ich fahre morgen zurück. Ihre Runde.",
+   "ar": "ومرة أخرى: سأعود غداً. دوركم.",
+   "start": 764.63,
+   "end": 769.27
+  },
+  {
+   "n": 187,
+   "speaker": "Anna",
+   "en": "Nummer zehn. Ich bin zufrieden.",
+   "ar": "الجملة العاشرة: أنا راضية.",
+   "start": 774.95,
+   "end": 778.15
+  },
+  {
+   "n": 188,
+   "speaker": "Anna",
+   "en": "Noch einmal: Ich bin zufrieden. Ihre Runde.",
+   "ar": "ومرة أخرى: أنا راضية. دوركم.",
+   "start": 779.15,
+   "end": 783.51
+  },
+  {
+   "n": 189,
+   "speaker": "Anna",
+   "en": "Das sind eure Hausaufgaben für heute.",
+   "ar": "هذه واجباتكم لليوم.",
+   "start": 789.19,
+   "end": 791.99
+  },
+  {
+   "n": 190,
+   "speaker": "Anna",
+   "en": "Aufgabe eins: schreibt fünf Sätze über ein Geschenk.",
+   "ar": "المهمة الأولى: اكتبوا خمس جمل عن هدية.",
+   "start": 792.34,
+   "end": 797.34
+  },
+  {
+   "n": 191,
+   "speaker": "Anna",
+   "en": "Aufgabe zwei: übt «gefallen» mit mir, dir, ihm, ihr.",
+   "ar": "المهمة الثانية: تدرّبوا على الفعل «يعجب» مع الضمائر: لي، لك، له، لها.",
+   "start": 797.69,
+   "end": 805.37
+  },
+  {
+   "n": 192,
+   "speaker": "Anna",
+   "en": "Aufgabe drei: schreibt eine kurze Karte mit drei Sätzen.",
+   "ar": "المهمة الثالثة: اكتبوا بطاقة قصيرة من ثلاث جمل.",
+   "start": 805.72,
+   "end": 810.84
+  },
+  {
+   "n": 193,
+   "speaker": "Anna",
+   "en": "Aufgabe vier: hört diese Folge noch einmal, ohne den Text zu lesen.",
+   "ar": "المهمة الرابعة: استمعوا إلى هذه الحلقة مرة أخرى دون أن تقرؤوا النص.",
+   "start": 811.19,
+   "end": 816.59
+  },
+  {
+   "n": 194,
+   "speaker": "Anna",
+   "en": "Sprecht eure Sätze heute dreimal laut. Laut ist wichtig.",
+   "ar": "قولوا جملكم بصوت عالٍ ثلاث مرات اليوم. الصوت العالي مهم.",
+   "start": 816.94,
+   "end": 821.94
+  },
+  {
+   "n": 195,
+   "speaker": "Anna",
+   "en": "Wenn einige Teile schwierig waren, hört die Folge morgen noch einmal.",
+   "ar": "إذا كانت بعض الأجزاء صعبة، فاستمعوا إلى الحلقة غداً مرة أخرى.",
+   "start": 822.29,
+   "end": 827.73
+  },
+  {
+   "n": 196,
+   "speaker": "Anna",
+   "en": "In der nächsten Folge hat Anna ein Problem mit der Heizung, und der Hausmeister kommt nicht.",
+   "ar": "في الحلقة القادمة تواجه آنا مشكلة في التدفئة، ولا يأتي مدير البناية.",
+   "start": 828.08,
+   "end": 833.8
+  },
+  {
+   "n": 197,
+   "speaker": "Anna",
+   "en": "Dieser Podcast ist Teil eurer Reise mit euren täglichen Videos.",
+   "ar": "هذا البودكاست جزء من رحلتكم مع فيديوهاتكم اليومية.",
+   "start": 834.15,
+   "end": 839.47
+  },
+  {
+   "n": 198,
+   "speaker": "Anna",
+   "en": "Seht euer Video jeden Tag, lernt eure Sätze und sprecht laut.",
+   "ar": "شاهدوا فيديوهاتكم كل يوم، وتعلّموا جملكم، وتحدثوا بصوت عالٍ.",
+   "start": 839.82,
+   "end": 845.42
+  },
+  {
+   "n": 199,
+   "speaker": "Anna",
+   "en": "Stück für Stück, Tag für Tag werdet ihr Deutsch sprechen.",
+   "ar": "قطعة بعد قطعة، ويوماً بعد يوم، ستتحدثون الألمانية.",
+   "start": 845.77,
+   "end": 850.81
+  },
+  {
+   "n": 200,
+   "speaker": "Anna",
+   "en": "Danke, dass ihr «Deutsch Einfach» gehört habt, Niveau A2.",
+   "ar": "شكراً لاستماعكم إلى «دويتش أينفاخ»، المستوى المبتدئ الثاني.",
+   "start": 851.16,
+   "end": 856.28
+  },
+  {
+   "n": 201,
+   "speaker": "Anna",
+   "en": "Weiter üben, weiter lächeln, bis bald.",
+   "ar": "واصلوا التمرين، وواصلوا الابتسام، إلى اللقاء قريباً.",
+   "start": 856.63,
+   "end": 860.59
+  },
+  {
+   "n": 202,
+   "speaker": "Anna",
+   "en": "Ein letztes Mal unser Motto: hören, wiederholen, behalten.",
+   "ar": "وللمرة الأخيرة شعارنا: استمعوا، وكرّروا، واحفظوا.",
+   "start": 860.94,
+   "end": 866.5
+  },
+  {
+   "n": 203,
+   "speaker": "Anna",
+   "en": "Hören. Wiederholen. Behalten.",
+   "ar": "استمعوا. كرّروا. احفظوا.",
+   "start": 866.85,
+   "end": 870.21
+  },
+  {
+   "n": 204,
+   "speaker": "Anna",
+   "en": "Bis zur nächsten Folge bei «Deutsch Einfach».",
+   "ar": "إلى الحلقة القادمة في «دويتش أينفاخ».",
+   "start": 870.56,
+   "end": 873.96
+  }
+ ],
+ "lineAudio": {
+  "base": "https://raw.githubusercontent.com/ahmedelzeaky85/german-podcasts-a2/main/ep07/lines/",
+  "ext": "mp3",
+  "count": 204,
+  "ver": "0c5d154c",
+  "prefix": "de-a2-ep07"
+ }
+}
