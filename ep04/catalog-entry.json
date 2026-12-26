@@ -1,0 +1,1696 @@
+{
+ "id": "de-a2-ep04",
+ "kind": "podcast",
+ "level": "A2",
+ "order": 4,
+ "titleEn": "Der erste Elternabend",
+ "titleAr": "أول اجتماع للآباء",
+ "productionStatus": "ready",
+ "voiceRevision": "de-aoede-charon-1",
+ "producerReleaseHold": false,
+ "releaseStatus": "preview_ready",
+ "holdReasons": [],
+ "durationSeconds": 947.59,
+ "renditions": [
+  {
+   "quality": "720p",
+   "url": "https://raw.githubusercontent.com/ahmedelzeaky85/german-podcasts-a2/main/ep04/720.mp4",
+   "bytes": 22664465,
+   "producerVerified": false,
+   "sha256": "c722a342f1892bc45affc59449f9310f5a73323dce80b39493536bc820abd6b4"
+  },
+  {
+   "quality": "480p",
+   "url": "https://raw.githubusercontent.com/ahmedelzeaky85/german-podcasts-a2/main/ep04/480.mp4",
+   "bytes": 15857606,
+   "producerVerified": false,
+   "sha256": "dff768b158d4ea9b8599d76d7ceaf916b21d736f212add7ae6b84efba284cafc"
+  },
+  {
+   "quality": "240p",
+   "url": "https://raw.githubusercontent.com/ahmedelzeaky85/german-podcasts-a2/main/ep04/240.mp4",
+   "bytes": 12822658,
+   "producerVerified": false,
+   "sha256": "b118af89e3a4a809aa3c005cfeb91651039abc8008f057836ce927dd8e4687e0"
+  }
+ ],
+ "missing": [
+  "quizzes"
+ ],
+ "sentences": [],
+ "quiz": [],
+ "quizAvailable": false,
+ "arVtt": "https://raw.githubusercontent.com/ahmedelzeaky85/german-podcasts-a2/main/ep04/ep04.ar.vtt",
+ "mediaNeedsReverify": false,
+ "contentMissing": false,
+ "format": "dialogue",
+ "transcript": [
+  {
+   "n": 1,
+   "speaker": "Anna",
+   "en": "Hallo und willkommen zurück bei «Deutsch Einfach», dem Podcast, der euch Deutsch Schritt für Schritt beibringt.",
+   "ar": "أهلاً بعودتكم إلى «دويتش أينفاخ»، البودكاست الذي يعلّمكم الألمانية خطوة بخطوة.",
+   "start": 0.0,
+   "end": 7.24
+  },
+  {
+   "n": 2,
+   "speaker": "Anna",
+   "en": "Das ist Niveau A2, Folge vier.",
+   "ar": "هذا المستوى المبتدئ الثاني، الحلقة الرابعة.",
+   "start": 7.59,
+   "end": 11.07
+  },
+  {
+   "n": 3,
+   "speaker": "Anna",
+   "en": "Anna ist umgezogen, und ihre Kinder gehen in eine neue Schule.",
+   "ar": "انتقلت آنا إلى شقة جديدة، وأطفالها يذهبون إلى مدرسة جديدة.",
+   "start": 11.42,
+   "end": 16.54
+  },
+  {
+   "n": 4,
+   "speaker": "Anna",
+   "en": "Heute Abend ist der erste Elternabend. Anna ist ein bisschen nervös.",
+   "ar": "هذا المساء أول اجتماع للآباء. آنا متوترة قليلاً.",
+   "start": 16.89,
+   "end": 22.53
+  },
+  {
+   "n": 5,
+   "speaker": "Anna",
+   "en": "Die Geschichte heißt «Der erste Elternabend».",
+   "ar": "القصة عنوانها «أول اجتماع للآباء».",
+   "start": 22.88,
+   "end": 26.52
+  },
+  {
+   "n": 6,
+   "speaker": "Anna",
+   "en": "Jonas hilft Anna bei den Fragen, und danach erzählt sie ihm alles.",
+   "ar": "يساعد يوناس آنا في الأسئلة، وبعد ذلك تحكي له كل شيء.",
+   "start": 26.87,
+   "end": 31.87
+  },
+  {
+   "n": 7,
+   "speaker": "Anna",
+   "en": "Hört das Gespräch, dann hört es noch einmal und sprecht laut nach.",
+   "ar": "استمعوا إلى المحادثة، ثم استمعوا إليها مرة أخرى وكرّروا بصوت عالٍ.",
+   "start": 32.22,
+   "end": 37.66
+  },
+  {
+   "n": 8,
+   "speaker": "Anna",
+   "en": "Die Geschichte hat drei Teile. Nach jedem Teil wiederhole ich die wichtigen Sätze.",
+   "ar": "القصة من ثلاثة أجزاء. بعد كل جزء أكرّر الجمل المهمة.",
+   "start": 38.01,
+   "end": 44.25
+  },
+  {
+   "n": 9,
+   "speaker": "Anna",
+   "en": "Am Ende wiederholen wir zusammen zehn Sätze, und ihr antwortet laut.",
+   "ar": "في النهاية نكرّر معاً عشر جمل، وأنتم تجيبون بصوت عالٍ.",
+   "start": 44.6,
+   "end": 50.84
+  },
+  {
+   "n": 10,
+   "speaker": "Anna",
+   "en": "Seid ihr bereit? Fangen wir an.",
+   "ar": "هل أنتم مستعدون؟ لنبدأ.",
+   "start": 51.84,
+   "end": 54.48
+  },
+  {
+   "n": 11,
+   "speaker": "Anna",
+   "en": "Jonas, ich habe heute Abend den ersten Elternabend. Ich weiß nicht, was ich fragen soll.",
+   "ar": "يوناس، لديّ هذا المساء أول اجتماع للآباء. لا أعرف ماذا أسأل.",
+   "start": 54.83,
+   "end": 60.63
+  },
+  {
+   "n": 12,
+   "speaker": "Jonas",
+   "en": "Das ist normal. Alle Eltern sind am Anfang unsicher.",
+   "ar": "هذا طبيعي. كل الآباء غير واثقين في البداية.",
+   "start": 60.98,
+   "end": 65.1
+  },
+  {
+   "n": 13,
+   "speaker": "Anna",
+   "en": "Die Lehrerin spricht bestimmt schnell.",
+   "ar": "المدرّسة ستتحدث بسرعة بالتأكيد.",
+   "start": 65.45,
+   "end": 68.33
+  },
+  {
+   "n": 14,
+   "speaker": "Jonas",
+   "en": "Vielleicht. Aber du kannst Fragen stellen. Fragen sind immer gut.",
+   "ar": "ربما. لكنك تستطيعين أن تسألي. الأسئلة جيدة دائماً.",
+   "start": 68.68,
+   "end": 73.52
+  },
+  {
+   "n": 15,
+   "speaker": "Anna",
+   "en": "Welche Fragen soll ich stellen?",
+   "ar": "أي أسئلة يجب أن أطرح؟",
+   "start": 73.87,
+   "end": 76.07
+  },
+  {
+   "n": 16,
+   "speaker": "Jonas",
+   "en": "Zum Beispiel: Wie viele Kinder sind in der Klasse?",
+   "ar": "مثلاً: كم طفلاً في الصف؟",
+   "start": 76.42,
+   "end": 80.86
+  },
+  {
+   "n": 17,
+   "speaker": "Anna",
+   "en": "Wie viele Kinder sind in der Klasse? Das ist einfach.",
+   "ar": "كم طفلاً في الصف؟ هذا سهل.",
+   "start": 81.21,
+   "end": 85.09
+  },
+  {
+   "n": 18,
+   "speaker": "Jonas",
+   "en": "Und: Welche Fächer haben die Kinder?",
+   "ar": "وأيضاً: أي مواد يدرّسها الأطفال؟",
+   "start": 85.44,
+   "end": 88.52
+  },
+  {
+   "n": 19,
+   "speaker": "Anna",
+   "en": "Fächer? Was heißt das?",
+   "ar": "المواد؟ ماذا تعني هذه الكلمة؟",
+   "start": 88.87,
+   "end": 91.39
+  },
+  {
+   "n": 20,
+   "speaker": "Jonas",
+   "en": "Fächer sind Deutsch, Mathematik, Sport, Kunst, Musik.",
+   "ar": "المواد هي الألمانية والرياضيات والرياضة والفن والموسيقى.",
+   "start": 91.74,
+   "end": 98.3
+  },
+  {
+   "n": 21,
+   "speaker": "Anna",
+   "en": "Ah, verstehe. Und die Hausaufgaben?",
+   "ar": "آه، فهمت. والواجبات المنزلية؟",
+   "start": 98.65,
+   "end": 101.97
+  },
+  {
+   "n": 22,
+   "speaker": "Jonas",
+   "en": "Frag: Wie lange sollen die Kinder für die Hausaufgaben brauchen?",
+   "ar": "اسألي: كم من الوقت يجب أن يستغرق الأطفال في الواجبات؟",
+   "start": 102.32,
+   "end": 106.64
+  },
+  {
+   "n": 23,
+   "speaker": "Anna",
+   "en": "Wie lange sollen die Kinder für die Hausaufgaben brauchen?",
+   "ar": "كم من الوقت يجب أن يستغرق الأطفال في الواجبات؟",
+   "start": 106.99,
+   "end": 110.59
+  },
+  {
+   "n": 24,
+   "speaker": "Jonas",
+   "en": "Sehr gut. Und noch eine Frage: Wann gibt es Zeugnisse?",
+   "ar": "ممتاز. وسؤال آخر: متى تُعطى كشوف الدرجات؟",
+   "start": 110.94,
+   "end": 116.38
+  },
+  {
+   "n": 25,
+   "speaker": "Anna",
+   "en": "Zeugnisse? Das ist ein neues Wort für mich.",
+   "ar": "كشوف الدرجات؟ هذه كلمة جديدة لي.",
+   "start": 116.73,
+   "end": 119.93
+  },
+  {
+   "n": 26,
+   "speaker": "Jonas",
+   "en": "Das Zeugnis ist ein Papier mit allen Noten. Zweimal im Jahr.",
+   "ar": "كشف الدرجات ورقة فيها كل العلامات. مرتان في السنة.",
+   "start": 120.28,
+   "end": 125.48
+  },
+  {
+   "n": 27,
+   "speaker": "Anna",
+   "en": "Zweimal im Jahr. Gut.",
+   "ar": "مرتان في السنة. جيد.",
+   "start": 125.83,
+   "end": 128.67
+  },
+  {
+   "n": 28,
+   "speaker": "Jonas",
+   "en": "Und frag nach dem Klassenraum. Wo ist er?",
+   "ar": "واسألي عن غرفة الصف. أين هي؟",
+   "start": 129.02,
+   "end": 132.98
+  },
+  {
+   "n": 29,
+   "speaker": "Anna",
+   "en": "Ich weiß, wo der Klassenraum ist. Im ersten Stock.",
+   "ar": "أعرف أين غرفة الصف. في الطابق الأول.",
+   "start": 133.33,
+   "end": 136.97
+  },
+  {
+   "n": 30,
+   "speaker": "Jonas",
+   "en": "Gut. Dann gehst du in die Schule, in den ersten Stock, in den Klassenraum.",
+   "ar": "جيد. إذاً تذهبين إلى المدرسة، إلى الطابق الأول، إلى غرفة الصف.",
+   "start": 137.32,
+   "end": 143.0
+  },
+  {
+   "n": 31,
+   "speaker": "Anna",
+   "en": "Das klingt wie eine Wegbeschreibung.",
+   "ar": "هذا يبدو مثل وصف الطريق.",
+   "start": 143.35,
+   "end": 145.91
+  },
+  {
+   "n": 32,
+   "speaker": "Jonas",
+   "en": "Ja. «In die Schule» mit Akkusativ, «in der Schule» mit Dativ.",
+   "ar": "نعم. «إلى المدرسة» مع حالة النصب، و«في المدرسة» مع حالة الجر.",
+   "start": 146.26,
+   "end": 152.14
+  },
+  {
+   "n": 33,
+   "speaker": "Anna",
+   "en": "Das ist schwierig. Aber ich merke es mir.",
+   "ar": "هذا صعب. لكنني سأتذكره.",
+   "start": 152.49,
+   "end": 155.85
+  },
+  {
+   "n": 34,
+   "speaker": "Jonas",
+   "en": "Und noch etwas: Nimm einen Stift mit. Und Papier.",
+   "ar": "وشيء آخر: خذي قلماً معك. وورقاً.",
+   "start": 156.2,
+   "end": 160.16
+  },
+  {
+   "n": 35,
+   "speaker": "Anna",
+   "en": "Stift und Papier. Ja, ich schreibe mit.",
+   "ar": "قلم وورق. نعم، سأدوّن.",
+   "start": 160.51,
+   "end": 163.75
+  },
+  {
+   "n": 36,
+   "speaker": "Jonas",
+   "en": "Wenn du etwas nicht verstehst, fragst du einfach.",
+   "ar": "إذا لم تفهمي شيئاً، فاسألي ببساطة.",
+   "start": 164.1,
+   "end": 167.18
+  },
+  {
+   "n": 37,
+   "speaker": "Anna",
+   "en": "Und wenn die anderen Eltern lachen?",
+   "ar": "وإذا ضحك الآباء الآخرون؟",
+   "start": 167.53,
+   "end": 170.01
+  },
+  {
+   "n": 38,
+   "speaker": "Jonas",
+   "en": "Sie lachen nicht. Sie haben alle dieselben Fragen.",
+   "ar": "لن يضحكوا. لديهم كلهم الأسئلة نفسها.",
+   "start": 170.36,
+   "end": 174.56
+  },
+  {
+   "n": 39,
+   "speaker": "Anna",
+   "en": "Danke, Jonas. Jetzt bin ich ruhiger.",
+   "ar": "شكراً يا يوناس. الآن أنا أهدأ.",
+   "start": 175.56,
+   "end": 178.56
+  },
+  {
+   "n": 40,
+   "speaker": "Anna",
+   "en": "Das war der erste Teil. Hören wir die wichtigen Sätze noch einmal.",
+   "ar": "كان هذا الجزء الأول. لنسمع الجمل المهمة مرة أخرى.",
+   "start": 178.91,
+   "end": 183.19
+  },
+  {
+   "n": 41,
+   "speaker": "Anna",
+   "en": "Ich habe heute Abend den ersten Elternabend.",
+   "ar": "لديّ هذا المساء أول اجتماع للآباء.",
+   "start": 183.54,
+   "end": 187.06
+  },
+  {
+   "n": 42,
+   "speaker": "Anna",
+   "en": "Ich weiß nicht, was ich fragen soll.",
+   "ar": "لا أعرف ماذا أسأل.",
+   "start": 187.41,
+   "end": 189.89
+  },
+  {
+   "n": 43,
+   "speaker": "Anna",
+   "en": "Wie viele Kinder sind in der Klasse?",
+   "ar": "كم طفلاً في الصف؟",
+   "start": 190.24,
+   "end": 193.2
+  },
+  {
+   "n": 44,
+   "speaker": "Anna",
+   "en": "Wie lange sollen die Kinder für die Hausaufgaben brauchen?",
+   "ar": "كم من الوقت يجب أن يستغرق الأطفال في الواجبات؟",
+   "start": 193.55,
+   "end": 197.35
+  },
+  {
+   "n": 45,
+   "speaker": "Anna",
+   "en": "Wann gibt es Zeugnisse?",
+   "ar": "متى تُعطى كشوف الدرجات؟",
+   "start": 197.7,
+   "end": 199.7
+  },
+  {
+   "n": 46,
+   "speaker": "Anna",
+   "en": "«Sollen» heißt: Es ist nötig, oder jemand will es.",
+   "ar": "الفعل «sollen» يعني: الأمر مطلوب، أو أن أحداً يريده.",
+   "start": 200.05,
+   "end": 204.69
+  },
+  {
+   "n": 47,
+   "speaker": "Anna",
+   "en": "Ich soll fragen. Ich soll kommen. Soll ich fragen?",
+   "ar": "يجب أن أسأل. يجب أن آتي. هل يجب أن أسأل؟",
+   "start": 205.04,
+   "end": 209.56
+  },
+  {
+   "n": 48,
+   "speaker": "Anna",
+   "en": "Die Schule ist im ersten Stock.",
+   "ar": "المدرسة في الطابق الأول.",
+   "start": 209.91,
+   "end": 212.87
+  },
+  {
+   "n": 49,
+   "speaker": "Anna",
+   "en": "Wenn du etwas nicht verstehst, fragst du einfach.",
+   "ar": "إذا لم تفهمي شيئاً، فاسألي ببساطة.",
+   "start": 213.87,
+   "end": 216.99
+  },
+  {
+   "n": 50,
+   "speaker": "Jonas",
+   "en": "Und? Wie war der Elternabend?",
+   "ar": "وماذا؟ كيف كان اجتماع الآباء؟",
+   "start": 217.34,
+   "end": 219.66
+  },
+  {
+   "n": 51,
+   "speaker": "Anna",
+   "en": "Es war gut. Aber am Anfang war es schwierig.",
+   "ar": "كان جيداً. لكنه كان صعباً في البداية.",
+   "start": 220.01,
+   "end": 223.69
+  },
+  {
+   "n": 52,
+   "speaker": "Jonas",
+   "en": "Warum?",
+   "ar": "لماذا؟",
+   "start": 224.04,
+   "end": 225.16
+  },
+  {
+   "n": 53,
+   "speaker": "Anna",
+   "en": "Die Lehrerin hat sehr schnell gesprochen. Ich habe nur die Hälfte verstanden.",
+   "ar": "تحدثت المدرّسة بسرعة كبيرة. فهمت نصف الكلام فقط.",
+   "start": 225.51,
+   "end": 231.07
+  },
+  {
+   "n": 54,
+   "speaker": "Jonas",
+   "en": "Und was hast du gemacht?",
+   "ar": "وماذا فعلتِ؟",
+   "start": 231.42,
+   "end": 233.26
+  },
+  {
+   "n": 55,
+   "speaker": "Anna",
+   "en": "Ich habe zweimal gefragt: Könnten Sie das bitte wiederholen?",
+   "ar": "سألت مرتين: هل يمكنكم إعادة ذلك، من فضلكم؟",
+   "start": 233.61,
+   "end": 238.13
+  },
+  {
+   "n": 56,
+   "speaker": "Jonas",
+   "en": "Und?",
+   "ar": "وماذا بعد؟",
+   "start": 238.48,
+   "end": 239.4
+  },
+  {
+   "n": 57,
+   "speaker": "Anna",
+   "en": "Beim zweiten Mal hat sie langsam gesprochen. Dann war es klar.",
+   "ar": "في المرة الثانية تحدثت ببطء. ثم اتضح الأمر.",
+   "start": 239.75,
+   "end": 244.95
+  },
+  {
+   "n": 58,
+   "speaker": "Jonas",
+   "en": "Was hat sie gesagt?",
+   "ar": "وماذا قالت؟",
+   "start": 245.3,
+   "end": 246.86
+  },
+  {
+   "n": 59,
+   "speaker": "Anna",
+   "en": "Sie hat gesagt, dass die Klasse sehr nett ist.",
+   "ar": "قالت إن الصف لطيف جداً.",
+   "start": 247.21,
+   "end": 250.73
+  },
+  {
+   "n": 60,
+   "speaker": "Jonas",
+   "en": "Das ist eine gute Nachricht.",
+   "ar": "هذه أخبار جيدة.",
+   "start": 251.08,
+   "end": 253.28
+  },
+  {
+   "n": 61,
+   "speaker": "Anna",
+   "en": "Und sie hat gesagt, dass die Kinder mehr lesen sollen.",
+   "ar": "وقالت إنه يجب على الأطفال أن يقرؤوا أكثر.",
+   "start": 253.63,
+   "end": 257.47
+  },
+  {
+   "n": 62,
+   "speaker": "Jonas",
+   "en": "Das sagen alle Lehrer.",
+   "ar": "هذا يقوله كل المدرّسين.",
+   "start": 257.82,
+   "end": 259.66
+  },
+  {
+   "n": 63,
+   "speaker": "Anna",
+   "en": "Sie hat auch gesagt, dass es im Februar Zeugnisse gibt.",
+   "ar": "قالت أيضاً إن كشوف الدرجات تُعطى في فبراير.",
+   "start": 260.01,
+   "end": 264.37
+  },
+  {
+   "n": 64,
+   "speaker": "Jonas",
+   "en": "Und die Hausaufgaben?",
+   "ar": "والواجبات المنزلية؟",
+   "start": 264.72,
+   "end": 266.64
+  },
+  {
+   "n": 65,
+   "speaker": "Anna",
+   "en": "Die Kinder sollen jeden Tag zwanzig Minuten Hausaufgaben machen.",
+   "ar": "يجب على الأطفال أن يعملوا الواجبات عشرين دقيقة كل يوم.",
+   "start": 266.99,
+   "end": 273.11
+  },
+  {
+   "n": 66,
+   "speaker": "Jonas",
+   "en": "Zwanzig Minuten sind nicht viel.",
+   "ar": "عشرون دقيقة ليست كثيرة.",
+   "start": 273.46,
+   "end": 276.38
+  },
+  {
+   "n": 67,
+   "speaker": "Anna",
+   "en": "Das habe ich auch gedacht. Und ich habe eine Frage gestellt.",
+   "ar": "هذا ما فكرت فيه أيضاً. وقد طرحت سؤالاً.",
+   "start": 276.73,
+   "end": 281.17
+  },
+  {
+   "n": 68,
+   "speaker": "Jonas",
+   "en": "Welche?",
+   "ar": "أي سؤال؟",
+   "start": 281.52,
+   "end": 282.8
+  },
+  {
+   "n": 69,
+   "speaker": "Anna",
+   "en": "Ich habe gefragt: Wie viele Kinder sind in der Klasse?",
+   "ar": "سألت: كم طفلاً في الصف؟",
+   "start": 283.15,
+   "end": 287.83
+  },
+  {
+   "n": 70,
+   "speaker": "Jonas",
+   "en": "Und die Antwort?",
+   "ar": "والجواب؟",
+   "start": 288.18,
+   "end": 289.86
+  },
+  {
+   "n": 71,
+   "speaker": "Anna",
+   "en": "Zweiundzwanzig Kinder. Und die Lehrerin hat gesagt, dass meine Tochter schon Freunde gefunden hat.",
+   "ar": "اثنان وعشرون طفلاً. وقالت المدرّسة إن ابنتي وجدت أصدقاء بالفعل.",
+   "start": 290.21,
+   "end": 296.37
+  },
+  {
+   "n": 72,
+   "speaker": "Jonas",
+   "en": "Das ist schön! Und dein Sohn?",
+   "ar": "هذا جميل! وابنك؟",
+   "start": 296.72,
+   "end": 299.88
+  },
+  {
+   "n": 73,
+   "speaker": "Anna",
+   "en": "Er ist noch ein bisschen still. Aber die Lehrerin sagt, dass das normal ist.",
+   "ar": "ما زال هادئاً قليلاً. لكن المدرّسة تقول إن هذا طبيعي.",
+   "start": 300.23,
+   "end": 305.07
+  },
+  {
+   "n": 74,
+   "speaker": "Jonas",
+   "en": "Es ist die dritte Woche. Er braucht Zeit.",
+   "ar": "هذا الأسبوع الثالث. يحتاج وقتاً.",
+   "start": 305.42,
+   "end": 309.38
+  },
+  {
+   "n": 75,
+   "speaker": "Anna",
+   "en": "Ich weiß. Aber ich mache mir Sorgen.",
+   "ar": "أعرف. لكنني أقلق.",
+   "start": 309.73,
+   "end": 313.05
+  },
+  {
+   "n": 76,
+   "speaker": "Jonas",
+   "en": "Das ist normal. Du bist seine Mutter.",
+   "ar": "هذا طبيعي. أنتِ أمه.",
+   "start": 314.05,
+   "end": 317.13
+  },
+  {
+   "n": 77,
+   "speaker": "Anna",
+   "en": "Das war der zweite Teil. Die wichtigen Sätze noch einmal.",
+   "ar": "كان هذا الجزء الثاني. الجمل المهمة مرة أخرى.",
+   "start": 317.48,
+   "end": 321.52
+  },
+  {
+   "n": 78,
+   "speaker": "Anna",
+   "en": "Die Lehrerin hat sehr schnell gesprochen.",
+   "ar": "تحدثت المدرّسة بسرعة كبيرة.",
+   "start": 321.87,
+   "end": 324.87
+  },
+  {
+   "n": 79,
+   "speaker": "Anna",
+   "en": "Könnten Sie das bitte wiederholen?",
+   "ar": "هل يمكنكم إعادة ذلك، من فضلكم؟",
+   "start": 325.22,
+   "end": 327.3
+  },
+  {
+   "n": 80,
+   "speaker": "Anna",
+   "en": "Sie hat gesagt, dass die Klasse sehr nett ist.",
+   "ar": "قالت إن الصف لطيف جداً.",
+   "start": 327.65,
+   "end": 331.45
+  },
+  {
+   "n": 81,
+   "speaker": "Anna",
+   "en": "Sie hat gesagt, dass die Kinder mehr lesen sollen.",
+   "ar": "وقالت إنه يجب على الأطفال أن يقرؤوا أكثر.",
+   "start": 331.8,
+   "end": 335.52
+  },
+  {
+   "n": 82,
+   "speaker": "Anna",
+   "en": "Die Kinder sollen jeden Tag zwanzig Minuten Hausaufgaben machen.",
+   "ar": "يجب على الأطفال أن يعملوا الواجبات عشرين دقيقة كل يوم.",
+   "start": 335.87,
+   "end": 341.35
+  },
+  {
+   "n": 83,
+   "speaker": "Anna",
+   "en": "Der Satz mit «dass»: Sie hat gesagt, dass die Klasse nett ist.",
+   "ar": "الجملة بأداة «dass»: قالت إن الصف لطيف.",
+   "start": 341.7,
+   "end": 347.3
+  },
+  {
+   "n": 84,
+   "speaker": "Anna",
+   "en": "Im «dass»-Satz steht das Verb am Ende.",
+   "ar": "في الجملة التي تبدأ بأداة «dass» يأتي الفعل في النهاية.",
+   "start": 347.65,
+   "end": 351.21
+  },
+  {
+   "n": 85,
+   "speaker": "Anna",
+   "en": "Zweiundzwanzig Kinder sind in der Klasse.",
+   "ar": "اثنان وعشرون طفلاً في الصف.",
+   "start": 351.56,
+   "end": 354.88
+  },
+  {
+   "n": 86,
+   "speaker": "Anna",
+   "en": "Ich mache mir Sorgen.",
+   "ar": "أنا أقلق.",
+   "start": 355.88,
+   "end": 357.76
+  },
+  {
+   "n": 87,
+   "speaker": "Jonas",
+   "en": "Und dann? Ist noch etwas passiert?",
+   "ar": "وبعد ذلك؟ هل حدث شيء آخر؟",
+   "start": 358.11,
+   "end": 360.95
+  },
+  {
+   "n": 88,
+   "speaker": "Anna",
+   "en": "Ja. Nach dem Elternabend habe ich mit einer anderen Mutter gesprochen.",
+   "ar": "نعم. بعد اجتماع الآباء تحدثت مع أم أخرى.",
+   "start": 361.3,
+   "end": 366.38
+  },
+  {
+   "n": 89,
+   "speaker": "Jonas",
+   "en": "Auf Deutsch?",
+   "ar": "بالألمانية؟",
+   "start": 366.73,
+   "end": 368.21
+  },
+  {
+   "n": 90,
+   "speaker": "Anna",
+   "en": "Auf Deutsch! Sie heißt Fatima. Ihre Tochter ist auch neu in der Klasse.",
+   "ar": "بالألمانية! اسمها فاطمة. ابنتها أيضاً جديدة في الصف.",
+   "start": 368.56,
+   "end": 374.28
+  },
+  {
+   "n": 91,
+   "speaker": "Jonas",
+   "en": "Und ihr habt euch verstanden?",
+   "ar": "وهل فهمتما بعضكما؟",
+   "start": 374.63,
+   "end": 376.47
+  },
+  {
+   "n": 92,
+   "speaker": "Anna",
+   "en": "Meistens. Manchmal haben wir beide gelacht, weil ein Wort falsch war.",
+   "ar": "في الغالب. أحياناً ضحكنا كلانا لأن كلمة كانت خطأً.",
+   "start": 376.82,
+   "end": 382.02
+  },
+  {
+   "n": 93,
+   "speaker": "Jonas",
+   "en": "Lachen ist auch eine Sprache.",
+   "ar": "الضحك لغة أيضاً.",
+   "start": 382.37,
+   "end": 384.81
+  },
+  {
+   "n": 94,
+   "speaker": "Anna",
+   "en": "Sie hat gesagt, dass wir uns nächste Woche treffen können.",
+   "ar": "قالت إننا نستطيع أن نلتقي الأسبوع القادم.",
+   "start": 385.16,
+   "end": 388.92
+  },
+  {
+   "n": 95,
+   "speaker": "Jonas",
+   "en": "Das ist gut. Zwei neue Frauen in der Stadt.",
+   "ar": "هذا جيد. امرأتان جديدتان في المدينة.",
+   "start": 389.27,
+   "end": 392.71
+  },
+  {
+   "n": 96,
+   "speaker": "Anna",
+   "en": "Wir wollen zusammen einen Kaffee trinken. Am Dienstag um vier.",
+   "ar": "نريد أن نشرب قهوة معاً. يوم الثلاثاء في الرابعة.",
+   "start": 393.06,
+   "end": 398.02
+  },
+  {
+   "n": 97,
+   "speaker": "Jonas",
+   "en": "Und die Kinder?",
+   "ar": "والأطفال؟",
+   "start": 398.37,
+   "end": 399.89
+  },
+  {
+   "n": 98,
+   "speaker": "Anna",
+   "en": "Die Kinder spielen dann im Park. Der Park ist neben der Schule.",
+   "ar": "يلعب الأطفال حينها في الحديقة. الحديقة بجانب المدرسة.",
+   "start": 400.24,
+   "end": 405.64
+  },
+  {
+   "n": 99,
+   "speaker": "Jonas",
+   "en": "Das ist praktisch.",
+   "ar": "هذا عملي.",
+   "start": 405.99,
+   "end": 407.79
+  },
+  {
+   "n": 100,
+   "speaker": "Anna",
+   "en": "Ich habe auch etwas für die Schule gemacht.",
+   "ar": "فعلت شيئاً من أجل المدرسة أيضاً.",
+   "start": 408.14,
+   "end": 410.98
+  },
+  {
+   "n": 101,
+   "speaker": "Jonas",
+   "en": "Was denn?",
+   "ar": "وماذا؟",
+   "start": 411.33,
+   "end": 412.33
+  },
+  {
+   "n": 102,
+   "speaker": "Anna",
+   "en": "Ich habe gesagt, dass ich beim Schulfest helfen kann.",
+   "ar": "قلت إنني أستطيع المساعدة في حفلة المدرسة.",
+   "start": 412.68,
+   "end": 416.28
+  },
+  {
+   "n": 103,
+   "speaker": "Jonas",
+   "en": "Du hilfst beim Schulfest? Das ist mutig.",
+   "ar": "تساعدين في حفلة المدرسة؟ هذا شجاع.",
+   "start": 416.63,
+   "end": 420.71
+  },
+  {
+   "n": 104,
+   "speaker": "Anna",
+   "en": "Ich backe einen Kuchen. Kuchen ist einfach.",
+   "ar": "سأخبز كعكة. الكعكة سهلة.",
+   "start": 421.06,
+   "end": 425.38
+  },
+  {
+   "n": 105,
+   "speaker": "Jonas",
+   "en": "Und wenn sie dich etwas auf Deutsch fragen?",
+   "ar": "وإذا سألوك شيئاً بالألمانية؟",
+   "start": 425.73,
+   "end": 428.53
+  },
+  {
+   "n": 106,
+   "speaker": "Anna",
+   "en": "Dann frage ich: Könnten Sie das bitte wiederholen? Das ist mein bester Satz.",
+   "ar": "حينها أسأل: هل يمكنكم إعادة ذلك، من فضلكم؟ هذه أفضل جملة لديّ.",
+   "start": 428.88,
+   "end": 434.8
+  },
+  {
+   "n": 107,
+   "speaker": "Jonas",
+   "en": "Dein bester Satz ist jetzt ein anderer: Ich habe eine Wohnung, ich habe einen Termin, ich helfe beim Schulfest.",
+   "ar": "أفضل جملة لديك الآن جملة أخرى: لديّ شقة، ولديّ موعد، وأساعد في حفلة المدرسة.",
+   "start": 435.15,
+   "end": 444.43
+  },
+  {
+   "n": 108,
+   "speaker": "Anna",
+   "en": "Du hast recht. Vor einem Jahr konnte ich das nicht.",
+   "ar": "أنت محق. قبل سنة لم أكن أستطيع ذلك.",
+   "start": 444.78,
+   "end": 448.58
+  },
+  {
+   "n": 109,
+   "speaker": "Jonas",
+   "en": "Vor einem Jahr warst du noch in Kairo.",
+   "ar": "قبل سنة كنتِ ما زلت في القاهرة.",
+   "start": 448.93,
+   "end": 451.97
+  },
+  {
+   "n": 110,
+   "speaker": "Anna",
+   "en": "Und jetzt backe ich Kuchen für ein deutsches Schulfest.",
+   "ar": "والآن أخبز كعكة لحفلة مدرسة ألمانية.",
+   "start": 452.32,
+   "end": 456.32
+  },
+  {
+   "n": 111,
+   "speaker": "Jonas",
+   "en": "Das ist ein ganzes Jahr Arbeit.",
+   "ar": "هذا عمل سنة كاملة.",
+   "start": 457.32,
+   "end": 460.08
+  },
+  {
+   "n": 112,
+   "speaker": "Anna",
+   "en": "Das war der dritte Teil. Die wichtigen Sätze noch einmal.",
+   "ar": "كان هذا الجزء الثالث. الجمل المهمة مرة أخرى.",
+   "start": 460.43,
+   "end": 464.39
+  },
+  {
+   "n": 113,
+   "speaker": "Anna",
+   "en": "Ich habe mit einer anderen Mutter gesprochen.",
+   "ar": "تحدثت مع أم أخرى.",
+   "start": 464.74,
+   "end": 467.66
+  },
+  {
+   "n": 114,
+   "speaker": "Anna",
+   "en": "Sie hat gesagt, dass wir uns nächste Woche treffen können.",
+   "ar": "قالت إننا نستطيع أن نلتقي الأسبوع القادم.",
+   "start": 468.01,
+   "end": 472.25
+  },
+  {
+   "n": 115,
+   "speaker": "Anna",
+   "en": "Wir wollen zusammen einen Kaffee trinken.",
+   "ar": "نريد أن نشرب قهوة معاً.",
+   "start": 472.6,
+   "end": 475.68
+  },
+  {
+   "n": 116,
+   "speaker": "Anna",
+   "en": "Der Park ist neben der Schule.",
+   "ar": "الحديقة بجانب المدرسة.",
+   "start": 476.03,
+   "end": 478.95
+  },
+  {
+   "n": 117,
+   "speaker": "Anna",
+   "en": "Ich kann beim Schulfest helfen.",
+   "ar": "أستطيع المساعدة في حفلة المدرسة.",
+   "start": 479.3,
+   "end": 482.02
+  },
+  {
+   "n": 118,
+   "speaker": "Anna",
+   "en": "«In die Schule» ist eine Bewegung. «In der Schule» ist ein Ort.",
+   "ar": "«إلى المدرسة» حركة، و«في المدرسة» مكان.",
+   "start": 482.37,
+   "end": 487.57
+  },
+  {
+   "n": 119,
+   "speaker": "Anna",
+   "en": "Bewegung: in den Park, in die Schule, in das Haus.",
+   "ar": "الحركة: إلى الحديقة، إلى المدرسة، إلى البيت.",
+   "start": 487.92,
+   "end": 494.08
+  },
+  {
+   "n": 120,
+   "speaker": "Anna",
+   "en": "Ort: im Park, in der Schule, im Haus.",
+   "ar": "المكان: في الحديقة، في المدرسة، في البيت.",
+   "start": 494.43,
+   "end": 499.83
+  },
+  {
+   "n": 121,
+   "speaker": "Anna",
+   "en": "Vor einem Jahr konnte ich das nicht.",
+   "ar": "قبل سنة لم أكن أستطيع ذلك.",
+   "start": 500.83,
+   "end": 503.55
+  },
+  {
+   "n": 122,
+   "speaker": "Anna",
+   "en": "Jetzt eine kurze Übung zum Hören. Zuerst langsam.",
+   "ar": "الآن تمرين قصير على الاستماع. أولاً ببطء.",
+   "start": 503.9,
+   "end": 509.54
+  },
+  {
+   "n": 123,
+   "speaker": "Jonas",
+   "en": "Wie war der Elternabend?",
+   "ar": "كيف كان اجتماع الآباء؟",
+   "start": 509.89,
+   "end": 512.05
+  },
+  {
+   "n": 124,
+   "speaker": "Anna",
+   "en": "Gut. Die Lehrerin war nett, aber sie hat schnell gesprochen.",
+   "ar": "جيد. كانت المدرّسة لطيفة، لكنها تحدثت بسرعة.",
+   "start": 512.4,
+   "end": 516.92
+  },
+  {
+   "n": 125,
+   "speaker": "Jonas",
+   "en": "Hast du Fragen gestellt?",
+   "ar": "هل طرحتِ أسئلة؟",
+   "start": 517.27,
+   "end": 519.27
+  },
+  {
+   "n": 126,
+   "speaker": "Anna",
+   "en": "Ja, drei. Und ich habe eine andere Mutter kennengelernt.",
+   "ar": "نعم، ثلاثة. وتعرفت على أم أخرى.",
+   "start": 519.62,
+   "end": 523.9
+  },
+  {
+   "n": 127,
+   "speaker": "Jonas",
+   "en": "Und was machst du jetzt für die Schule?",
+   "ar": "وماذا تفعلين الآن من أجل المدرسة؟",
+   "start": 524.25,
+   "end": 526.69
+  },
+  {
+   "n": 128,
+   "speaker": "Anna",
+   "en": "Ich backe einen Kuchen für das Schulfest.",
+   "ar": "سأخبز كعكة لحفلة المدرسة.",
+   "start": 527.69,
+   "end": 530.89
+  },
+  {
+   "n": 129,
+   "speaker": "Anna",
+   "en": "Und jetzt noch einmal, etwas schneller.",
+   "ar": "والآن مرة أخرى، أسرع قليلاً.",
+   "start": 531.24,
+   "end": 533.92
+  },
+  {
+   "n": 130,
+   "speaker": "Jonas",
+   "en": "Wie war der Elternabend?",
+   "ar": "كيف كان اجتماع الآباء؟",
+   "start": 534.27,
+   "end": 536.35
+  },
+  {
+   "n": 131,
+   "speaker": "Anna",
+   "en": "Gut. Die Lehrerin war nett, aber sie hat schnell gesprochen.",
+   "ar": "جيد. كانت المدرّسة لطيفة، لكنها تحدثت بسرعة.",
+   "start": 536.7,
+   "end": 541.54
+  },
+  {
+   "n": 132,
+   "speaker": "Jonas",
+   "en": "Hast du Fragen gestellt?",
+   "ar": "هل طرحتِ أسئلة؟",
+   "start": 541.89,
+   "end": 543.85
+  },
+  {
+   "n": 133,
+   "speaker": "Anna",
+   "en": "Ja, drei. Und ich habe eine andere Mutter kennengelernt.",
+   "ar": "نعم، ثلاثة. وتعرفت على أم أخرى.",
+   "start": 544.2,
+   "end": 548.24
+  },
+  {
+   "n": 134,
+   "speaker": "Jonas",
+   "en": "Und was machst du jetzt für die Schule?",
+   "ar": "وماذا تفعلين الآن من أجل المدرسة؟",
+   "start": 548.59,
+   "end": 551.11
+  },
+  {
+   "n": 135,
+   "speaker": "Anna",
+   "en": "Ich backe einen Kuchen für das Schulfest.",
+   "ar": "سأخبز كعكة لحفلة المدرسة.",
+   "start": 552.11,
+   "end": 555.07
+  },
+  {
+   "n": 136,
+   "speaker": "Anna",
+   "en": "Schnelle Wiederholung. Vier Fragen zur Geschichte, und ihr antwortet laut.",
+   "ar": "تكرار سريع. أربعة أسئلة عن القصة، وأنتم تجيبون بصوت عالٍ.",
+   "start": 555.42,
+   "end": 561.34
+  },
+  {
+   "n": 137,
+   "speaker": "Anna",
+   "en": "Wie viele Kinder sind in der Klasse? Ihre Runde.",
+   "ar": "كم طفلاً في الصف؟ دوركم.",
+   "start": 561.69,
+   "end": 565.93
+  },
+  {
+   "n": 138,
+   "speaker": "Anna",
+   "en": "Zweiundzwanzig.",
+   "ar": "اثنان وعشرون.",
+   "start": 571.61,
+   "end": 573.33
+  },
+  {
+   "n": 139,
+   "speaker": "Anna",
+   "en": "Wie lange sollen die Kinder Hausaufgaben machen? Ihre Runde.",
+   "ar": "كم من الوقت يجب أن يعمل الأطفال الواجبات؟ دوركم.",
+   "start": 573.68,
+   "end": 577.84
+  },
+  {
+   "n": 140,
+   "speaker": "Anna",
+   "en": "Zwanzig Minuten jeden Tag.",
+   "ar": "عشرون دقيقة كل يوم.",
+   "start": 583.52,
+   "end": 586.36
+  },
+  {
+   "n": 141,
+   "speaker": "Anna",
+   "en": "Wie heißt die andere Mutter? Ihre Runde.",
+   "ar": "ما اسم الأم الأخرى؟ دوركم.",
+   "start": 586.71,
+   "end": 590.23
+  },
+  {
+   "n": 142,
+   "speaker": "Anna",
+   "en": "Fatima.",
+   "ar": "فاطمة.",
+   "start": 595.91,
+   "end": 597.11
+  },
+  {
+   "n": 143,
+   "speaker": "Anna",
+   "en": "Was macht Anna für das Schulfest? Ihre Runde.",
+   "ar": "ماذا تفعل آنا لحفلة المدرسة؟ دوركم.",
+   "start": 597.46,
+   "end": 601.26
+  },
+  {
+   "n": 144,
+   "speaker": "Anna",
+   "en": "Sie backt einen Kuchen.",
+   "ar": "تخبز كعكة.",
+   "start": 602.26,
+   "end": 604.46
+  },
+  {
+   "n": 145,
+   "speaker": "Anna",
+   "en": "Ein letzter Punkt: der Satz mit «dass». Hört die Beispiele.",
+   "ar": "نقطة أخيرة: الجملة بأداة «dass». استمعوا إلى الأمثلة.",
+   "start": 604.81,
+   "end": 609.57
+  },
+  {
+   "n": 146,
+   "speaker": "Anna",
+   "en": "Sie hat gesagt, dass die Klasse nett ist.",
+   "ar": "قالت إن الصف لطيف.",
+   "start": 609.92,
+   "end": 612.92
+  },
+  {
+   "n": 147,
+   "speaker": "Anna",
+   "en": "Sie hat gesagt, dass die Kinder mehr lesen sollen.",
+   "ar": "قالت إنه يجب على الأطفال أن يقرؤوا أكثر.",
+   "start": 613.27,
+   "end": 616.91
+  },
+  {
+   "n": 148,
+   "speaker": "Anna",
+   "en": "Ich glaube, dass es gut ist.",
+   "ar": "أعتقد أنه جيد.",
+   "start": 617.26,
+   "end": 619.7
+  },
+  {
+   "n": 149,
+   "speaker": "Anna",
+   "en": "Ich hoffe, dass es klappt.",
+   "ar": "آمل أن ينجح الأمر.",
+   "start": 620.05,
+   "end": 622.37
+  },
+  {
+   "n": 150,
+   "speaker": "Anna",
+   "en": "Im «dass»-Satz steht das Verb am Ende: dass die Klasse nett ist.",
+   "ar": "في الجملة بأداة «dass» يأتي الفعل في النهاية.",
+   "start": 622.72,
+   "end": 628.4
+  },
+  {
+   "n": 151,
+   "speaker": "Anna",
+   "en": "Achtung: Nach «dass» gibt es ein Komma.",
+   "ar": "انتبهوا: بعد أداة «dass» توضع فاصلة.",
+   "start": 629.4,
+   "end": 632.72
+  },
+  {
+   "n": 152,
+   "speaker": "Anna",
+   "en": "Acht Sätze zum Schluss. Sprecht nach, ohne zu lesen.",
+   "ar": "ثماني جمل في الختام. كرّروا دون أن تقرؤوا.",
+   "start": 633.07,
+   "end": 637.43
+  },
+  {
+   "n": 153,
+   "speaker": "Anna",
+   "en": "Heute Abend ist der Elternabend.",
+   "ar": "هذا المساء اجتماع الآباء.",
+   "start": 637.78,
+   "end": 640.7
+  },
+  {
+   "n": 154,
+   "speaker": "Anna",
+   "en": "Die Lehrerin hat schnell gesprochen.",
+   "ar": "تحدثت المدرّسة بسرعة.",
+   "start": 641.05,
+   "end": 643.81
+  },
+  {
+   "n": 155,
+   "speaker": "Anna",
+   "en": "Ich habe gefragt: Könnten Sie das wiederholen?",
+   "ar": "سألت: هل يمكنكم إعادة ذلك؟",
+   "start": 644.16,
+   "end": 647.8
+  },
+  {
+   "n": 156,
+   "speaker": "Anna",
+   "en": "Sie hat gesagt, dass die Klasse nett ist.",
+   "ar": "قالت إن الصف لطيف.",
+   "start": 648.15,
+   "end": 651.15
+  },
+  {
+   "n": 157,
+   "speaker": "Anna",
+   "en": "Die Kinder sollen jeden Tag lesen.",
+   "ar": "يجب على الأطفال أن يقرؤوا كل يوم.",
+   "start": 651.5,
+   "end": 654.5
+  },
+  {
+   "n": 158,
+   "speaker": "Anna",
+   "en": "Ich habe eine andere Mutter kennengelernt.",
+   "ar": "تعرفت على أم أخرى.",
+   "start": 654.85,
+   "end": 657.77
+  },
+  {
+   "n": 159,
+   "speaker": "Anna",
+   "en": "Wir treffen uns nächste Woche.",
+   "ar": "نلتقي الأسبوع القادم.",
+   "start": 658.12,
+   "end": 660.72
+  },
+  {
+   "n": 160,
+   "speaker": "Anna",
+   "en": "Ich backe einen Kuchen für das Schulfest.",
+   "ar": "سأخبز كعكة لحفلة المدرسة.",
+   "start": 661.72,
+   "end": 664.84
+  },
+  {
+   "n": 161,
+   "speaker": "Anna",
+   "en": "Letzte Übung: sechs Sätze über Schule und Kinder.",
+   "ar": "التمرين الأخير: ست جمل عن المدرسة والأطفال.",
+   "start": 665.19,
+   "end": 669.63
+  },
+  {
+   "n": 162,
+   "speaker": "Anna",
+   "en": "Mein Sohn geht in die dritte Klasse.",
+   "ar": "ابني في الصف الثالث.",
+   "start": 669.98,
+   "end": 672.74
+  },
+  {
+   "n": 163,
+   "speaker": "Anna",
+   "en": "Die Schule ist nicht weit von hier.",
+   "ar": "المدرسة ليست بعيدة من هنا.",
+   "start": 673.09,
+   "end": 675.89
+  },
+  {
+   "n": 164,
+   "speaker": "Anna",
+   "en": "Die Kinder haben jeden Tag Hausaufgaben.",
+   "ar": "لدى الأطفال واجبات كل يوم.",
+   "start": 676.24,
+   "end": 679.88
+  },
+  {
+   "n": 165,
+   "speaker": "Anna",
+   "en": "Im Februar gibt es Zeugnisse.",
+   "ar": "في فبراير تُعطى كشوف الدرجات.",
+   "start": 680.23,
+   "end": 683.07
+  },
+  {
+   "n": 166,
+   "speaker": "Anna",
+   "en": "Die Lehrerin ist freundlich zu den Kindern.",
+   "ar": "المدرّسة لطيفة مع الأطفال.",
+   "start": 683.42,
+   "end": 686.66
+  },
+  {
+   "n": 167,
+   "speaker": "Anna",
+   "en": "Ich spreche mit den anderen Eltern.",
+   "ar": "أتحدث مع الآباء الآخرين.",
+   "start": 687.66,
+   "end": 690.58
+  },
+  {
+   "n": 168,
+   "speaker": "Anna",
+   "en": "Jetzt ist Zeit für die Wiederholung. Zehn wichtige Sätze.",
+   "ar": "الآن وقت التكرار. عشر جمل مهمة.",
+   "start": 690.93,
+   "end": 695.41
+  },
+  {
+   "n": 169,
+   "speaker": "Anna",
+   "en": "Ich sage jeden Satz zweimal. Beim zweiten Mal sprecht ihr mit.",
+   "ar": "أقول كل جملة مرتين. في المرة الثانية تكرّرون معي.",
+   "start": 695.76,
+   "end": 701.28
+  },
+  {
+   "n": 170,
+   "speaker": "Anna",
+   "en": "Nummer eins. Heute Abend ist der Elternabend.",
+   "ar": "الجملة الأولى: هذا المساء اجتماع الآباء.",
+   "start": 701.63,
+   "end": 705.87
+  },
+  {
+   "n": 171,
+   "speaker": "Anna",
+   "en": "Noch einmal: Heute Abend ist der Elternabend. Ihre Runde.",
+   "ar": "ومرة أخرى: هذا المساء اجتماع الآباء. دوركم.",
+   "start": 706.22,
+   "end": 711.58
+  },
+  {
+   "n": 172,
+   "speaker": "Anna",
+   "en": "Nummer zwei. Die Lehrerin hat schnell gesprochen.",
+   "ar": "الجملة الثانية: تحدثت المدرّسة بسرعة.",
+   "start": 717.26,
+   "end": 721.58
+  },
+  {
+   "n": 173,
+   "speaker": "Anna",
+   "en": "Noch einmal: Die Lehrerin hat schnell gesprochen. Ihre Runde.",
+   "ar": "ومرة أخرى: تحدثت المدرّسة بسرعة. دوركم.",
+   "start": 721.93,
+   "end": 727.57
+  },
+  {
+   "n": 174,
+   "speaker": "Anna",
+   "en": "Nummer drei. Könnten Sie das bitte wiederholen?",
+   "ar": "الجملة الثالثة: هل يمكنكم إعادة ذلك، من فضلكم؟",
+   "start": 733.25,
+   "end": 737.29
+  },
+  {
+   "n": 175,
+   "speaker": "Anna",
+   "en": "Noch einmal: Könnten Sie das bitte wiederholen? Ihre Runde.",
+   "ar": "ومرة أخرى: هل يمكنكم إعادة ذلك، من فضلكم؟ دوركم.",
+   "start": 737.64,
+   "end": 743.2
+  },
+  {
+   "n": 176,
+   "speaker": "Anna",
+   "en": "Nummer vier. Sie hat gesagt, dass die Klasse nett ist.",
+   "ar": "الجملة الرابعة: قالت إن الصف لطيف.",
+   "start": 748.88,
+   "end": 753.64
+  },
+  {
+   "n": 177,
+   "speaker": "Anna",
+   "en": "Noch einmal: Sie hat gesagt, dass die Klasse nett ist. Ihre Runde.",
+   "ar": "ومرة أخرى: قالت إن الصف لطيف. دوركم.",
+   "start": 753.99,
+   "end": 760.35
+  },
+  {
+   "n": 178,
+   "speaker": "Anna",
+   "en": "Nummer fünf. Die Kinder sollen jeden Tag lesen.",
+   "ar": "الجملة الخامسة: يجب على الأطفال أن يقرؤوا كل يوم.",
+   "start": 766.03,
+   "end": 770.43
+  },
+  {
+   "n": 179,
+   "speaker": "Anna",
+   "en": "Noch einmal: Die Kinder sollen jeden Tag lesen. Ihre Runde.",
+   "ar": "ومرة أخرى: يجب على الأطفال أن يقرؤوا كل يوم. دوركم.",
+   "start": 770.78,
+   "end": 776.82
+  },
+  {
+   "n": 180,
+   "speaker": "Anna",
+   "en": "Nummer sechs. Zwanzig Minuten Hausaufgaben sind genug.",
+   "ar": "الجملة السادسة: عشرون دقيقة من الواجبات تكفي.",
+   "start": 782.5,
+   "end": 787.42
+  },
+  {
+   "n": 181,
+   "speaker": "Anna",
+   "en": "Noch einmal: Zwanzig Minuten Hausaufgaben sind genug. Ihre Runde.",
+   "ar": "ومرة أخرى: عشرون دقيقة من الواجبات تكفي. دوركم.",
+   "start": 787.77,
+   "end": 793.97
+  },
+  {
+   "n": 182,
+   "speaker": "Anna",
+   "en": "Nummer sieben. Ich habe eine andere Mutter kennengelernt.",
+   "ar": "الجملة السابعة: تعرفت على أم أخرى.",
+   "start": 799.65,
+   "end": 803.97
+  },
+  {
+   "n": 183,
+   "speaker": "Anna",
+   "en": "Noch einmal: Ich habe eine andere Mutter kennengelernt. Ihre Runde.",
+   "ar": "ومرة أخرى: تعرفت على أم أخرى. دوركم.",
+   "start": 804.32,
+   "end": 810.64
+  },
+  {
+   "n": 184,
+   "speaker": "Anna",
+   "en": "Nummer acht. Wir treffen uns nächste Woche.",
+   "ar": "الجملة الثامنة: نلتقي الأسبوع القادم.",
+   "start": 816.32,
+   "end": 820.56
+  },
+  {
+   "n": 185,
+   "speaker": "Anna",
+   "en": "Noch einmal: Wir treffen uns nächste Woche. Ihre Runde.",
+   "ar": "ومرة أخرى: نلتقي الأسبوع القادم. دوركم.",
+   "start": 820.91,
+   "end": 826.47
+  },
+  {
+   "n": 186,
+   "speaker": "Anna",
+   "en": "Nummer neun. Ich kann beim Schulfest helfen.",
+   "ar": "الجملة التاسعة: أستطيع المساعدة في حفلة المدرسة.",
+   "start": 832.15,
+   "end": 835.95
+  },
+  {
+   "n": 187,
+   "speaker": "Anna",
+   "en": "Noch einmal: Ich kann beim Schulfest helfen. Ihre Runde.",
+   "ar": "ومرة أخرى: أستطيع المساعدة في حفلة المدرسة. دوركم.",
+   "start": 836.3,
+   "end": 841.66
+  },
+  {
+   "n": 188,
+   "speaker": "Anna",
+   "en": "Nummer zehn. Vor einem Jahr konnte ich das nicht.",
+   "ar": "الجملة العاشرة: قبل سنة لم أكن أستطيع ذلك.",
+   "start": 847.34,
+   "end": 851.3
+  },
+  {
+   "n": 189,
+   "speaker": "Anna",
+   "en": "Noch einmal: Vor einem Jahr konnte ich das nicht. Ihre Runde.",
+   "ar": "ومرة أخرى: قبل سنة لم أكن أستطيع ذلك. دوركم.",
+   "start": 852.3,
+   "end": 857.82
+  },
+  {
+   "n": 190,
+   "speaker": "Anna",
+   "en": "Das sind eure Hausaufgaben für heute.",
+   "ar": "هذه واجباتكم لليوم.",
+   "start": 863.5,
+   "end": 866.1
+  },
+  {
+   "n": 191,
+   "speaker": "Anna",
+   "en": "Aufgabe eins: schreibt fünf Fragen, die ihr in der Schule stellen wollt.",
+   "ar": "المهمة الأولى: اكتبوا خمسة أسئلة تريدون طرحها في المدرسة.",
+   "start": 866.45,
+   "end": 872.13
+  },
+  {
+   "n": 192,
+   "speaker": "Anna",
+   "en": "Aufgabe zwei: schreibt drei Sätze mit «dass».",
+   "ar": "المهمة الثانية: اكتبوا ثلاث جمل بأداة «dass».",
+   "start": 872.48,
+   "end": 877.04
+  },
+  {
+   "n": 193,
+   "speaker": "Anna",
+   "en": "Aufgabe drei: übt «in die Schule» und «in der Schule».",
+   "ar": "المهمة الثالثة: تدرّبوا على «إلى المدرسة» و«في المدرسة».",
+   "start": 877.39,
+   "end": 883.19
+  },
+  {
+   "n": 194,
+   "speaker": "Anna",
+   "en": "Aufgabe vier: hört diese Folge noch einmal, ohne den Text zu lesen.",
+   "ar": "المهمة الرابعة: استمعوا إلى هذه الحلقة مرة أخرى دون أن تقرؤوا النص.",
+   "start": 883.54,
+   "end": 889.18
+  },
+  {
+   "n": 195,
+   "speaker": "Anna",
+   "en": "Sprecht eure Sätze heute dreimal laut. Laut ist wichtig.",
+   "ar": "قولوا جملكم بصوت عالٍ ثلاث مرات اليوم. الصوت العالي مهم.",
+   "start": 889.53,
+   "end": 894.45
+  },
+  {
+   "n": 196,
+   "speaker": "Anna",
+   "en": "Wenn einige Teile schwierig waren, hört die Folge morgen noch einmal.",
+   "ar": "إذا كانت بعض الأجزاء صعبة، فاستمعوا إلى الحلقة غداً مرة أخرى.",
+   "start": 894.8,
+   "end": 899.72
+  },
+  {
+   "n": 197,
+   "speaker": "Anna",
+   "en": "In der nächsten Folge hat Anna einen Termin beim Arzt, und sie muss lange warten.",
+   "ar": "في الحلقة القادمة لدى آنا موعد عند الطبيب، وعليها أن تنتظر طويلاً.",
+   "start": 900.07,
+   "end": 906.15
+  },
+  {
+   "n": 198,
+   "speaker": "Anna",
+   "en": "Dieser Podcast ist Teil eurer Reise mit euren täglichen Videos.",
+   "ar": "هذا البودكاست جزء من رحلتكم مع فيديوهاتكم اليومية.",
+   "start": 906.5,
+   "end": 911.7
+  },
+  {
+   "n": 199,
+   "speaker": "Anna",
+   "en": "Seht euer Video jeden Tag, lernt eure Sätze und sprecht laut.",
+   "ar": "شاهدوا فيديوهاتكم كل يوم، وتعلّموا جملكم، وتحدثوا بصوت عالٍ.",
+   "start": 912.05,
+   "end": 917.73
+  },
+  {
+   "n": 200,
+   "speaker": "Anna",
+   "en": "Stück für Stück, Tag für Tag werdet ihr Deutsch sprechen.",
+   "ar": "قطعة بعد قطعة، ويوماً بعد يوم، ستتحدثون الألمانية.",
+   "start": 918.08,
+   "end": 923.72
+  },
+  {
+   "n": 201,
+   "speaker": "Anna",
+   "en": "Danke, dass ihr «Deutsch Einfach» gehört habt, Niveau A2.",
+   "ar": "شكراً لاستماعكم إلى «دويتش أينفاخ»، المستوى المبتدئ الثاني.",
+   "start": 924.07,
+   "end": 928.87
+  },
+  {
+   "n": 202,
+   "speaker": "Anna",
+   "en": "Weiter üben, weiter lächeln, bis bald.",
+   "ar": "واصلوا التمرين، وواصلوا الابتسام، إلى اللقاء قريباً.",
+   "start": 929.22,
+   "end": 933.18
+  },
+  {
+   "n": 203,
+   "speaker": "Anna",
+   "en": "Ein letztes Mal unser Motto: hören, wiederholen, behalten.",
+   "ar": "وللمرة الأخيرة شعارنا: استمعوا، وكرّروا، واحفظوا.",
+   "start": 933.53,
+   "end": 939.17
+  },
+  {
+   "n": 204,
+   "speaker": "Anna",
+   "en": "Hören. Wiederholen. Behalten.",
+   "ar": "استمعوا. كرّروا. احفظوا.",
+   "start": 939.52,
+   "end": 943.44
+  },
+  {
+   "n": 205,
+   "speaker": "Anna",
+   "en": "Bis zur nächsten Folge bei «Deutsch Einfach».",
+   "ar": "إلى الحلقة القادمة في «دويتش أينفاخ».",
+   "start": 943.79,
+   "end": 947.59
+  }
+ ],
+ "lineAudio": {
+  "base": "https://raw.githubusercontent.com/ahmedelzeaky85/german-podcasts-a2/main/ep04/lines/",
+  "ext": "mp3",
+  "count": 205,
+  "ver": "5b1fdd83",
+  "prefix": "de-a2-ep04"
+ }
+}

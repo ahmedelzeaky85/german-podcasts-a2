@@ -1,0 +1,41 @@
+{
+ "id": "de-a2-ep04",
+ "order": 4,
+ "level": "A2",
+ "language": "de",
+ "titleEn": "Der erste Elternabend",
+ "titleAr": "أول اجتماع للآباء",
+ "durationSeconds": 947.59,
+ "renditions": {
+  "720p": {
+   "file": "720.mp4",
+   "bytes": 22664465,
+   "sha256": "c722a342f1892bc45affc59449f9310f5a73323dce80b39493536bc820abd6b4"
+  },
+  "480p": {
+   "file": "480.mp4",
+   "bytes": 15857606,
+   "sha256": "dff768b158d4ea9b8599d76d7ceaf916b21d736f212add7ae6b84efba284cafc"
+  },
+  "240p": {
+   "file": "240.mp4",
+   "bytes": 12822658,
+   "sha256": "b118af89e3a4a809aa3c005cfeb91651039abc8008f057836ce927dd8e4687e0"
+  }
+ },
+ "width": 720,
+ "height": 1280,
+ "fps": 15,
+ "lines": 205,
+ "lineAudio": {
+  "base": "https://raw.githubusercontent.com/ahmedelzeaky85/german-podcasts-a2/main/ep04/lines/",
+  "ext": "mp3",
+  "count": 205,
+  "ver": "5b1fdd83",
+  "prefix": "de-a2-ep04"
+ },
+ "arVtt": "ep04.ar.vtt",
+ "arVttBytes": 20300,
+ "arVttSha256": "5e29fa6c02c622d6dbc09b26fc7af71454a0649e2dd03aea963606b656d98fef",
+ "arabicLatinLines": []
+}
