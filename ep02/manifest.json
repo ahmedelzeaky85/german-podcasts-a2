@@ -1,0 +1,41 @@
+{
+ "id": "de-a2-ep02",
+ "order": 2,
+ "level": "A2",
+ "language": "de",
+ "titleEn": "Ein Brief vom Amt",
+ "titleAr": "خطاب من الدائرة الرسمية",
+ "durationSeconds": 956.54,
+ "renditions": {
+  "720p": {
+   "file": "720.mp4",
+   "bytes": 22904566,
+   "sha256": "3062d11c96d3ccae2fc4f773207707d4f84e040b0f7f0bc8f1f380b62b34b200"
+  },
+  "480p": {
+   "file": "480.mp4",
+   "bytes": 15946536,
+   "sha256": "2a7f725491e75de1c57bad956149cc667194f5977e8561a49dc9d054cb397d24"
+  },
+  "240p": {
+   "file": "240.mp4",
+   "bytes": 12881296,
+   "sha256": "76f23dd6f3a92f3c0b698198cb4f9f9277f51a4eca3ba9cc5f86d6eec067fe17"
+  }
+ },
+ "width": 720,
+ "height": 1280,
+ "fps": 15,
+ "lines": 214,
+ "lineAudio": {
+  "base": "https://raw.githubusercontent.com/ahmedelzeaky85/german-podcasts-a2/main/ep02/lines/",
+  "ext": "mp3",
+  "count": 214,
+  "ver": "c07c0706",
+  "prefix": "de-a2-ep02"
+ },
+ "arVtt": "ep02.ar.vtt",
+ "arVttBytes": 21122,
+ "arVttSha256": "cd16e9899488ff5e363b37a9bdec7404bc4d52e05205734460017486f999af00",
+ "arabicLatinLines": []
+}
