@@ -1,0 +1,41 @@
+{
+ "id": "de-a2-ep06",
+ "order": 6,
+ "level": "A2",
+ "language": "de",
+ "titleEn": "Mit dem Zug zur Schwester",
+ "titleAr": "بالقطار إلى أختي",
+ "durationSeconds": 925.49,
+ "renditions": {
+  "720p": {
+   "file": "720.mp4",
+   "bytes": 22208847,
+   "sha256": "fec0bc45ae95e4b380bacb7acc1ee593215a9c3195c0d0870031540919b9a5ae"
+  },
+  "480p": {
+   "file": "480.mp4",
+   "bytes": 15392373,
+   "sha256": "58cedcea40682d88ad73b54cb77764f620fec65fd82f78ce9239f9a8e1aa004c"
+  },
+  "240p": {
+   "file": "240.mp4",
+   "bytes": 12350601,
+   "sha256": "d17d515de21e7804e3aa23db9e1278cefd7e96d8ada282ddaaba0006984fa8a2"
+  }
+ },
+ "width": 720,
+ "height": 1280,
+ "fps": 15,
+ "lines": 211,
+ "lineAudio": {
+  "base": "https://raw.githubusercontent.com/ahmedelzeaky85/german-podcasts-a2/main/ep06/lines/",
+  "ext": "mp3",
+  "count": 211,
+  "ver": "2fbdb8d9",
+  "prefix": "de-a2-ep06"
+ },
+ "arVtt": "ep06.ar.vtt",
+ "arVttBytes": 20000,
+ "arVttSha256": "3ac0d22002cf7b2c934a8e7fd09afb0978cd58395aabd3a96193c4650115a5f4",
+ "arabicLatinLines": []
+}
