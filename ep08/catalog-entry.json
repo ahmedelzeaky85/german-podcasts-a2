@@ -1,0 +1,1736 @@
+{
+ "id": "de-a2-ep08",
+ "kind": "podcast",
+ "level": "A2",
+ "order": 8,
+ "titleEn": "Die Heizung ist kaputt",
+ "titleAr": "التدفئة معطلة",
+ "productionStatus": "ready",
+ "voiceRevision": "de-aoede-charon-1",
+ "producerReleaseHold": false,
+ "releaseStatus": "preview_ready",
+ "holdReasons": [],
+ "durationSeconds": 941.9,
+ "renditions": [
+  {
+   "quality": "720p",
+   "url": "https://raw.githubusercontent.com/ahmedelzeaky85/german-podcasts-a2/main/ep08/720.mp4",
+   "bytes": 22562765,
+   "producerVerified": false,
+   "sha256": "0a5af7658a27e5bd6355c1b8279d10b24074ef3f37dc23f3aee63ceb2bc47d38"
+  },
+  {
+   "quality": "480p",
+   "url": "https://raw.githubusercontent.com/ahmedelzeaky85/german-podcasts-a2/main/ep08/480.mp4",
+   "bytes": 15695823,
+   "producerVerified": false,
+   "sha256": "ff935e17249042f2cae09bbe5d69f4bc8f907c9e9e822020fccb7d3736750a68"
+  },
+  {
+   "quality": "240p",
+   "url": "https://raw.githubusercontent.com/ahmedelzeaky85/german-podcasts-a2/main/ep08/240.mp4",
+   "bytes": 12682650,
+   "producerVerified": false,
+   "sha256": "34ea695cd84cf5fec6b9fe4f525351f11618f5e438b512811ada57c710b393a9"
+  }
+ ],
+ "missing": [
+  "quizzes"
+ ],
+ "sentences": [],
+ "quiz": [],
+ "quizAvailable": false,
+ "arVtt": "https://raw.githubusercontent.com/ahmedelzeaky85/german-podcasts-a2/main/ep08/ep08.ar.vtt",
+ "mediaNeedsReverify": false,
+ "contentMissing": false,
+ "format": "dialogue",
+ "transcript": [
+  {
+   "n": 1,
+   "speaker": "Anna",
+   "en": "Hallo und willkommen zurück bei «Deutsch Einfach», dem Podcast, der euch Deutsch Schritt für Schritt beibringt.",
+   "ar": "أهلاً بعودتكم إلى «دويتش أينفاخ»، البودكاست الذي يعلّمكم الألمانية خطوة بخطوة.",
+   "start": 0.0,
+   "end": 7.64
+  },
+  {
+   "n": 2,
+   "speaker": "Anna",
+   "en": "Das ist Niveau A2, Folge acht.",
+   "ar": "هذا المستوى المبتدئ الثاني، الحلقة الثامنة.",
+   "start": 7.99,
+   "end": 11.75
+  },
+  {
+   "n": 3,
+   "speaker": "Anna",
+   "en": "Es ist November, und in Annas Wohnung ist es kalt. Die Heizung funktioniert nicht.",
+   "ar": "نحن في نوفمبر، والجو بارد في شقة آنا. التدفئة لا تعمل.",
+   "start": 12.1,
+   "end": 18.7
+  },
+  {
+   "n": 4,
+   "speaker": "Anna",
+   "en": "Sie ruft den Hausmeister an, aber er kommt nicht. Was kann sie tun?",
+   "ar": "تتصل بمدير البناية، لكنه لا يأتي. ماذا تستطيع أن تفعل؟",
+   "start": 19.05,
+   "end": 24.37
+  },
+  {
+   "n": 5,
+   "speaker": "Anna",
+   "en": "Die Geschichte heißt «Die Heizung ist kaputt».",
+   "ar": "القصة عنوانها «التدفئة معطلة».",
+   "start": 24.72,
+   "end": 28.4
+  },
+  {
+   "n": 6,
+   "speaker": "Anna",
+   "en": "Jonas gibt Anna Ratschläge, und am Ende schreibt sie einen Brief.",
+   "ar": "يعطي يوناس آنا نصائح، وفي النهاية تكتب خطاباً.",
+   "start": 28.75,
+   "end": 33.99
+  },
+  {
+   "n": 7,
+   "speaker": "Anna",
+   "en": "Hört das Gespräch, dann hört es noch einmal und sprecht laut nach.",
+   "ar": "استمعوا إلى المحادثة، ثم استمعوا إليها مرة أخرى وكرّروا بصوت عالٍ.",
+   "start": 34.34,
+   "end": 39.7
+  },
+  {
+   "n": 8,
+   "speaker": "Anna",
+   "en": "Die Geschichte hat drei Teile. Nach jedem Teil wiederhole ich die wichtigen Sätze.",
+   "ar": "القصة من ثلاثة أجزاء. بعد كل جزء أكرّر الجمل المهمة.",
+   "start": 40.05,
+   "end": 46.45
+  },
+  {
+   "n": 9,
+   "speaker": "Anna",
+   "en": "Am Ende wiederholen wir zusammen zehn Sätze, und ihr antwortet laut.",
+   "ar": "في النهاية نكرّر معاً عشر جمل، وأنتم تجيبون بصوت عالٍ.",
+   "start": 46.8,
+   "end": 52.44
+  },
+  {
+   "n": 10,
+   "speaker": "Anna",
+   "en": "Seid ihr bereit? Fangen wir an.",
+   "ar": "هل أنتم مستعدون؟ لنبدأ.",
+   "start": 53.44,
+   "end": 56.12
+  },
+  {
+   "n": 11,
+   "speaker": "Anna",
+   "en": "Jonas, bei mir ist es kalt. Sehr kalt.",
+   "ar": "يوناس، الجو بارد عندي. بارد جداً.",
+   "start": 56.47,
+   "end": 60.95
+  },
+  {
+   "n": 12,
+   "speaker": "Jonas",
+   "en": "Kalt? Wie kalt?",
+   "ar": "بارد؟ كم درجة؟",
+   "start": 61.3,
+   "end": 63.74
+  },
+  {
+   "n": 13,
+   "speaker": "Anna",
+   "en": "Sechzehn Grad. Die Heizung funktioniert nicht.",
+   "ar": "ست عشرة درجة. التدفئة لا تعمل.",
+   "start": 64.09,
+   "end": 68.05
+  },
+  {
+   "n": 14,
+   "speaker": "Jonas",
+   "en": "Sechzehn Grad ist zu kalt für eine Wohnung.",
+   "ar": "ست عشرة درجة باردة جداً لشقة.",
+   "start": 68.4,
+   "end": 72.08
+  },
+  {
+   "n": 15,
+   "speaker": "Anna",
+   "en": "Ich habe die Heizung aufgedreht. Aber sie bleibt kalt.",
+   "ar": "لقد فتحت التدفئة. لكنها تبقى باردة.",
+   "start": 72.43,
+   "end": 76.55
+  },
+  {
+   "n": 16,
+   "speaker": "Jonas",
+   "en": "Vielleicht ist Luft in der Heizung.",
+   "ar": "ربما يوجد هواء في التدفئة.",
+   "start": 76.9,
+   "end": 79.7
+  },
+  {
+   "n": 17,
+   "speaker": "Anna",
+   "en": "Luft? Ich verstehe nicht.",
+   "ar": "هواء؟ أنا لا أفهم.",
+   "start": 80.05,
+   "end": 82.81
+  },
+  {
+   "n": 18,
+   "speaker": "Jonas",
+   "en": "Man muss die Heizung entlüften. Das ist nicht schwer.",
+   "ar": "يجب أن تُفرَّغ التدفئة من الهواء. هذا ليس صعباً.",
+   "start": 83.16,
+   "end": 87.48
+  },
+  {
+   "n": 19,
+   "speaker": "Anna",
+   "en": "Entlüften. Noch ein neues Wort.",
+   "ar": "«إخراج الهواء». كلمة جديدة أخرى.",
+   "start": 87.83,
+   "end": 90.83
+  },
+  {
+   "n": 20,
+   "speaker": "Jonas",
+   "en": "Hast du einen Schlüssel für die Heizung?",
+   "ar": "هل لديك مفتاح للتدفئة؟",
+   "start": 91.18,
+   "end": 93.86
+  },
+  {
+   "n": 21,
+   "speaker": "Anna",
+   "en": "Einen Schlüssel? Nein.",
+   "ar": "مفتاح؟ لا.",
+   "start": 94.21,
+   "end": 96.65
+  },
+  {
+   "n": 22,
+   "speaker": "Jonas",
+   "en": "Dann musst du den Hausmeister rufen.",
+   "ar": "إذاً يجب أن تتصلي بمدير البناية.",
+   "start": 97.0,
+   "end": 99.52
+  },
+  {
+   "n": 23,
+   "speaker": "Anna",
+   "en": "Ich habe ihn schon zweimal angerufen.",
+   "ar": "اتصلت به مرتين بالفعل.",
+   "start": 99.87,
+   "end": 102.95
+  },
+  {
+   "n": 24,
+   "speaker": "Jonas",
+   "en": "Und?",
+   "ar": "وماذا بعد؟",
+   "start": 103.3,
+   "end": 104.42
+  },
+  {
+   "n": 25,
+   "speaker": "Anna",
+   "en": "Er hat gesagt: «Ich komme morgen.» Aber er ist nicht gekommen.",
+   "ar": "قال: «سآتي غداً». لكنه لم يأت.",
+   "start": 104.77,
+   "end": 109.53
+  },
+  {
+   "n": 26,
+   "speaker": "Jonas",
+   "en": "Nicht gestern und nicht heute?",
+   "ar": "لا أمس ولا اليوم؟",
+   "start": 109.88,
+   "end": 112.16
+  },
+  {
+   "n": 27,
+   "speaker": "Anna",
+   "en": "Nein. Ich habe seit drei Tagen keine Heizung.",
+   "ar": "لا. ليس لديّ تدفئة منذ ثلاثة أيام.",
+   "start": 112.51,
+   "end": 115.95
+  },
+  {
+   "n": 28,
+   "speaker": "Jonas",
+   "en": "Das ist nicht in Ordnung. In Deutschland gibt es Regeln dafür.",
+   "ar": "هذا غير مقبول. في ألمانيا توجد قواعد لهذا.",
+   "start": 116.3,
+   "end": 120.58
+  },
+  {
+   "n": 29,
+   "speaker": "Anna",
+   "en": "Regeln? Welche Regeln?",
+   "ar": "قواعد؟ أي قواعد؟",
+   "start": 120.93,
+   "end": 123.49
+  },
+  {
+   "n": 30,
+   "speaker": "Jonas",
+   "en": "Die Wohnung muss warm sein. Wenn die Heizung kaputt ist, muss der Vermieter sie reparieren.",
+   "ar": "يجب أن تكون الشقة دافئة. وإذا كانت التدفئة معطلة، يجب على المالك أن يصلحها.",
+   "start": 123.84,
+   "end": 130.2
+  },
+  {
+   "n": 31,
+   "speaker": "Anna",
+   "en": "Und wenn er nicht repariert?",
+   "ar": "وإذا لم يصلحها؟",
+   "start": 130.55,
+   "end": 132.59
+  },
+  {
+   "n": 32,
+   "speaker": "Jonas",
+   "en": "Dann musst du einen Brief schreiben.",
+   "ar": "إذاً يجب أن تكتبي خطاباً.",
+   "start": 132.94,
+   "end": 135.58
+  },
+  {
+   "n": 33,
+   "speaker": "Anna",
+   "en": "Einen Brief an den Vermieter?",
+   "ar": "خطاباً إلى المالك؟",
+   "start": 135.93,
+   "end": 138.25
+  },
+  {
+   "n": 34,
+   "speaker": "Jonas",
+   "en": "Ja. Und du musst die Daten aufschreiben: seit wann ist die Heizung kaputt?",
+   "ar": "نعم. ويجب أن تكتبي التواريخ: منذ متى والتدفئة معطلة؟",
+   "start": 138.6,
+   "end": 143.68
+  },
+  {
+   "n": 35,
+   "speaker": "Anna",
+   "en": "Seit Montag. Heute ist Donnerstag.",
+   "ar": "منذ الاثنين. واليوم الخميس.",
+   "start": 144.03,
+   "end": 147.39
+  },
+  {
+   "n": 36,
+   "speaker": "Jonas",
+   "en": "Also seit vier Tagen. Und wie oft hast du angerufen?",
+   "ar": "إذاً منذ أربعة أيام. وكم مرة اتصلت؟",
+   "start": 147.74,
+   "end": 152.26
+  },
+  {
+   "n": 37,
+   "speaker": "Anna",
+   "en": "Zweimal. Am Dienstag und am Mittwoch.",
+   "ar": "مرتين. الثلاثاء والأربعاء.",
+   "start": 152.61,
+   "end": 156.57
+  },
+  {
+   "n": 38,
+   "speaker": "Jonas",
+   "en": "Schreib das auf. Das ist wichtig.",
+   "ar": "اكتبي ذلك. هذا مهم.",
+   "start": 156.92,
+   "end": 159.48
+  },
+  {
+   "n": 39,
+   "speaker": "Anna",
+   "en": "Ich schreibe alles auf. Aber ich habe Angst vor dem Brief.",
+   "ar": "سأكتب كل شيء. لكنني أخاف من الخطاب.",
+   "start": 159.83,
+   "end": 164.43
+  },
+  {
+   "n": 40,
+   "speaker": "Jonas",
+   "en": "Der Brief ist nicht schwer. Ich helfe dir.",
+   "ar": "الخطاب ليس صعباً. سأساعدك.",
+   "start": 164.78,
+   "end": 167.82
+  },
+  {
+   "n": 41,
+   "speaker": "Anna",
+   "en": "Danke. Ohne dich wäre ich verloren.",
+   "ar": "شكراً. بدونك كنت سأضيع.",
+   "start": 168.82,
+   "end": 171.94
+  },
+  {
+   "n": 42,
+   "speaker": "Anna",
+   "en": "Das war der erste Teil. Hören wir die wichtigen Sätze noch einmal.",
+   "ar": "كان هذا الجزء الأول. لنسمع الجمل المهمة مرة أخرى.",
+   "start": 172.29,
+   "end": 176.81
+  },
+  {
+   "n": 43,
+   "speaker": "Anna",
+   "en": "Bei mir ist es kalt.",
+   "ar": "الجو بارد عندي.",
+   "start": 177.16,
+   "end": 179.48
+  },
+  {
+   "n": 44,
+   "speaker": "Anna",
+   "en": "Die Heizung funktioniert nicht.",
+   "ar": "التدفئة لا تعمل.",
+   "start": 179.83,
+   "end": 182.47
+  },
+  {
+   "n": 45,
+   "speaker": "Anna",
+   "en": "Ich habe den Hausmeister zweimal angerufen.",
+   "ar": "اتصلت بمدير البناية مرتين.",
+   "start": 182.82,
+   "end": 185.94
+  },
+  {
+   "n": 46,
+   "speaker": "Anna",
+   "en": "Er ist nicht gekommen.",
+   "ar": "لم يأت.",
+   "start": 186.29,
+   "end": 188.01
+  },
+  {
+   "n": 47,
+   "speaker": "Anna",
+   "en": "Ich habe seit drei Tagen keine Heizung.",
+   "ar": "ليس لديّ تدفئة منذ ثلاثة أيام.",
+   "start": 188.36,
+   "end": 191.28
+  },
+  {
+   "n": 48,
+   "speaker": "Anna",
+   "en": "Der Nebensatz mit «wenn»: Wenn die Heizung kaputt ist, muss der Vermieter sie reparieren.",
+   "ar": "الجملة الثانوية بأداة «wenn»: إذا كانت التدفئة معطلة، يجب على المالك أن يصلحها.",
+   "start": 191.63,
+   "end": 200.03
+  },
+  {
+   "n": 49,
+   "speaker": "Anna",
+   "en": "«Seit wann?» und «seit Montag»: seit mit dem Dativ.",
+   "ar": "«منذ متى؟» و«منذ الاثنين»: حرف «seit» مع حالة الجر.",
+   "start": 200.38,
+   "end": 205.58
+  },
+  {
+   "n": 50,
+   "speaker": "Anna",
+   "en": "Die Wohnung muss warm sein.",
+   "ar": "يجب أن تكون الشقة دافئة.",
+   "start": 205.93,
+   "end": 208.29
+  },
+  {
+   "n": 51,
+   "speaker": "Anna",
+   "en": "Das ist nicht in Ordnung.",
+   "ar": "هذا غير مقبول.",
+   "start": 209.29,
+   "end": 211.37
+  },
+  {
+   "n": 52,
+   "speaker": "Jonas",
+   "en": "Also, der Brief. Er ist kurz und höflich.",
+   "ar": "إذاً، الخطاب. سيكون قصيراً ومهذباً.",
+   "start": 211.72,
+   "end": 215.6
+  },
+  {
+   "n": 53,
+   "speaker": "Anna",
+   "en": "Wie fange ich an?",
+   "ar": "كيف أبدأ؟",
+   "start": 215.95,
+   "end": 217.67
+  },
+  {
+   "n": 54,
+   "speaker": "Jonas",
+   "en": "«Sehr geehrter Herr Weber». Das ist der Vermieter, oder?",
+   "ar": "«السيد فيبر المحترم». هذا هو المالك، أليس كذلك؟",
+   "start": 218.02,
+   "end": 222.54
+  },
+  {
+   "n": 55,
+   "speaker": "Anna",
+   "en": "Ja, Herr Weber.",
+   "ar": "نعم، السيد فيبر.",
+   "start": 222.89,
+   "end": 224.53
+  },
+  {
+   "n": 56,
+   "speaker": "Jonas",
+   "en": "Dann: «Ich schreibe Ihnen wegen der Heizung in meiner Wohnung.»",
+   "ar": "ثم: «أكتب إليكم بخصوص التدفئة في شقتي.»",
+   "start": 224.88,
+   "end": 229.76
+  },
+  {
+   "n": 57,
+   "speaker": "Anna",
+   "en": "«Ich schreibe Ihnen wegen der Heizung in meiner Wohnung.»",
+   "ar": "«أكتب إليكم بخصوص التدفئة في شقتي.»",
+   "start": 230.11,
+   "end": 234.03
+  },
+  {
+   "n": 58,
+   "speaker": "Jonas",
+   "en": "Weiter: «Die Heizung ist seit Montag kaputt.»",
+   "ar": "بعد ذلك: «التدفئة معطلة منذ الاثنين.»",
+   "start": 234.38,
+   "end": 239.02
+  },
+  {
+   "n": 59,
+   "speaker": "Anna",
+   "en": "«Die Heizung ist seit Montag kaputt.»",
+   "ar": "«التدفئة معطلة منذ الاثنين.»",
+   "start": 239.37,
+   "end": 242.33
+  },
+  {
+   "n": 60,
+   "speaker": "Jonas",
+   "en": "Und: «In der Wohnung sind nur sechzehn Grad.»",
+   "ar": "و: «درجة الحرارة في الشقة ست عشرة فقط.»",
+   "start": 242.68,
+   "end": 246.92
+  },
+  {
+   "n": 61,
+   "speaker": "Anna",
+   "en": "«In der Wohnung sind nur sechzehn Grad.»",
+   "ar": "«درجة الحرارة في الشقة ست عشرة فقط.»",
+   "start": 247.27,
+   "end": 250.31
+  },
+  {
+   "n": 62,
+   "speaker": "Jonas",
+   "en": "Jetzt kommt der wichtige Satz: «Ich habe den Hausmeister zweimal angerufen. Er ist nicht gekommen.»",
+   "ar": "الآن الجملة المهمة: «اتصلت بمدير البناية مرتين. ولم يأت.»",
+   "start": 250.66,
+   "end": 257.94
+  },
+  {
+   "n": 63,
+   "speaker": "Anna",
+   "en": "Muss ich das schreiben? Das klingt wie eine Beschwerde.",
+   "ar": "هل يجب أن أكتب ذلك؟ هذا يبدو شكوى.",
+   "start": 258.29,
+   "end": 261.77
+  },
+  {
+   "n": 64,
+   "speaker": "Jonas",
+   "en": "Es ist eine Beschwerde. Aber eine höfliche.",
+   "ar": "إنها شكوى. لكنها مهذبة.",
+   "start": 262.12,
+   "end": 265.52
+  },
+  {
+   "n": 65,
+   "speaker": "Anna",
+   "en": "Okay. «Ich habe den Hausmeister zweimal angerufen. Er ist nicht gekommen.»",
+   "ar": "حسناً. «اتصلت بمدير البناية مرتين. ولم يأت.»",
+   "start": 265.87,
+   "end": 273.27
+  },
+  {
+   "n": 66,
+   "speaker": "Jonas",
+   "en": "Und dann die Bitte: «Ich bitte Sie, die Heizung bis Freitag zu reparieren.»",
+   "ar": "ثم الطلب: «أرجو منكم إصلاح التدفئة حتى يوم الجمعة.»",
+   "start": 273.62,
+   "end": 279.42
+  },
+  {
+   "n": 67,
+   "speaker": "Anna",
+   "en": "«Ich bitte Sie, die Heizung bis Freitag zu reparieren.»",
+   "ar": "«أرجو منكم إصلاح التدفئة حتى يوم الجمعة.»",
+   "start": 279.77,
+   "end": 283.69
+  },
+  {
+   "n": 68,
+   "speaker": "Jonas",
+   "en": "Zum Schluss: «Mit freundlichen Grüßen, Anna Haddad.»",
+   "ar": "في الختام: «مع أطيب التحيات، آنا هدّاد.»",
+   "start": 284.04,
+   "end": 288.64
+  },
+  {
+   "n": 69,
+   "speaker": "Anna",
+   "en": "Das ist alles?",
+   "ar": "وهذا كل شيء؟",
+   "start": 288.99,
+   "end": 290.39
+  },
+  {
+   "n": 70,
+   "speaker": "Jonas",
+   "en": "Das ist alles. Fünf Sätze und ein Gruß.",
+   "ar": "هذا كل شيء. خمس جمل وتحية.",
+   "start": 290.74,
+   "end": 294.14
+  },
+  {
+   "n": 71,
+   "speaker": "Anna",
+   "en": "Der Brief ist wirklich nicht schwer.",
+   "ar": "الخطاب ليس صعباً فعلاً.",
+   "start": 294.49,
+   "end": 297.09
+  },
+  {
+   "n": 72,
+   "speaker": "Jonas",
+   "en": "Und? Schickst du ihn per E-Mail oder per Post?",
+   "ar": "وماذا؟ سترسلينه بالبريد الإلكتروني أم بالبريد العادي؟",
+   "start": 297.44,
+   "end": 301.24
+  },
+  {
+   "n": 73,
+   "speaker": "Anna",
+   "en": "Per E-Mail. Das ist schneller.",
+   "ar": "بالبريد الإلكتروني. هذا أسرع.",
+   "start": 301.59,
+   "end": 304.27
+  },
+  {
+   "n": 74,
+   "speaker": "Jonas",
+   "en": "Dann schreib die Daten in die erste Zeile. Und speichere den Brief.",
+   "ar": "إذاً اكتبي التواريخ في السطر الأول. واحفظي الخطاب.",
+   "start": 304.62,
+   "end": 309.5
+  },
+  {
+   "n": 75,
+   "speaker": "Anna",
+   "en": "Ich speichere ihn. Und ich schicke ihn heute Abend.",
+   "ar": "سأحفظه. وسأرسله هذا المساء.",
+   "start": 309.85,
+   "end": 313.25
+  },
+  {
+   "n": 76,
+   "speaker": "Jonas",
+   "en": "Sehr gut. Und wenn er nicht antwortet?",
+   "ar": "ممتاز. وإذا لم يرد؟",
+   "start": 313.6,
+   "end": 317.04
+  },
+  {
+   "n": 77,
+   "speaker": "Anna",
+   "en": "Dann schreibe ich noch einen Brief.",
+   "ar": "إذاً سأكتب خطاباً آخر.",
+   "start": 317.39,
+   "end": 319.99
+  },
+  {
+   "n": 78,
+   "speaker": "Jonas",
+   "en": "Richtig. Und dann gehst du zum Mieterverein.",
+   "ar": "صحيح. ثم تذهبين إلى جمعية المستأجرين.",
+   "start": 320.34,
+   "end": 323.82
+  },
+  {
+   "n": 79,
+   "speaker": "Anna",
+   "en": "Mieterverein. Noch ein neues Wort.",
+   "ar": "جمعية المستأجرين. كلمة جديدة أخرى.",
+   "start": 324.17,
+   "end": 328.21
+  },
+  {
+   "n": 80,
+   "speaker": "Jonas",
+   "en": "Der Mieterverein hilft Mietern. Er kostet ein bisschen Geld, aber er hilft.",
+   "ar": "جمعية المستأجرين تساعد المستأجرين. تكلّف قليلاً من المال، لكنها تساعد.",
+   "start": 328.56,
+   "end": 334.44
+  },
+  {
+   "n": 81,
+   "speaker": "Anna",
+   "en": "Hoffentlich brauche ich ihn nicht.",
+   "ar": "آمل ألا أحتاجها.",
+   "start": 335.44,
+   "end": 337.76
+  },
+  {
+   "n": 82,
+   "speaker": "Anna",
+   "en": "Das war der zweite Teil. Die wichtigen Sätze noch einmal.",
+   "ar": "كان هذا الجزء الثاني. الجمل المهمة مرة أخرى.",
+   "start": 338.11,
+   "end": 342.19
+  },
+  {
+   "n": 83,
+   "speaker": "Anna",
+   "en": "Sehr geehrter Herr Weber.",
+   "ar": "السيد فيبر المحترم.",
+   "start": 342.54,
+   "end": 344.66
+  },
+  {
+   "n": 84,
+   "speaker": "Anna",
+   "en": "Ich schreibe Ihnen wegen der Heizung.",
+   "ar": "أكتب إليكم بخصوص التدفئة.",
+   "start": 345.01,
+   "end": 347.85
+  },
+  {
+   "n": 85,
+   "speaker": "Anna",
+   "en": "Die Heizung ist seit Montag kaputt.",
+   "ar": "التدفئة معطلة منذ الاثنين.",
+   "start": 348.2,
+   "end": 351.2
+  },
+  {
+   "n": 86,
+   "speaker": "Anna",
+   "en": "Ich habe den Hausmeister zweimal angerufen.",
+   "ar": "اتصلت بمدير البناية مرتين.",
+   "start": 351.55,
+   "end": 355.35
+  },
+  {
+   "n": 87,
+   "speaker": "Anna",
+   "en": "Ich bitte Sie, die Heizung zu reparieren.",
+   "ar": "أرجو منكم إصلاح التدفئة.",
+   "start": 355.7,
+   "end": 358.54
+  },
+  {
+   "n": 88,
+   "speaker": "Anna",
+   "en": "«Sehr geehrter Herr» und «Sehr geehrte Frau» stehen am Anfang.",
+   "ar": "«السيد المحترم» و«السيدة المحترمة» توضعان في البداية.",
+   "start": 358.89,
+   "end": 363.93
+  },
+  {
+   "n": 89,
+   "speaker": "Anna",
+   "en": "«Mit freundlichen Grüßen» steht am Ende.",
+   "ar": "«مع أطيب التحيات» توضع في النهاية.",
+   "start": 364.28,
+   "end": 367.2
+  },
+  {
+   "n": 90,
+   "speaker": "Anna",
+   "en": "«Ich bitte Sie, ... zu reparieren» ist höflich.",
+   "ar": "«أرجو منكم أن تصلحوا» صيغة مهذبة.",
+   "start": 367.55,
+   "end": 371.31
+  },
+  {
+   "n": 91,
+   "speaker": "Anna",
+   "en": "Der Mieterverein hilft Mietern.",
+   "ar": "جمعية المستأجرين تساعد المستأجرين.",
+   "start": 372.31,
+   "end": 375.47
+  },
+  {
+   "n": 92,
+   "speaker": "Jonas",
+   "en": "Und? Ist der Hausmeister gekommen?",
+   "ar": "وماذا؟ هل جاء مدير البناية؟",
+   "start": 375.82,
+   "end": 378.66
+  },
+  {
+   "n": 93,
+   "speaker": "Anna",
+   "en": "Ja! Am Freitagmorgen. Nach dem Brief.",
+   "ar": "نعم! صباح الجمعة. بعد الخطاب.",
+   "start": 379.01,
+   "end": 382.77
+  },
+  {
+   "n": 94,
+   "speaker": "Jonas",
+   "en": "Der Brief hat geholfen?",
+   "ar": "هل ساعد الخطاب؟",
+   "start": 383.12,
+   "end": 385.16
+  },
+  {
+   "n": 95,
+   "speaker": "Anna",
+   "en": "Der Brief hat sehr geholfen. Er hat gesagt: «Ich habe den Brief gelesen.»",
+   "ar": "الخطاب ساعد كثيراً. قال: «لقد قرأت الخطاب.»",
+   "start": 385.51,
+   "end": 391.43
+  },
+  {
+   "n": 96,
+   "speaker": "Jonas",
+   "en": "Und dann?",
+   "ar": "ثم ماذا؟",
+   "start": 391.78,
+   "end": 393.02
+  },
+  {
+   "n": 97,
+   "speaker": "Anna",
+   "en": "Er hat die Heizung entlüftet. Es war wirklich Luft drin.",
+   "ar": "أفرغ التدفئة من الهواء. كان فيها هواء فعلاً.",
+   "start": 393.37,
+   "end": 397.17
+  },
+  {
+   "n": 98,
+   "speaker": "Jonas",
+   "en": "Siehst du. Ich habe es gesagt.",
+   "ar": "أرأيت؟ لقد قلت ذلك.",
+   "start": 397.52,
+   "end": 400.04
+  },
+  {
+   "n": 99,
+   "speaker": "Anna",
+   "en": "Jetzt ist es warm. Einundzwanzig Grad.",
+   "ar": "الآن الجو دافئ. إحدى وعشرون درجة.",
+   "start": 400.39,
+   "end": 403.83
+  },
+  {
+   "n": 100,
+   "speaker": "Jonas",
+   "en": "Einundzwanzig Grad ist perfekt.",
+   "ar": "إحدى وعشرون درجة مثالية.",
+   "start": 404.18,
+   "end": 407.26
+  },
+  {
+   "n": 101,
+   "speaker": "Anna",
+   "en": "Ich habe ihm gedankt. Und ich habe gesagt, dass ich den Brief nicht gern geschrieben habe.",
+   "ar": "شكرته. وقلت إنني لم أحب كتابة الخطاب.",
+   "start": 407.61,
+   "end": 414.37
+  },
+  {
+   "n": 102,
+   "speaker": "Jonas",
+   "en": "Und er?",
+   "ar": "وهو؟",
+   "start": 414.72,
+   "end": 415.68
+  },
+  {
+   "n": 103,
+   "speaker": "Anna",
+   "en": "Er hat gelacht und gesagt: «Der Brief war gut. Kurz und klar.»",
+   "ar": "ضحك وقال: «كان الخطاب جيداً. قصيراً وواضحاً.»",
+   "start": 416.03,
+   "end": 421.91
+  },
+  {
+   "n": 104,
+   "speaker": "Jonas",
+   "en": "Kurz und klar. Das ist die beste Art für einen Brief.",
+   "ar": "قصير وواضح. هذا أفضل أسلوب للخطاب.",
+   "start": 422.26,
+   "end": 426.3
+  },
+  {
+   "n": 105,
+   "speaker": "Anna",
+   "en": "Ich habe auch etwas gelernt.",
+   "ar": "لقد تعلمت شيئاً أيضاً.",
+   "start": 426.65,
+   "end": 429.05
+  },
+  {
+   "n": 106,
+   "speaker": "Jonas",
+   "en": "Was denn?",
+   "ar": "وماذا؟",
+   "start": 429.4,
+   "end": 430.68
+  },
+  {
+   "n": 107,
+   "speaker": "Anna",
+   "en": "Wenn man wartet, passiert nichts. Man muss schreiben.",
+   "ar": "إذا انتظر الإنسان، لا يحدث شيء. يجب أن يكتب.",
+   "start": 431.03,
+   "end": 435.07
+  },
+  {
+   "n": 108,
+   "speaker": "Jonas",
+   "en": "Das ist eine gute Lektion.",
+   "ar": "هذا درس جيد.",
+   "start": 435.42,
+   "end": 437.9
+  },
+  {
+   "n": 109,
+   "speaker": "Anna",
+   "en": "Und ich habe ein neues Wort gelernt: entlüften.",
+   "ar": "وتعلمت كلمة جديدة: إخراج الهواء.",
+   "start": 438.25,
+   "end": 442.09
+  },
+  {
+   "n": 110,
+   "speaker": "Jonas",
+   "en": "Sag es noch einmal.",
+   "ar": "قوليها مرة أخرى.",
+   "start": 442.44,
+   "end": 444.16
+  },
+  {
+   "n": 111,
+   "speaker": "Anna",
+   "en": "Entlüften. Ent-lüf-ten.",
+   "ar": "إخراج الهواء. مقطعاً مقطعاً.",
+   "start": 444.51,
+   "end": 448.27
+  },
+  {
+   "n": 112,
+   "speaker": "Jonas",
+   "en": "Sehr gut. Und die Nachbarn? Ist es bei ihnen auch kalt?",
+   "ar": "ممتاز. والجيران؟ هل الجو بارد عندهم أيضاً؟",
+   "start": 448.62,
+   "end": 452.58
+  },
+  {
+   "n": 113,
+   "speaker": "Anna",
+   "en": "Bei zwei Nachbarn war es auch kalt. Ich habe ihnen erzählt, was ich geschrieben habe.",
+   "ar": "عند جارين كان الجو بارداً أيضاً. أخبرتهما بما كتبت.",
+   "start": 452.93,
+   "end": 458.81
+  },
+  {
+   "n": 114,
+   "speaker": "Jonas",
+   "en": "Und?",
+   "ar": "وماذا بعد؟",
+   "start": 459.16,
+   "end": 460.2
+  },
+  {
+   "n": 115,
+   "speaker": "Anna",
+   "en": "Sie haben auch einen Brief geschrieben. Jetzt ist es überall warm.",
+   "ar": "كتبا خطاباً أيضاً. الآن الجو دافئ في كل مكان.",
+   "start": 460.55,
+   "end": 465.11
+  },
+  {
+   "n": 116,
+   "speaker": "Jonas",
+   "en": "Du hast nicht nur dir geholfen.",
+   "ar": "أنت لم تساعدي نفسك فقط.",
+   "start": 465.46,
+   "end": 467.78
+  },
+  {
+   "n": 117,
+   "speaker": "Anna",
+   "en": "Das war nicht geplant. Aber es ist schön.",
+   "ar": "لم يكن ذلك مخططاً. لكنه جميل.",
+   "start": 468.78,
+   "end": 472.1
+  },
+  {
+   "n": 118,
+   "speaker": "Anna",
+   "en": "Das war der dritte Teil. Die wichtigen Sätze noch einmal.",
+   "ar": "كان هذا الجزء الثالث. الجمل المهمة مرة أخرى.",
+   "start": 472.45,
+   "end": 476.61
+  },
+  {
+   "n": 119,
+   "speaker": "Anna",
+   "en": "Der Hausmeister ist am Freitagmorgen gekommen.",
+   "ar": "جاء مدير البناية صباح الجمعة.",
+   "start": 476.96,
+   "end": 481.12
+  },
+  {
+   "n": 120,
+   "speaker": "Anna",
+   "en": "Er hat die Heizung entlüftet.",
+   "ar": "أفرغ التدفئة من الهواء.",
+   "start": 481.47,
+   "end": 484.27
+  },
+  {
+   "n": 121,
+   "speaker": "Anna",
+   "en": "Jetzt ist es warm. Einundzwanzig Grad.",
+   "ar": "الآن الجو دافئ. إحدى وعشرون درجة.",
+   "start": 484.62,
+   "end": 488.34
+  },
+  {
+   "n": 122,
+   "speaker": "Anna",
+   "en": "Der Brief war kurz und klar.",
+   "ar": "كان الخطاب قصيراً وواضحاً.",
+   "start": 488.69,
+   "end": 491.93
+  },
+  {
+   "n": 123,
+   "speaker": "Anna",
+   "en": "Wenn man wartet, passiert nichts.",
+   "ar": "إذا انتظر الإنسان، لا يحدث شيء.",
+   "start": 492.28,
+   "end": 495.12
+  },
+  {
+   "n": 124,
+   "speaker": "Anna",
+   "en": "«Passieren» heißt: etwas geschieht. Was ist passiert?",
+   "ar": "الفعل «passieren» يعني: يحدث شيء. ماذا حدث؟",
+   "start": 495.47,
+   "end": 500.31
+  },
+  {
+   "n": 125,
+   "speaker": "Anna",
+   "en": "«Man» ist allgemein: Man muss schreiben.",
+   "ar": "الضمير «man» عام: يجب على المرء أن يكتب.",
+   "start": 500.66,
+   "end": 504.26
+  },
+  {
+   "n": 126,
+   "speaker": "Anna",
+   "en": "Ich habe ihm gedankt.",
+   "ar": "شكرته.",
+   "start": 504.61,
+   "end": 506.73
+  },
+  {
+   "n": 127,
+   "speaker": "Anna",
+   "en": "Ich habe nicht nur mir geholfen.",
+   "ar": "لم أساعد نفسي فقط.",
+   "start": 507.73,
+   "end": 509.93
+  },
+  {
+   "n": 128,
+   "speaker": "Anna",
+   "en": "Jetzt eine kurze Übung zum Hören. Zuerst langsam.",
+   "ar": "الآن تمرين قصير على الاستماع. أولاً ببطء.",
+   "start": 510.28,
+   "end": 515.48
+  },
+  {
+   "n": 129,
+   "speaker": "Jonas",
+   "en": "Ist die Heizung wieder in Ordnung?",
+   "ar": "هل التدفئة سليمة مرة أخرى؟",
+   "start": 515.83,
+   "end": 518.35
+  },
+  {
+   "n": 130,
+   "speaker": "Anna",
+   "en": "Ja. Der Hausmeister ist gekommen und hat sie entlüftet.",
+   "ar": "نعم. جاء مدير البناية وأفرغها من الهواء.",
+   "start": 518.7,
+   "end": 522.74
+  },
+  {
+   "n": 131,
+   "speaker": "Jonas",
+   "en": "Und der Brief?",
+   "ar": "والخطاب؟",
+   "start": 523.09,
+   "end": 524.61
+  },
+  {
+   "n": 132,
+   "speaker": "Anna",
+   "en": "Der Brief hat geholfen. Er war kurz und klar.",
+   "ar": "الخطاب ساعد. كان قصيراً وواضحاً.",
+   "start": 524.96,
+   "end": 529.68
+  },
+  {
+   "n": 133,
+   "speaker": "Jonas",
+   "en": "Wie warm ist es jetzt?",
+   "ar": "كم درجة الحرارة الآن؟",
+   "start": 530.03,
+   "end": 532.03
+  },
+  {
+   "n": 134,
+   "speaker": "Anna",
+   "en": "Einundzwanzig Grad. Endlich.",
+   "ar": "إحدى وعشرون درجة. أخيراً.",
+   "start": 533.03,
+   "end": 535.71
+  },
+  {
+   "n": 135,
+   "speaker": "Anna",
+   "en": "Und jetzt noch einmal, etwas schneller.",
+   "ar": "والآن مرة أخرى، أسرع قليلاً.",
+   "start": 536.06,
+   "end": 538.78
+  },
+  {
+   "n": 136,
+   "speaker": "Jonas",
+   "en": "Ist die Heizung wieder in Ordnung?",
+   "ar": "هل التدفئة سليمة مرة أخرى؟",
+   "start": 539.13,
+   "end": 541.53
+  },
+  {
+   "n": 137,
+   "speaker": "Anna",
+   "en": "Ja. Der Hausmeister ist gekommen und hat sie entlüftet.",
+   "ar": "نعم. جاء مدير البناية وأفرغها من الهواء.",
+   "start": 541.88,
+   "end": 546.16
+  },
+  {
+   "n": 138,
+   "speaker": "Jonas",
+   "en": "Und der Brief?",
+   "ar": "والخطاب؟",
+   "start": 546.51,
+   "end": 547.83
+  },
+  {
+   "n": 139,
+   "speaker": "Anna",
+   "en": "Der Brief hat geholfen. Er war kurz und klar.",
+   "ar": "الخطاب ساعد. كان قصيراً وواضحاً.",
+   "start": 548.18,
+   "end": 552.74
+  },
+  {
+   "n": 140,
+   "speaker": "Jonas",
+   "en": "Wie warm ist es jetzt?",
+   "ar": "كم درجة الحرارة الآن؟",
+   "start": 553.09,
+   "end": 555.29
+  },
+  {
+   "n": 141,
+   "speaker": "Anna",
+   "en": "Einundzwanzig Grad. Endlich.",
+   "ar": "إحدى وعشرون درجة. أخيراً.",
+   "start": 556.29,
+   "end": 559.57
+  },
+  {
+   "n": 142,
+   "speaker": "Anna",
+   "en": "Schnelle Wiederholung. Vier Fragen zur Geschichte, und ihr antwortet laut.",
+   "ar": "تكرار سريع. أربعة أسئلة عن القصة، وأنتم تجيبون بصوت عالٍ.",
+   "start": 559.92,
+   "end": 565.44
+  },
+  {
+   "n": 143,
+   "speaker": "Anna",
+   "en": "Wie kalt war es in der Wohnung? Ihre Runde.",
+   "ar": "كم كانت درجة الحرارة في الشقة؟ دوركم.",
+   "start": 565.79,
+   "end": 569.63
+  },
+  {
+   "n": 144,
+   "speaker": "Anna",
+   "en": "Sechzehn Grad.",
+   "ar": "ست عشرة درجة.",
+   "start": 575.31,
+   "end": 576.95
+  },
+  {
+   "n": 145,
+   "speaker": "Anna",
+   "en": "Wie oft hat Anna den Hausmeister angerufen? Ihre Runde.",
+   "ar": "كم مرة اتصلت آنا بمدير البناية؟ دوركم.",
+   "start": 577.3,
+   "end": 582.06
+  },
+  {
+   "n": 146,
+   "speaker": "Anna",
+   "en": "Zweimal.",
+   "ar": "مرتين.",
+   "start": 587.74,
+   "end": 589.1
+  },
+  {
+   "n": 147,
+   "speaker": "Anna",
+   "en": "Was war das Problem an der Heizung? Ihre Runde.",
+   "ar": "ما كانت مشكلة التدفئة؟ دوركم.",
+   "start": 589.45,
+   "end": 593.61
+  },
+  {
+   "n": 148,
+   "speaker": "Anna",
+   "en": "Luft in der Heizung.",
+   "ar": "هواء في التدفئة.",
+   "start": 599.29,
+   "end": 601.29
+  },
+  {
+   "n": 149,
+   "speaker": "Anna",
+   "en": "Wie warm ist es am Ende? Ihre Runde.",
+   "ar": "كم درجة الحرارة في النهاية؟ دوركم.",
+   "start": 601.64,
+   "end": 605.08
+  },
+  {
+   "n": 150,
+   "speaker": "Anna",
+   "en": "Einundzwanzig Grad.",
+   "ar": "إحدى وعشرون درجة.",
+   "start": 606.08,
+   "end": 608.16
+  },
+  {
+   "n": 151,
+   "speaker": "Anna",
+   "en": "Ein letzter Punkt: der Satz mit «wenn». Hört die Beispiele.",
+   "ar": "نقطة أخيرة: الجملة بأداة «wenn». استمعوا إلى الأمثلة.",
+   "start": 608.51,
+   "end": 613.79
+  },
+  {
+   "n": 152,
+   "speaker": "Anna",
+   "en": "Wenn die Heizung kaputt ist, muss der Vermieter sie reparieren.",
+   "ar": "إذا كانت التدفئة معطلة، يجب على المالك أن يصلحها.",
+   "start": 614.14,
+   "end": 618.86
+  },
+  {
+   "n": 153,
+   "speaker": "Anna",
+   "en": "Wenn er nicht antwortet, schreibe ich noch einen Brief.",
+   "ar": "إذا لم يرد، أكتب خطاباً آخر.",
+   "start": 619.21,
+   "end": 623.13
+  },
+  {
+   "n": 154,
+   "speaker": "Anna",
+   "en": "Wenn man wartet, passiert nichts.",
+   "ar": "إذا انتظر الإنسان، لا يحدث شيء.",
+   "start": 623.48,
+   "end": 626.16
+  },
+  {
+   "n": 155,
+   "speaker": "Anna",
+   "en": "Im «wenn»-Satz steht das Verb am Ende: wenn die Heizung kaputt ist.",
+   "ar": "في الجملة بأداة «wenn» يأتي الفعل في النهاية.",
+   "start": 626.51,
+   "end": 632.51
+  },
+  {
+   "n": 156,
+   "speaker": "Anna",
+   "en": "Achtung: Nach dem «wenn»-Satz kommt ein Komma.",
+   "ar": "انتبهوا: بعد الجملة بأداة «wenn» توضع فاصلة.",
+   "start": 633.51,
+   "end": 637.47
+  },
+  {
+   "n": 157,
+   "speaker": "Anna",
+   "en": "Acht Sätze zum Schluss. Sprecht nach, ohne zu lesen.",
+   "ar": "ثماني جمل في الختام. كرّروا دون أن تقرؤوا.",
+   "start": 637.82,
+   "end": 642.42
+  },
+  {
+   "n": 158,
+   "speaker": "Anna",
+   "en": "Bei mir ist es kalt.",
+   "ar": "الجو بارد عندي.",
+   "start": 642.77,
+   "end": 644.81
+  },
+  {
+   "n": 159,
+   "speaker": "Anna",
+   "en": "Die Heizung funktioniert nicht.",
+   "ar": "التدفئة لا تعمل.",
+   "start": 645.16,
+   "end": 647.6
+  },
+  {
+   "n": 160,
+   "speaker": "Anna",
+   "en": "Ich habe den Hausmeister zweimal angerufen.",
+   "ar": "اتصلت بمدير البناية مرتين.",
+   "start": 647.95,
+   "end": 651.43
+  },
+  {
+   "n": 161,
+   "speaker": "Anna",
+   "en": "Die Heizung ist seit Montag kaputt.",
+   "ar": "التدفئة معطلة منذ الاثنين.",
+   "start": 651.78,
+   "end": 654.78
+  },
+  {
+   "n": 162,
+   "speaker": "Anna",
+   "en": "Ich schreibe Ihnen wegen der Heizung.",
+   "ar": "أكتب إليكم بخصوص التدفئة.",
+   "start": 655.13,
+   "end": 657.65
+  },
+  {
+   "n": 163,
+   "speaker": "Anna",
+   "en": "Ich bitte Sie, die Heizung zu reparieren.",
+   "ar": "أرجو منكم إصلاح التدفئة.",
+   "start": 658.0,
+   "end": 661.28
+  },
+  {
+   "n": 164,
+   "speaker": "Anna",
+   "en": "Der Hausmeister ist gekommen.",
+   "ar": "جاء مدير البناية.",
+   "start": 661.63,
+   "end": 664.03
+  },
+  {
+   "n": 165,
+   "speaker": "Anna",
+   "en": "Jetzt ist es warm.",
+   "ar": "الآن الجو دافئ.",
+   "start": 665.03,
+   "end": 666.99
+  },
+  {
+   "n": 166,
+   "speaker": "Anna",
+   "en": "Letzte Übung: sechs Sätze über Probleme in der Wohnung.",
+   "ar": "التمرين الأخير: ست جمل عن مشاكل في الشقة.",
+   "start": 667.34,
+   "end": 672.74
+  },
+  {
+   "n": 167,
+   "speaker": "Anna",
+   "en": "Meine Heizung ist im Winter manchmal kalt.",
+   "ar": "تدفئتي تكون باردة أحياناً في الشتاء.",
+   "start": 673.09,
+   "end": 676.69
+  },
+  {
+   "n": 168,
+   "speaker": "Anna",
+   "en": "Das Fenster im Schlafzimmer schließt nicht gut.",
+   "ar": "نافذة غرفة النوم لا تُغلق جيداً.",
+   "start": 677.04,
+   "end": 680.2
+  },
+  {
+   "n": 169,
+   "speaker": "Anna",
+   "en": "Ich habe den Hausmeister angerufen.",
+   "ar": "اتصلت بمدير البناية.",
+   "start": 680.55,
+   "end": 683.43
+  },
+  {
+   "n": 170,
+   "speaker": "Anna",
+   "en": "Er ist am nächsten Tag gekommen.",
+   "ar": "جاء في اليوم التالي.",
+   "start": 683.78,
+   "end": 686.14
+  },
+  {
+   "n": 171,
+   "speaker": "Anna",
+   "en": "Ich habe einen Brief an den Vermieter geschrieben.",
+   "ar": "كتبت خطاباً إلى المالك.",
+   "start": 686.49,
+   "end": 690.05
+  },
+  {
+   "n": 172,
+   "speaker": "Anna",
+   "en": "Jetzt funktioniert alles wieder.",
+   "ar": "الآن كل شيء يعمل مرة أخرى.",
+   "start": 691.05,
+   "end": 693.49
+  },
+  {
+   "n": 173,
+   "speaker": "Anna",
+   "en": "Jetzt ist Zeit für die Wiederholung. Zehn wichtige Sätze.",
+   "ar": "الآن وقت التكرار. عشر جمل مهمة.",
+   "start": 693.84,
+   "end": 698.2
+  },
+  {
+   "n": 174,
+   "speaker": "Anna",
+   "en": "Ich sage jeden Satz zweimal. Beim zweiten Mal sprecht ihr mit.",
+   "ar": "أقول كل جملة مرتين. في المرة الثانية تكرّرون معي.",
+   "start": 698.55,
+   "end": 704.11
+  },
+  {
+   "n": 175,
+   "speaker": "Anna",
+   "en": "Nummer eins. Die Heizung funktioniert nicht.",
+   "ar": "الجملة الأولى: التدفئة لا تعمل.",
+   "start": 704.46,
+   "end": 708.34
+  },
+  {
+   "n": 176,
+   "speaker": "Anna",
+   "en": "Noch einmal: Die Heizung funktioniert nicht. Ihre Runde.",
+   "ar": "ومرة أخرى: التدفئة لا تعمل. دوركم.",
+   "start": 708.69,
+   "end": 713.97
+  },
+  {
+   "n": 177,
+   "speaker": "Anna",
+   "en": "Nummer zwei. Bei mir ist es kalt.",
+   "ar": "الجملة الثانية: الجو بارد عندي.",
+   "start": 719.65,
+   "end": 723.29
+  },
+  {
+   "n": 178,
+   "speaker": "Anna",
+   "en": "Noch einmal: Bei mir ist es kalt. Ihre Runde.",
+   "ar": "ومرة أخرى: الجو بارد عندي. دوركم.",
+   "start": 723.64,
+   "end": 728.72
+  },
+  {
+   "n": 179,
+   "speaker": "Anna",
+   "en": "Nummer drei. Ich habe den Hausmeister angerufen.",
+   "ar": "الجملة الثالثة: اتصلت بمدير البناية.",
+   "start": 734.4,
+   "end": 738.56
+  },
+  {
+   "n": 180,
+   "speaker": "Anna",
+   "en": "Noch einmal: Ich habe den Hausmeister angerufen. Ihre Runde.",
+   "ar": "ومرة أخرى: اتصلت بمدير البناية. دوركم.",
+   "start": 738.91,
+   "end": 745.19
+  },
+  {
+   "n": 181,
+   "speaker": "Anna",
+   "en": "Nummer vier. Die Heizung ist seit Montag kaputt.",
+   "ar": "الجملة الرابعة: التدفئة معطلة منذ الاثنين.",
+   "start": 750.87,
+   "end": 755.55
+  },
+  {
+   "n": 182,
+   "speaker": "Anna",
+   "en": "Noch einmal: Die Heizung ist seit Montag kaputt. Ihre Runde.",
+   "ar": "ومرة أخرى: التدفئة معطلة منذ الاثنين. دوركم.",
+   "start": 755.9,
+   "end": 761.58
+  },
+  {
+   "n": 183,
+   "speaker": "Anna",
+   "en": "Nummer fünf. Ich schreibe Ihnen wegen der Heizung.",
+   "ar": "الجملة الخامسة: أكتب إليكم بخصوص التدفئة.",
+   "start": 767.26,
+   "end": 771.5
+  },
+  {
+   "n": 184,
+   "speaker": "Anna",
+   "en": "Noch einmal: Ich schreibe Ihnen wegen der Heizung. Ihre Runde.",
+   "ar": "ومرة أخرى: أكتب إليكم بخصوص التدفئة. دوركم.",
+   "start": 771.85,
+   "end": 777.01
+  },
+  {
+   "n": 185,
+   "speaker": "Anna",
+   "en": "Nummer sechs. Ich bitte Sie, die Heizung zu reparieren.",
+   "ar": "الجملة السادسة: أرجو منكم إصلاح التدفئة.",
+   "start": 782.69,
+   "end": 787.13
+  },
+  {
+   "n": 186,
+   "speaker": "Anna",
+   "en": "Noch einmal: Ich bitte Sie, die Heizung zu reparieren. Ihre Runde.",
+   "ar": "ومرة أخرى: أرجو منكم إصلاح التدفئة. دوركم.",
+   "start": 787.48,
+   "end": 793.4
+  },
+  {
+   "n": 187,
+   "speaker": "Anna",
+   "en": "Nummer sieben. Der Hausmeister ist gekommen.",
+   "ar": "الجملة السابعة: جاء مدير البناية.",
+   "start": 799.08,
+   "end": 802.8
+  },
+  {
+   "n": 188,
+   "speaker": "Anna",
+   "en": "Noch einmal: Der Hausmeister ist gekommen. Ihre Runde.",
+   "ar": "ومرة أخرى: جاء مدير البناية. دوركم.",
+   "start": 803.15,
+   "end": 808.67
+  },
+  {
+   "n": 189,
+   "speaker": "Anna",
+   "en": "Nummer acht. Er hat die Heizung entlüftet.",
+   "ar": "الجملة الثامنة: أفرغ التدفئة من الهواء.",
+   "start": 814.35,
+   "end": 818.15
+  },
+  {
+   "n": 190,
+   "speaker": "Anna",
+   "en": "Noch einmal: Er hat die Heizung entlüftet. Ihre Runde.",
+   "ar": "ومرة أخرى: أفرغ التدفئة من الهواء. دوركم.",
+   "start": 818.5,
+   "end": 824.62
+  },
+  {
+   "n": 191,
+   "speaker": "Anna",
+   "en": "Nummer neun. Jetzt ist es warm.",
+   "ar": "الجملة التاسعة: الآن الجو دافئ.",
+   "start": 830.3,
+   "end": 833.66
+  },
+  {
+   "n": 192,
+   "speaker": "Anna",
+   "en": "Noch einmal: Jetzt ist es warm. Ihre Runde.",
+   "ar": "ومرة أخرى: الآن الجو دافئ. دوركم.",
+   "start": 834.01,
+   "end": 838.81
+  },
+  {
+   "n": 193,
+   "speaker": "Anna",
+   "en": "Nummer zehn. Wenn man wartet, passiert nichts.",
+   "ar": "الجملة العاشرة: إذا انتظر الإنسان، لا يحدث شيء.",
+   "start": 844.49,
+   "end": 848.53
+  },
+  {
+   "n": 194,
+   "speaker": "Anna",
+   "en": "Noch einmal: Wenn man wartet, passiert nichts. Ihre Runde.",
+   "ar": "ومرة أخرى: إذا انتظر الإنسان، لا يحدث شيء. دوركم.",
+   "start": 849.53,
+   "end": 854.73
+  },
+  {
+   "n": 195,
+   "speaker": "Anna",
+   "en": "Das sind eure Hausaufgaben für heute.",
+   "ar": "هذه واجباتكم لليوم.",
+   "start": 860.41,
+   "end": 863.29
+  },
+  {
+   "n": 196,
+   "speaker": "Anna",
+   "en": "Aufgabe eins: schreibt fünf Sätze über ein Problem in eurer Wohnung.",
+   "ar": "المهمة الأولى: اكتبوا خمس جمل عن مشكلة في شقتكم.",
+   "start": 863.64,
+   "end": 870.08
+  },
+  {
+   "n": 197,
+   "speaker": "Anna",
+   "en": "Aufgabe zwei: schreibt einen kurzen Brief mit fünf Sätzen.",
+   "ar": "المهمة الثانية: اكتبوا خطاباً قصيراً من خمس جمل.",
+   "start": 870.43,
+   "end": 875.75
+  },
+  {
+   "n": 198,
+   "speaker": "Anna",
+   "en": "Aufgabe drei: übt die Sätze mit «wenn».",
+   "ar": "المهمة الثالثة: تدرّبوا على الجمل بأداة «wenn».",
+   "start": 876.1,
+   "end": 880.22
+  },
+  {
+   "n": 199,
+   "speaker": "Anna",
+   "en": "Aufgabe vier: hört diese Folge noch einmal, ohne den Text zu lesen.",
+   "ar": "المهمة الرابعة: استمعوا إلى هذه الحلقة مرة أخرى دون أن تقرؤوا النص.",
+   "start": 880.57,
+   "end": 886.69
+  },
+  {
+   "n": 200,
+   "speaker": "Anna",
+   "en": "Sprecht eure Sätze heute dreimal laut. Laut ist wichtig.",
+   "ar": "قولوا جملكم بصوت عالٍ ثلاث مرات اليوم. الصوت العالي مهم.",
+   "start": 887.04,
+   "end": 891.44
+  },
+  {
+   "n": 201,
+   "speaker": "Anna",
+   "en": "Wenn einige Teile schwierig waren, hört die Folge morgen noch einmal.",
+   "ar": "إذا كانت بعض الأجزاء صعبة، فاستمعوا إلى الحلقة غداً مرة أخرى.",
+   "start": 891.79,
+   "end": 896.55
+  },
+  {
+   "n": 202,
+   "speaker": "Anna",
+   "en": "In der nächsten Folge kocht Anna für ihre Nachbarn, und alle bringen etwas mit.",
+   "ar": "في الحلقة القادمة تطبخ آنا لجيرانها، والجميع يحضرون شيئاً.",
+   "start": 896.9,
+   "end": 902.78
+  },
+  {
+   "n": 203,
+   "speaker": "Anna",
+   "en": "Dieser Podcast ist Teil eurer Reise mit euren täglichen Videos.",
+   "ar": "هذا البودكاست جزء من رحلتكم مع فيديوهاتكم اليومية.",
+   "start": 903.13,
+   "end": 908.61
+  },
+  {
+   "n": 204,
+   "speaker": "Anna",
+   "en": "Seht euer Video jeden Tag, lernt eure Sätze und sprecht laut.",
+   "ar": "شاهدوا فيديوهاتكم كل يوم، وتعلّموا جملكم، وتحدثوا بصوت عالٍ.",
+   "start": 908.96,
+   "end": 914.76
+  },
+  {
+   "n": 205,
+   "speaker": "Anna",
+   "en": "Stück für Stück, Tag für Tag werdet ihr Deutsch sprechen.",
+   "ar": "قطعة بعد قطعة، ويوماً بعد يوم، ستتحدثون الألمانية.",
+   "start": 915.11,
+   "end": 919.51
+  },
+  {
+   "n": 206,
+   "speaker": "Anna",
+   "en": "Danke, dass ihr «Deutsch Einfach» gehört habt, Niveau A2.",
+   "ar": "شكراً لاستماعكم إلى «دويتش أينفاخ»، المستوى المبتدئ الثاني.",
+   "start": 919.86,
+   "end": 924.14
+  },
+  {
+   "n": 207,
+   "speaker": "Anna",
+   "en": "Weiter üben, weiter lächeln, bis bald.",
+   "ar": "واصلوا التمرين، وواصلوا الابتسام، إلى اللقاء قريباً.",
+   "start": 924.49,
+   "end": 928.33
+  },
+  {
+   "n": 208,
+   "speaker": "Anna",
+   "en": "Ein letztes Mal unser Motto: hören, wiederholen, behalten.",
+   "ar": "وللمرة الأخيرة شعارنا: استمعوا، وكرّروا، واحفظوا.",
+   "start": 928.68,
+   "end": 934.0
+  },
+  {
+   "n": 209,
+   "speaker": "Anna",
+   "en": "Hören. Wiederholen. Behalten.",
+   "ar": "استمعوا. كرّروا. احفظوا.",
+   "start": 934.35,
+   "end": 937.87
+  },
+  {
+   "n": 210,
+   "speaker": "Anna",
+   "en": "Bis zur nächsten Folge bei «Deutsch Einfach».",
+   "ar": "إلى الحلقة القادمة في «دويتش أينفاخ».",
+   "start": 938.22,
+   "end": 941.9
+  }
+ ],
+ "lineAudio": {
+  "base": "https://raw.githubusercontent.com/ahmedelzeaky85/german-podcasts-a2/main/ep08/lines/",
+  "ext": "mp3",
+  "count": 210,
+  "ver": "41012277",
+  "prefix": "de-a2-ep08"
+ }
+}

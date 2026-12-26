@@ -1,0 +1,41 @@
+{
+ "id": "de-a2-ep08",
+ "order": 8,
+ "level": "A2",
+ "language": "de",
+ "titleEn": "Die Heizung ist kaputt",
+ "titleAr": "التدفئة معطلة",
+ "durationSeconds": 941.9,
+ "renditions": {
+  "720p": {
+   "file": "720.mp4",
+   "bytes": 22562765,
+   "sha256": "0a5af7658a27e5bd6355c1b8279d10b24074ef3f37dc23f3aee63ceb2bc47d38"
+  },
+  "480p": {
+   "file": "480.mp4",
+   "bytes": 15695823,
+   "sha256": "ff935e17249042f2cae09bbe5d69f4bc8f907c9e9e822020fccb7d3736750a68"
+  },
+  "240p": {
+   "file": "240.mp4",
+   "bytes": 12682650,
+   "sha256": "34ea695cd84cf5fec6b9fe4f525351f11618f5e438b512811ada57c710b393a9"
+  }
+ },
+ "width": 720,
+ "height": 1280,
+ "fps": 15,
+ "lines": 210,
+ "lineAudio": {
+  "base": "https://raw.githubusercontent.com/ahmedelzeaky85/german-podcasts-a2/main/ep08/lines/",
+  "ext": "mp3",
+  "count": 210,
+  "ver": "41012277",
+  "prefix": "de-a2-ep08"
+ },
+ "arVtt": "ep08.ar.vtt",
+ "arVttBytes": 20029,
+ "arVttSha256": "706bde3ff3e07f4cb3abf80bd4f7acb11c63f2bdbd1a3140bdaf3790aeac1974",
+ "arabicLatinLines": []
+}
