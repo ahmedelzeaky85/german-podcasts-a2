@@ -1,0 +1,41 @@
+{
+ "id": "de-a2-ep17",
+ "order": 17,
+ "level": "A2",
+ "language": "de",
+ "titleEn": "Die Miete wird höher",
+ "titleAr": "الإيجار يرتفع",
+ "durationSeconds": 917.18,
+ "renditions": {
+  "720p": {
+   "file": "720.mp4",
+   "bytes": 21367883,
+   "sha256": "8ff4e69225046111583a7ee90f818d152959a939064ca4e63abe86a67ca88e6c"
+  },
+  "480p": {
+   "file": "480.mp4",
+   "bytes": 14667846,
+   "sha256": "0e36aa5ca22f70ad646c29c127ce86d93dd2a3b47c055374a5ba53c0459467e2"
+  },
+  "240p": {
+   "file": "240.mp4",
+   "bytes": 11748587,
+   "sha256": "01ffcb3831c8553d0321194ce2dd0c03f8bf0df5e761683b334c0a5c822ebcca"
+  }
+ },
+ "width": 720,
+ "height": 1280,
+ "fps": 15,
+ "lines": 206,
+ "lineAudio": {
+  "base": "https://raw.githubusercontent.com/ahmedelzeaky85/german-podcasts-a2/main/ep17/lines/",
+  "ext": "mp3",
+  "count": 206,
+  "ver": "8ad2c3bf",
+  "prefix": "de-a2-ep17"
+ },
+ "arVtt": "ep17.ar.vtt",
+ "arVttBytes": 19548,
+ "arVttSha256": "64f2f366c2cb90a1594a3f0f047ea43d7dc6ed9a3fcc92ddad33ea423a02b7cc",
+ "arabicLatinLines": []
+}

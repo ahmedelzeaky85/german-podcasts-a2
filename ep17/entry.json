@@ -1,0 +1,1682 @@
+{
+ "id": "de-a2-ep17",
+ "kind": "podcast",
+ "level": "A2",
+ "order": 17,
+ "titleEn": "Die Miete wird höher",
+ "titleAr": "الإيجار يرتفع",
+ "productionStatus": "ready",
+ "voiceRevision": "de-aoede-charon-1",
+ "producerReleaseHold": false,
+ "releaseStatus": "preview_ready",
+ "holdReasons": [],
+ "durationSeconds": 917.18,
+ "renditions": [],
+ "missing": [
+  "quizzes"
+ ],
+ "sentences": [],
+ "quiz": [],
+ "quizAvailable": false,
+ "arVtt": null,
+ "mediaNeedsReverify": false,
+ "contentMissing": false,
+ "format": "dialogue",
+ "transcript": [
+  {
+   "n": 1,
+   "speaker": "Anna",
+   "en": "Hallo und willkommen zurück bei «Deutsch Einfach», dem Podcast, der euch Deutsch Schritt für Schritt beibringt.",
+   "ar": "أهلاً بعودتكم إلى «دويتش أينفاخ»، البودكاست الذي يعلّمكم الألمانية خطوة بخطوة.",
+   "start": 0.0,
+   "end": 7.52
+  },
+  {
+   "n": 2,
+   "speaker": "Anna",
+   "en": "Das ist Niveau A2, Folge siebzehn.",
+   "ar": "هذا المستوى المبتدئ الثاني، الحلقة السابعة عشرة.",
+   "start": 7.87,
+   "end": 11.55
+  },
+  {
+   "n": 3,
+   "speaker": "Anna",
+   "en": "Anna bekommt einen Brief vom Vermieter. Die Miete wird höher.",
+   "ar": "تتلقى آنا خطاباً من صاحب البيت. الإيجار سيرتفع.",
+   "start": 11.9,
+   "end": 16.82
+  },
+  {
+   "n": 4,
+   "speaker": "Anna",
+   "en": "Vierzig Euro mehr pro Monat. Das ist viel für Anna.",
+   "ar": "أربعون يورو أكثر في الشهر. هذا كثير بالنسبة لآنا.",
+   "start": 17.17,
+   "end": 21.45
+  },
+  {
+   "n": 5,
+   "speaker": "Anna",
+   "en": "Die Geschichte heißt «Die Miete wird höher».",
+   "ar": "القصة عنوانها «الإيجار يرتفع».",
+   "start": 21.8,
+   "end": 24.92
+  },
+  {
+   "n": 6,
+   "speaker": "Anna",
+   "en": "Jonas hilft ihr, den Brief zu lesen und den Vertrag zu prüfen.",
+   "ar": "يساعدها يوناس في قراءة الخطاب ومراجعة العقد.",
+   "start": 25.27,
+   "end": 29.79
+  },
+  {
+   "n": 7,
+   "speaker": "Anna",
+   "en": "Hört das Gespräch, dann hört es noch einmal und sprecht laut nach.",
+   "ar": "استمعوا إلى المحادثة، ثم استمعوا إليها مرة أخرى وكرّروا بصوت عالٍ.",
+   "start": 30.14,
+   "end": 35.66
+  },
+  {
+   "n": 8,
+   "speaker": "Anna",
+   "en": "Die Geschichte hat drei Teile. Nach jedem Teil wiederhole ich die wichtigen Sätze.",
+   "ar": "القصة من ثلاثة أجزاء. بعد كل جزء أكرّر الجمل المهمة.",
+   "start": 36.01,
+   "end": 42.29
+  },
+  {
+   "n": 9,
+   "speaker": "Anna",
+   "en": "Am Ende wiederholen wir zusammen zehn Sätze, und ihr antwortet laut.",
+   "ar": "في النهاية نكرّر معاً عشر جمل، وأنتم تجيبون بصوت عالٍ.",
+   "start": 42.64,
+   "end": 48.08
+  },
+  {
+   "n": 10,
+   "speaker": "Anna",
+   "en": "Seid ihr bereit? Fangen wir an.",
+   "ar": "هل أنتم مستعدون؟ لنبدأ.",
+   "start": 49.08,
+   "end": 51.72
+  },
+  {
+   "n": 11,
+   "speaker": "Anna",
+   "en": "Jonas, ich habe einen Brief vom Vermieter bekommen.",
+   "ar": "يوناس، وصلني خطاب من صاحب البيت.",
+   "start": 52.07,
+   "end": 55.95
+  },
+  {
+   "n": 12,
+   "speaker": "Jonas",
+   "en": "Was steht drin?",
+   "ar": "ماذا فيه؟",
+   "start": 56.3,
+   "end": 57.5
+  },
+  {
+   "n": 13,
+   "speaker": "Anna",
+   "en": "Meine Miete wird höher. Ab dem ersten März.",
+   "ar": "إيجاري سيرتفع. من الأول من مارس.",
+   "start": 57.85,
+   "end": 61.65
+  },
+  {
+   "n": 14,
+   "speaker": "Jonas",
+   "en": "Um wie viel?",
+   "ar": "بكم؟",
+   "start": 62.0,
+   "end": 63.6
+  },
+  {
+   "n": 15,
+   "speaker": "Anna",
+   "en": "Um vierzig Euro pro Monat. Ich zahle jetzt achthundert, dann achthundertvierzig.",
+   "ar": "بأربعين يورو في الشهر. أدفع الآن ثمانمئة، ثم ثمانمئة وأربعين.",
+   "start": 63.95,
+   "end": 69.87
+  },
+  {
+   "n": 16,
+   "speaker": "Jonas",
+   "en": "Vierzig Euro. Das sind fast fünfhundert Euro im Jahr.",
+   "ar": "أربعون يورو. هذا يقارب خمسمئة يورو في السنة.",
+   "start": 70.22,
+   "end": 74.62
+  },
+  {
+   "n": 17,
+   "speaker": "Anna",
+   "en": "Ich weiß. Ich habe nicht mit so viel gerechnet.",
+   "ar": "أعرف. لم أحسب حساباً لهذا القدر.",
+   "start": 74.97,
+   "end": 78.33
+  },
+  {
+   "n": 18,
+   "speaker": "Jonas",
+   "en": "Wann ist der Brief gekommen?",
+   "ar": "متى وصل الخطاب؟",
+   "start": 78.68,
+   "end": 80.96
+  },
+  {
+   "n": 19,
+   "speaker": "Anna",
+   "en": "Heute. Der Stempel ist von gestern.",
+   "ar": "اليوم. الختم من أمس.",
+   "start": 81.31,
+   "end": 84.35
+  },
+  {
+   "n": 20,
+   "speaker": "Jonas",
+   "en": "Und wann wird die Miete höher?",
+   "ar": "ومتى يرتفع الإيجار؟",
+   "start": 84.7,
+   "end": 87.18
+  },
+  {
+   "n": 21,
+   "speaker": "Anna",
+   "en": "Ab März. Das sind noch drei Monate.",
+   "ar": "من مارس. هذا يعني ثلاثة أشهر أخرى.",
+   "start": 87.53,
+   "end": 90.81
+  },
+  {
+   "n": 22,
+   "speaker": "Jonas",
+   "en": "Dann ist die Frist in Ordnung. Drei Monate sind normal.",
+   "ar": "إذاً المدة مقبولة. ثلاثة أشهر أمر عادي.",
+   "start": 91.16,
+   "end": 95.28
+  },
+  {
+   "n": 23,
+   "speaker": "Anna",
+   "en": "Was für eine Frist?",
+   "ar": "أي مدة؟",
+   "start": 95.63,
+   "end": 97.31
+  },
+  {
+   "n": 24,
+   "speaker": "Jonas",
+   "en": "Der Vermieter muss dir drei Monate vorher schreiben. Das steht im Gesetz.",
+   "ar": "على صاحب البيت أن يكتب لك قبل ثلاثة أشهر. هذا في القانون.",
+   "start": 97.66,
+   "end": 102.82
+  },
+  {
+   "n": 25,
+   "speaker": "Anna",
+   "en": "Und wenn er zu spät schreibt?",
+   "ar": "وإذا كتب متأخراً؟",
+   "start": 103.17,
+   "end": 105.33
+  },
+  {
+   "n": 26,
+   "speaker": "Jonas",
+   "en": "Dann gilt die Erhöhung später. Aber hier ist alles richtig.",
+   "ar": "حينها تسري الزيادة لاحقاً. لكن هنا كل شيء صحيح.",
+   "start": 105.68,
+   "end": 110.24
+  },
+  {
+   "n": 27,
+   "speaker": "Anna",
+   "en": "Also muss ich zahlen?",
+   "ar": "إذاً عليّ أن أدفع؟",
+   "start": 110.59,
+   "end": 112.75
+  },
+  {
+   "n": 28,
+   "speaker": "Jonas",
+   "en": "Vielleicht. Zuerst prüfen wir den Vertrag.",
+   "ar": "ربما. أولاً نراجع العقد.",
+   "start": 113.1,
+   "end": 116.74
+  },
+  {
+   "n": 29,
+   "speaker": "Anna",
+   "en": "Ich habe den Vertrag. Er ist von vor zwei Jahren.",
+   "ar": "لدي العقد. إنه من قبل سنتين.",
+   "start": 117.09,
+   "end": 120.69
+  },
+  {
+   "n": 30,
+   "speaker": "Jonas",
+   "en": "Was steht bei der Kaltmiete?",
+   "ar": "ماذا مكتوب في الإيجار الأساسي؟",
+   "start": 121.04,
+   "end": 123.44
+  },
+  {
+   "n": 31,
+   "speaker": "Anna",
+   "en": "Sechshundertzwanzig Euro. Und hundertachtzig Nebenkosten.",
+   "ar": "ستمئة وعشرون يورو. ومئة وثمانون مصاريف إضافية.",
+   "start": 123.79,
+   "end": 128.71
+  },
+  {
+   "n": 32,
+   "speaker": "Jonas",
+   "en": "Zusammen achthundert. Das passt.",
+   "ar": "المجموع ثمانمئة. هذا مطابق.",
+   "start": 129.06,
+   "end": 131.94
+  },
+  {
+   "n": 33,
+   "speaker": "Anna",
+   "en": "Und jetzt?",
+   "ar": "والآن؟",
+   "start": 132.29,
+   "end": 133.89
+  },
+  {
+   "n": 34,
+   "speaker": "Jonas",
+   "en": "Jetzt vergleichst du. Was zahlen die Nachbarn?",
+   "ar": "الآن تقارنين. كم يدفع الجيران؟",
+   "start": 134.24,
+   "end": 138.0
+  },
+  {
+   "n": 35,
+   "speaker": "Anna",
+   "en": "Frau Berg zahlt siebenhundertfünfzig. Ihre Wohnung ist kleiner.",
+   "ar": "السيدة بيرغ تدفع سبعمئة وخمسين. شقتها أصغر.",
+   "start": 138.35,
+   "end": 143.71
+  },
+  {
+   "n": 36,
+   "speaker": "Jonas",
+   "en": "Dann ist deine Erhöhung vielleicht in Ordnung.",
+   "ar": "إذاً زيادتك ربما مقبولة.",
+   "start": 144.06,
+   "end": 147.34
+  },
+  {
+   "n": 37,
+   "speaker": "Anna",
+   "en": "Vielleicht. Ich will es genau wissen.",
+   "ar": "ربما. أريد أن أعرف الأمر بدقة.",
+   "start": 147.69,
+   "end": 150.77
+  },
+  {
+   "n": 38,
+   "speaker": "Jonas",
+   "en": "Dann frag beim Mieterverein. Die prüfen das kostenlos.",
+   "ar": "إذاً اسألي في جمعية المستأجرين. يراجعون ذلك مجاناً.",
+   "start": 151.12,
+   "end": 155.08
+  },
+  {
+   "n": 39,
+   "speaker": "Anna",
+   "en": "Mieterverein. Das Wort habe ich noch nie gehört.",
+   "ar": "جمعية المستأجرين. لم أسمع هذه الكلمة من قبل.",
+   "start": 155.43,
+   "end": 159.15
+  },
+  {
+   "n": 40,
+   "speaker": "Jonas",
+   "en": "Sie helfen Mietern. Sie lesen den Brief und sagen: richtig oder falsch.",
+   "ar": "يساعدون المستأجرين. يقرؤون الخطاب ويقولون: صحيح أو خطأ.",
+   "start": 159.5,
+   "end": 166.5
+  },
+  {
+   "n": 41,
+   "speaker": "Anna",
+   "en": "Gut. Ich rufe dort an.",
+   "ar": "جيد. سأتصل بهم.",
+   "start": 167.5,
+   "end": 169.82
+  },
+  {
+   "n": 42,
+   "speaker": "Anna",
+   "en": "Das war der erste Teil. Hören wir die wichtigen Sätze noch einmal.",
+   "ar": "كان هذا الجزء الأول. لنسمع الجمل المهمة مرة أخرى.",
+   "start": 170.17,
+   "end": 174.93
+  },
+  {
+   "n": 43,
+   "speaker": "Anna",
+   "en": "Ich habe einen Brief vom Vermieter bekommen.",
+   "ar": "وصلني خطاب من صاحب البيت.",
+   "start": 175.28,
+   "end": 178.24
+  },
+  {
+   "n": 44,
+   "speaker": "Anna",
+   "en": "Meine Miete wird höher. Ab dem ersten März.",
+   "ar": "إيجاري سيرتفع. من الأول من مارس.",
+   "start": 178.59,
+   "end": 182.43
+  },
+  {
+   "n": 45,
+   "speaker": "Anna",
+   "en": "Um vierzig Euro pro Monat.",
+   "ar": "بأربعين يورو في الشهر.",
+   "start": 182.78,
+   "end": 185.78
+  },
+  {
+   "n": 46,
+   "speaker": "Anna",
+   "en": "Der Vermieter muss dir drei Monate vorher schreiben.",
+   "ar": "على صاحب البيت أن يكتب لك قبل ثلاثة أشهر.",
+   "start": 186.13,
+   "end": 189.77
+  },
+  {
+   "n": 47,
+   "speaker": "Anna",
+   "en": "Zuerst prüfen wir den Vertrag.",
+   "ar": "أولاً نراجع العقد.",
+   "start": 190.12,
+   "end": 192.68
+  },
+  {
+   "n": 48,
+   "speaker": "Anna",
+   "en": "«Der Vermieter» ist die Person, der die Wohnung gehört.",
+   "ar": "«der Vermieter» هو الشخص الذي يملك الشقة.",
+   "start": 193.03,
+   "end": 197.07
+  },
+  {
+   "n": 49,
+   "speaker": "Anna",
+   "en": "«Die Frist» heißt: die Zeit, die man hat.",
+   "ar": "«die Frist» تعني: المدة المتاحة.",
+   "start": 197.42,
+   "end": 200.98
+  },
+  {
+   "n": 50,
+   "speaker": "Anna",
+   "en": "«Die Nebenkosten» zahlt man für Wasser, Heizung und Müll.",
+   "ar": "«die Nebenkosten» تُدفع مقابل الماء والتدفئة والنفايات.",
+   "start": 201.33,
+   "end": 206.45
+  },
+  {
+   "n": 51,
+   "speaker": "Anna",
+   "en": "Dann frag beim Mieterverein.",
+   "ar": "إذاً اسألي في جمعية المستأجرين.",
+   "start": 207.45,
+   "end": 209.73
+  },
+  {
+   "n": 52,
+   "speaker": "Jonas",
+   "en": "Und? Was hat der Mieterverein gesagt?",
+   "ar": "وماذا؟ ماذا قالت الجمعية؟",
+   "start": 210.08,
+   "end": 212.76
+  },
+  {
+   "n": 53,
+   "speaker": "Anna",
+   "en": "Ich war dort. Eine Frau hat den Brief gelesen.",
+   "ar": "كنت هناك. قرأت امرأة الخطاب.",
+   "start": 213.11,
+   "end": 216.63
+  },
+  {
+   "n": 54,
+   "speaker": "Jonas",
+   "en": "Und?",
+   "ar": "وماذا قالت؟",
+   "start": 216.98,
+   "end": 218.1
+  },
+  {
+   "n": 55,
+   "speaker": "Anna",
+   "en": "Sie hat gesagt: Die Erhöhung ist knapp unter der Grenze. Sie ist erlaubt.",
+   "ar": "قالت: الزيادة أقل بقليل من الحد. إنها مسموحة.",
+   "start": 218.45,
+   "end": 224.21
+  },
+  {
+   "n": 56,
+   "speaker": "Jonas",
+   "en": "Also musst du zahlen.",
+   "ar": "إذاً عليك أن تدفعي.",
+   "start": 224.56,
+   "end": 226.72
+  },
+  {
+   "n": 57,
+   "speaker": "Anna",
+   "en": "Ja. Aber sie hat noch etwas gesagt.",
+   "ar": "نعم. لكنها قالت شيئاً آخر.",
+   "start": 227.07,
+   "end": 230.27
+  },
+  {
+   "n": 58,
+   "speaker": "Jonas",
+   "en": "Was?",
+   "ar": "ماذا؟",
+   "start": 230.62,
+   "end": 231.58
+  },
+  {
+   "n": 59,
+   "speaker": "Anna",
+   "en": "Die Nebenkosten. Sie sind letztes Jahr gestiegen. Ich kann die Rechnungen sehen.",
+   "ar": "المصاريف الإضافية. لقد ارتفعت العام الماضي. أستطيع أن أرى الفواتير.",
+   "start": 231.93,
+   "end": 237.77
+  },
+  {
+   "n": 60,
+   "speaker": "Jonas",
+   "en": "Das ist gut. Dann weißt du, wofür du zahlst.",
+   "ar": "هذا جيد. إذاً تعرفين مقابل ماذا تدفعين.",
+   "start": 238.12,
+   "end": 241.6
+  },
+  {
+   "n": 61,
+   "speaker": "Anna",
+   "en": "Ich habe die Rechnungen bekommen. Alles ist korrekt.",
+   "ar": "وصلتني الفواتير. كل شيء صحيح.",
+   "start": 241.95,
+   "end": 245.75
+  },
+  {
+   "n": 62,
+   "speaker": "Jonas",
+   "en": "Und die vierzig Euro?",
+   "ar": "والأربعون يورو؟",
+   "start": 246.1,
+   "end": 248.02
+  },
+  {
+   "n": 63,
+   "speaker": "Anna",
+   "en": "Sie bleiben. Aber ich habe einen Plan.",
+   "ar": "ستبقى. لكن لدي خطة.",
+   "start": 248.37,
+   "end": 251.89
+  },
+  {
+   "n": 64,
+   "speaker": "Jonas",
+   "en": "Erzähl.",
+   "ar": "احكي.",
+   "start": 252.24,
+   "end": 253.32
+  },
+  {
+   "n": 65,
+   "speaker": "Anna",
+   "en": "Ich kündige das Fitnessstudio. Das sind fünfundzwanzig Euro.",
+   "ar": "سألغي اشتراك النادي الرياضي. هذا خمسة وعشرون يورو.",
+   "start": 253.67,
+   "end": 258.59
+  },
+  {
+   "n": 66,
+   "speaker": "Jonas",
+   "en": "Und die anderen fünfzehn?",
+   "ar": "والخمسة عشر الأخرى؟",
+   "start": 258.94,
+   "end": 260.78
+  },
+  {
+   "n": 67,
+   "speaker": "Anna",
+   "en": "Ich koche mehr zu Hause. Und ich fahre mehr mit dem Fahrrad.",
+   "ar": "سأطبخ أكثر في البيت. وسأستخدم الدراجة أكثر.",
+   "start": 261.13,
+   "end": 265.85
+  },
+  {
+   "n": 68,
+   "speaker": "Jonas",
+   "en": "Das ist ein guter Plan.",
+   "ar": "هذه خطة جيدة.",
+   "start": 266.2,
+   "end": 268.16
+  },
+  {
+   "n": 69,
+   "speaker": "Anna",
+   "en": "Ich habe auch mit Frau Berg gesprochen. Sie zahlt ab April auch mehr.",
+   "ar": "تحدثت أيضاً مع السيدة بيرغ. ستزيد هي أيضاً من أبريل.",
+   "start": 268.51,
+   "end": 273.51
+  },
+  {
+   "n": 70,
+   "speaker": "Jonas",
+   "en": "Überall dasselbe.",
+   "ar": "الشيء نفسه في كل مكان.",
+   "start": 273.86,
+   "end": 275.74
+  },
+  {
+   "n": 71,
+   "speaker": "Anna",
+   "en": "Ja. Aber sie hat mir einen Tipp gegeben.",
+   "ar": "نعم. لكنها أعطتني نصيحة.",
+   "start": 276.09,
+   "end": 279.17
+  },
+  {
+   "n": 72,
+   "speaker": "Jonas",
+   "en": "Welchen?",
+   "ar": "أي نصيحة؟",
+   "start": 279.52,
+   "end": 280.52
+  },
+  {
+   "n": 73,
+   "speaker": "Anna",
+   "en": "Sie hat gesagt: Frag immer schriftlich. Und behalte alle Briefe.",
+   "ar": "قالت: اسألي دائماً كتابياً. واحفظي كل الخطابات.",
+   "start": 280.87,
+   "end": 287.11
+  },
+  {
+   "n": 74,
+   "speaker": "Jonas",
+   "en": "Das ist wirklich gut.",
+   "ar": "هذه نصيحة جيدة فعلاً.",
+   "start": 287.46,
+   "end": 289.86
+  },
+  {
+   "n": 75,
+   "speaker": "Anna",
+   "en": "Ich habe jetzt einen Ordner. «Wohnung» steht darauf.",
+   "ar": "لدي الآن ملف. مكتوب عليه «الشقة».",
+   "start": 290.21,
+   "end": 294.25
+  },
+  {
+   "n": 76,
+   "speaker": "Jonas",
+   "en": "Du bist gut organisiert, Anna.",
+   "ar": "أنت منظمة جيداً يا آنا.",
+   "start": 294.6,
+   "end": 297.52
+  },
+  {
+   "n": 77,
+   "speaker": "Anna",
+   "en": "Ich versuche es. Es ist nicht immer einfach.",
+   "ar": "أحاول. الأمر ليس سهلاً دائماً.",
+   "start": 298.52,
+   "end": 302.6
+  },
+  {
+   "n": 78,
+   "speaker": "Anna",
+   "en": "Das war der zweite Teil. Die wichtigen Sätze noch einmal.",
+   "ar": "كان هذا الجزء الثاني. الجمل المهمة مرة أخرى.",
+   "start": 302.95,
+   "end": 307.23
+  },
+  {
+   "n": 79,
+   "speaker": "Anna",
+   "en": "Die Erhöhung ist knapp unter der Grenze. Sie ist erlaubt.",
+   "ar": "الزيادة أقل بقليل من الحد. إنها مسموحة.",
+   "start": 307.58,
+   "end": 311.82
+  },
+  {
+   "n": 80,
+   "speaker": "Anna",
+   "en": "Die Nebenkosten sind letztes Jahr gestiegen.",
+   "ar": "المصاريف الإضافية ارتفعت العام الماضي.",
+   "start": 312.17,
+   "end": 315.93
+  },
+  {
+   "n": 81,
+   "speaker": "Anna",
+   "en": "Ich kann die Rechnungen sehen.",
+   "ar": "أستطيع أن أرى الفواتير.",
+   "start": 316.28,
+   "end": 318.32
+  },
+  {
+   "n": 82,
+   "speaker": "Anna",
+   "en": "Ich kündige das Fitnessstudio.",
+   "ar": "سألغي اشتراك النادي الرياضي.",
+   "start": 318.67,
+   "end": 321.19
+  },
+  {
+   "n": 83,
+   "speaker": "Anna",
+   "en": "Ich koche mehr zu Hause.",
+   "ar": "سأطبخ أكثر في البيت.",
+   "start": 321.54,
+   "end": 323.66
+  },
+  {
+   "n": 84,
+   "speaker": "Anna",
+   "en": "«Prüfen» heißt: genau schauen, ob etwas richtig ist.",
+   "ar": "«prüfen» تعني: ينظر بدقة ليعرف هل الشيء صحيح.",
+   "start": 324.01,
+   "end": 328.49
+  },
+  {
+   "n": 85,
+   "speaker": "Anna",
+   "en": "«Kündigen» heißt: einen Vertrag beenden. Ich kündige das Studio.",
+   "ar": "«kündigen» تعني: ينهي عقداً. سألغي النادي.",
+   "start": 328.84,
+   "end": 334.52
+  },
+  {
+   "n": 86,
+   "speaker": "Anna",
+   "en": "Frag immer schriftlich. Und behalte alle Briefe.",
+   "ar": "اسألي دائماً كتابياً. واحفظي كل الخطابات.",
+   "start": 334.87,
+   "end": 339.03
+  },
+  {
+   "n": 87,
+   "speaker": "Anna",
+   "en": "Es ist nicht immer einfach.",
+   "ar": "الأمر ليس سهلاً دائماً.",
+   "start": 340.03,
+   "end": 342.19
+  },
+  {
+   "n": 88,
+   "speaker": "Jonas",
+   "en": "Und? Hast du dem Vermieter geschrieben?",
+   "ar": "وماذا؟ هل كتبت لصاحب البيت؟",
+   "start": 342.54,
+   "end": 345.34
+  },
+  {
+   "n": 89,
+   "speaker": "Anna",
+   "en": "Ja. Ich habe einen kurzen Brief geschrieben.",
+   "ar": "نعم. كتبت خطاباً قصيراً.",
+   "start": 345.69,
+   "end": 349.05
+  },
+  {
+   "n": 90,
+   "speaker": "Jonas",
+   "en": "Was steht drin?",
+   "ar": "ماذا فيه؟",
+   "start": 349.4,
+   "end": 350.84
+  },
+  {
+   "n": 91,
+   "speaker": "Anna",
+   "en": "Ich habe geschrieben: «Ich habe Ihren Brief bekommen. Ich habe eine Frage zu den Nebenkosten.»",
+   "ar": "كتبت: «وصلني خطابكم. لدي سؤال عن المصاريف الإضافية.»",
+   "start": 351.19,
+   "end": 357.83
+  },
+  {
+   "n": 92,
+   "speaker": "Jonas",
+   "en": "Und dann?",
+   "ar": "ثم ماذا؟",
+   "start": 358.18,
+   "end": 359.38
+  },
+  {
+   "n": 93,
+   "speaker": "Anna",
+   "en": "Dann habe ich gefragt: «Kann ich die Rechnungen für das letzte Jahr sehen?»",
+   "ar": "ثم سألت: «هل يمكنني رؤية فواتير العام الماضي؟»",
+   "start": 359.73,
+   "end": 365.01
+  },
+  {
+   "n": 94,
+   "speaker": "Jonas",
+   "en": "Sehr gut. Kurz und höflich.",
+   "ar": "جيد جداً. قصير ومهذب.",
+   "start": 365.36,
+   "end": 368.6
+  },
+  {
+   "n": 95,
+   "speaker": "Anna",
+   "en": "Er hat zwei Tage später geantwortet.",
+   "ar": "أجاب بعد يومين.",
+   "start": 368.95,
+   "end": 372.15
+  },
+  {
+   "n": 96,
+   "speaker": "Jonas",
+   "en": "Und?",
+   "ar": "وماذا قال؟",
+   "start": 372.5,
+   "end": 373.46
+  },
+  {
+   "n": 97,
+   "speaker": "Anna",
+   "en": "Er hat die Rechnungen geschickt. Und er hat geschrieben: «Die Erhöhung beginnt im März.»",
+   "ar": "أرسل الفواتير. وكتب: «الزيادة تبدأ في مارس.»",
+   "start": 373.81,
+   "end": 379.33
+  },
+  {
+   "n": 98,
+   "speaker": "Jonas",
+   "en": "Also alles klar.",
+   "ar": "إذاً كل شيء واضح.",
+   "start": 379.68,
+   "end": 381.32
+  },
+  {
+   "n": 99,
+   "speaker": "Anna",
+   "en": "Fast. Ich habe noch eine Frage gestellt.",
+   "ar": "تقريباً. طرحت سؤالاً آخر.",
+   "start": 381.67,
+   "end": 384.95
+  },
+  {
+   "n": 100,
+   "speaker": "Jonas",
+   "en": "Noch eine?",
+   "ar": "سؤالاً آخر؟",
+   "start": 385.3,
+   "end": 386.58
+  },
+  {
+   "n": 101,
+   "speaker": "Anna",
+   "en": "Ich habe gefragt, ob ich die Miete am dritten jedes Monats zahlen kann.",
+   "ar": "سألت إن كان يمكنني دفع الإيجار في الثالث من كل شهر.",
+   "start": 386.93,
+   "end": 391.81
+  },
+  {
+   "n": 102,
+   "speaker": "Jonas",
+   "en": "Und er?",
+   "ar": "وهو؟",
+   "start": 392.16,
+   "end": 393.32
+  },
+  {
+   "n": 103,
+   "speaker": "Anna",
+   "en": "Er hat ja gesagt. Mein Gehalt kommt am ersten.",
+   "ar": "قال نعم. راتبي يصل في الأول.",
+   "start": 393.67,
+   "end": 397.79
+  },
+  {
+   "n": 104,
+   "speaker": "Jonas",
+   "en": "Das ist praktisch.",
+   "ar": "هذا عملي.",
+   "start": 398.14,
+   "end": 399.86
+  },
+  {
+   "n": 105,
+   "speaker": "Anna",
+   "en": "Ja. Jetzt habe ich drei Tage mehr Zeit.",
+   "ar": "نعم. الآن لدي ثلاثة أيام إضافية.",
+   "start": 400.21,
+   "end": 403.41
+  },
+  {
+   "n": 106,
+   "speaker": "Jonas",
+   "en": "Du hast das gut gemacht, Anna.",
+   "ar": "لقد أحسنتِ يا آنا.",
+   "start": 403.76,
+   "end": 406.04
+  },
+  {
+   "n": 107,
+   "speaker": "Anna",
+   "en": "Ich habe keine Angst mehr vor dem Brief.",
+   "ar": "لم أعد أخاف من الخطاب.",
+   "start": 406.39,
+   "end": 408.95
+  },
+  {
+   "n": 108,
+   "speaker": "Jonas",
+   "en": "Das ist der wichtigste Satz heute.",
+   "ar": "هذه أهم جملة اليوم.",
+   "start": 409.3,
+   "end": 412.18
+  },
+  {
+   "n": 109,
+   "speaker": "Anna",
+   "en": "Prüfen ist besser als Angst. Das habe ich von dir.",
+   "ar": "المراجعة أفضل من الخوف. تعلمت ذلك منك.",
+   "start": 412.53,
+   "end": 416.57
+  },
+  {
+   "n": 110,
+   "speaker": "Jonas",
+   "en": "Und beim nächsten Brief?",
+   "ar": "وفي الخطاب القادم؟",
+   "start": 416.92,
+   "end": 418.84
+  },
+  {
+   "n": 111,
+   "speaker": "Anna",
+   "en": "Beim nächsten Brief lese ich zuerst, dann prüfe ich, dann antworte ich.",
+   "ar": "في الخطاب القادم أقرأ أولاً، ثم أراجع، ثم أجيب.",
+   "start": 419.19,
+   "end": 425.11
+  },
+  {
+   "n": 112,
+   "speaker": "Jonas",
+   "en": "Und dann trinken wir einen Kaffee.",
+   "ar": "ثم نشرب قهوة.",
+   "start": 425.46,
+   "end": 428.42
+  },
+  {
+   "n": 113,
+   "speaker": "Anna",
+   "en": "Immer Kaffee, Jonas.",
+   "ar": "قهوة دائماً يا يوناس.",
+   "start": 429.42,
+   "end": 431.94
+  },
+  {
+   "n": 114,
+   "speaker": "Anna",
+   "en": "Das war der dritte Teil. Die wichtigen Sätze noch einmal.",
+   "ar": "كان هذا الجزء الثالث. الجمل المهمة مرة أخرى.",
+   "start": 432.29,
+   "end": 435.93
+  },
+  {
+   "n": 115,
+   "speaker": "Anna",
+   "en": "Ich habe einen kurzen Brief geschrieben.",
+   "ar": "كتبت خطاباً قصيراً.",
+   "start": 436.28,
+   "end": 439.08
+  },
+  {
+   "n": 116,
+   "speaker": "Anna",
+   "en": "Ich habe eine Frage zu den Nebenkosten.",
+   "ar": "لدي سؤال عن المصاريف الإضافية.",
+   "start": 439.43,
+   "end": 442.59
+  },
+  {
+   "n": 117,
+   "speaker": "Anna",
+   "en": "Kann ich die Rechnungen sehen?",
+   "ar": "هل يمكنني رؤية الفواتير؟",
+   "start": 442.94,
+   "end": 445.26
+  },
+  {
+   "n": 118,
+   "speaker": "Anna",
+   "en": "Die Erhöhung beginnt im März.",
+   "ar": "الزيادة تبدأ في مارس.",
+   "start": 445.61,
+   "end": 448.25
+  },
+  {
+   "n": 119,
+   "speaker": "Anna",
+   "en": "Ich zahle die Miete am dritten jedes Monats.",
+   "ar": "أدفع الإيجار في الثالث من كل شهر.",
+   "start": 448.6,
+   "end": 452.16
+  },
+  {
+   "n": 120,
+   "speaker": "Anna",
+   "en": "«Höflich» heißt: freundlich und ruhig, auch wenn man fragt.",
+   "ar": "«höflich» تعني: لطيف وهادئ، حتى عند السؤال.",
+   "start": 452.51,
+   "end": 457.47
+  },
+  {
+   "n": 121,
+   "speaker": "Anna",
+   "en": "«Die Antwort» kommt nach der Frage. Ich habe eine Antwort bekommen.",
+   "ar": "«die Antwort» تأتي بعد السؤال. لقد وصلتني إجابة.",
+   "start": 457.82,
+   "end": 463.14
+  },
+  {
+   "n": 122,
+   "speaker": "Anna",
+   "en": "Prüfen ist besser als Angst.",
+   "ar": "المراجعة أفضل من الخوف.",
+   "start": 463.49,
+   "end": 466.29
+  },
+  {
+   "n": 123,
+   "speaker": "Anna",
+   "en": "Erst lesen, dann prüfen, dann antworten.",
+   "ar": "أولاً القراءة، ثم المراجعة، ثم الإجابة.",
+   "start": 467.29,
+   "end": 471.33
+  },
+  {
+   "n": 124,
+   "speaker": "Anna",
+   "en": "Jetzt eine kurze Übung zum Hören. Zuerst langsam.",
+   "ar": "الآن تمرين قصير على الاستماع. أولاً ببطء.",
+   "start": 471.68,
+   "end": 477.04
+  },
+  {
+   "n": 125,
+   "speaker": "Jonas",
+   "en": "Was steht im Brief?",
+   "ar": "ماذا في الخطاب؟",
+   "start": 477.39,
+   "end": 479.35
+  },
+  {
+   "n": 126,
+   "speaker": "Anna",
+   "en": "Die Miete wird um vierzig Euro höher.",
+   "ar": "الإيجار سيرتفع بأربعين يورو.",
+   "start": 479.7,
+   "end": 483.18
+  },
+  {
+   "n": 127,
+   "speaker": "Jonas",
+   "en": "Wann beginnt die Erhöhung?",
+   "ar": "متى تبدأ الزيادة؟",
+   "start": 483.53,
+   "end": 485.85
+  },
+  {
+   "n": 128,
+   "speaker": "Anna",
+   "en": "Im März. In drei Monaten.",
+   "ar": "في مارس. بعد ثلاثة أشهر.",
+   "start": 486.2,
+   "end": 489.16
+  },
+  {
+   "n": 129,
+   "speaker": "Jonas",
+   "en": "Wer hilft Anna?",
+   "ar": "من يساعد آنا؟",
+   "start": 489.51,
+   "end": 491.47
+  },
+  {
+   "n": 130,
+   "speaker": "Anna",
+   "en": "Der Mieterverein.",
+   "ar": "جمعية المستأجرين.",
+   "start": 492.47,
+   "end": 494.43
+  },
+  {
+   "n": 131,
+   "speaker": "Anna",
+   "en": "Und jetzt noch einmal, etwas schneller.",
+   "ar": "والآن مرة أخرى، أسرع قليلاً.",
+   "start": 494.78,
+   "end": 497.58
+  },
+  {
+   "n": 132,
+   "speaker": "Jonas",
+   "en": "Was steht im Brief?",
+   "ar": "ماذا في الخطاب؟",
+   "start": 497.93,
+   "end": 499.77
+  },
+  {
+   "n": 133,
+   "speaker": "Anna",
+   "en": "Die Miete wird um vierzig Euro höher.",
+   "ar": "الإيجار سيرتفع بأربعين يورو.",
+   "start": 500.12,
+   "end": 503.32
+  },
+  {
+   "n": 134,
+   "speaker": "Jonas",
+   "en": "Wann beginnt die Erhöhung?",
+   "ar": "متى تبدأ الزيادة؟",
+   "start": 503.67,
+   "end": 505.75
+  },
+  {
+   "n": 135,
+   "speaker": "Anna",
+   "en": "Im März. In drei Monaten.",
+   "ar": "في مارس. بعد ثلاثة أشهر.",
+   "start": 506.1,
+   "end": 508.9
+  },
+  {
+   "n": 136,
+   "speaker": "Jonas",
+   "en": "Wer hilft Anna?",
+   "ar": "من يساعد آنا؟",
+   "start": 509.25,
+   "end": 511.33
+  },
+  {
+   "n": 137,
+   "speaker": "Anna",
+   "en": "Der Mieterverein.",
+   "ar": "جمعية المستأجرين.",
+   "start": 512.33,
+   "end": 514.17
+  },
+  {
+   "n": 138,
+   "speaker": "Anna",
+   "en": "Schnelle Wiederholung. Vier Fragen zur Geschichte, und ihr antwortet laut.",
+   "ar": "تكرار سريع. أربعة أسئلة عن القصة، وأنتم تجيبون بصوت عالٍ.",
+   "start": 514.52,
+   "end": 520.32
+  },
+  {
+   "n": 139,
+   "speaker": "Anna",
+   "en": "Von wem kommt der Brief? Ihre Runde.",
+   "ar": "من أرسل الخطاب؟ دوركم.",
+   "start": 520.67,
+   "end": 523.91
+  },
+  {
+   "n": 140,
+   "speaker": "Anna",
+   "en": "Vom Vermieter.",
+   "ar": "من صاحب البيت.",
+   "start": 529.59,
+   "end": 531.39
+  },
+  {
+   "n": 141,
+   "speaker": "Anna",
+   "en": "Um wie viel wird die Miete höher? Ihre Runde.",
+   "ar": "بكم سيرتفع الإيجار؟ دوركم.",
+   "start": 531.74,
+   "end": 535.98
+  },
+  {
+   "n": 142,
+   "speaker": "Anna",
+   "en": "Um vierzig Euro pro Monat.",
+   "ar": "بأربعين يورو في الشهر.",
+   "start": 541.66,
+   "end": 544.38
+  },
+  {
+   "n": 143,
+   "speaker": "Anna",
+   "en": "Was kündigt Anna? Ihre Runde.",
+   "ar": "ماذا تلغي آنا؟ دوركم.",
+   "start": 544.73,
+   "end": 547.89
+  },
+  {
+   "n": 144,
+   "speaker": "Anna",
+   "en": "Das Fitnessstudio.",
+   "ar": "اشتراك النادي الرياضي.",
+   "start": 553.57,
+   "end": 555.85
+  },
+  {
+   "n": 145,
+   "speaker": "Anna",
+   "en": "Wann zahlt Anna die Miete? Ihre Runde.",
+   "ar": "متى تدفع آنا الإيجار؟ دوركم.",
+   "start": 556.2,
+   "end": 560.08
+  },
+  {
+   "n": 146,
+   "speaker": "Anna",
+   "en": "Am dritten jedes Monats.",
+   "ar": "في الثالث من كل شهر.",
+   "start": 561.08,
+   "end": 563.68
+  },
+  {
+   "n": 147,
+   "speaker": "Anna",
+   "en": "Ein letzter Punkt: «werden» und der Vergleich. Hört die Beispiele.",
+   "ar": "نقطة أخيرة: «werden» والمقارنة. استمعوا إلى الأمثلة.",
+   "start": 564.03,
+   "end": 570.19
+  },
+  {
+   "n": 148,
+   "speaker": "Anna",
+   "en": "Die Miete wird höher. Die Miete wurde höher.",
+   "ar": "الإيجار يرتفع. الإيجار ارتفع.",
+   "start": 570.54,
+   "end": 575.1
+  },
+  {
+   "n": 149,
+   "speaker": "Anna",
+   "en": "Die Nebenkosten sind gestiegen. Sie sind höher als letztes Jahr.",
+   "ar": "المصاريف الإضافية ارتفعت. إنها أعلى من العام الماضي.",
+   "start": 575.45,
+   "end": 580.33
+  },
+  {
+   "n": 150,
+   "speaker": "Anna",
+   "en": "Ich zahle achthundert Euro. Dann zahle ich achthundertvierzig.",
+   "ar": "أدفع ثمانمئة يورو. ثم أدفع ثمانمئة وأربعين.",
+   "start": 580.68,
+   "end": 586.08
+  },
+  {
+   "n": 151,
+   "speaker": "Anna",
+   "en": "«Werden» macht aus einem Adjektiv eine Veränderung: höher werden.",
+   "ar": "«werden» تحوّل الصفة إلى تغيّر: يصبح أعلى.",
+   "start": 586.43,
+   "end": 592.11
+  },
+  {
+   "n": 152,
+   "speaker": "Anna",
+   "en": "Vergleich mit «als»: Die Miete ist höher als früher.",
+   "ar": "المقارنة مع «als»: الإيجار أعلى من قبل.",
+   "start": 592.46,
+   "end": 596.9
+  },
+  {
+   "n": 153,
+   "speaker": "Anna",
+   "en": "Achtung: «steigen» ist stark. Es steigt, es stieg, es ist gestiegen.",
+   "ar": "انتبهوا: «steigen» فعل شاذ. يرتفع، ارتفع، قد ارتفع.",
+   "start": 597.9,
+   "end": 604.98
+  },
+  {
+   "n": 154,
+   "speaker": "Anna",
+   "en": "Acht Sätze zum Schluss. Sprecht nach, ohne zu lesen.",
+   "ar": "ثماني جمل في الختام. كرّروا دون أن تقرؤوا.",
+   "start": 605.33,
+   "end": 609.93
+  },
+  {
+   "n": 155,
+   "speaker": "Anna",
+   "en": "Ich habe einen Brief vom Vermieter bekommen.",
+   "ar": "وصلني خطاب من صاحب البيت.",
+   "start": 610.28,
+   "end": 613.24
+  },
+  {
+   "n": 156,
+   "speaker": "Anna",
+   "en": "Meine Miete wird höher.",
+   "ar": "إيجاري سيرتفع.",
+   "start": 613.59,
+   "end": 615.67
+  },
+  {
+   "n": 157,
+   "speaker": "Anna",
+   "en": "Um vierzig Euro pro Monat.",
+   "ar": "بأربعين يورو في الشهر.",
+   "start": 616.02,
+   "end": 618.9
+  },
+  {
+   "n": 158,
+   "speaker": "Anna",
+   "en": "Der Vermieter muss drei Monate vorher schreiben.",
+   "ar": "على صاحب البيت أن يكتب قبل ثلاثة أشهر.",
+   "start": 619.25,
+   "end": 623.05
+  },
+  {
+   "n": 159,
+   "speaker": "Anna",
+   "en": "Ich prüfe den Vertrag.",
+   "ar": "أراجع العقد.",
+   "start": 623.4,
+   "end": 625.44
+  },
+  {
+   "n": 160,
+   "speaker": "Anna",
+   "en": "Ich habe eine Frage zu den Nebenkosten.",
+   "ar": "لدي سؤال عن المصاريف الإضافية.",
+   "start": 625.79,
+   "end": 628.91
+  },
+  {
+   "n": 161,
+   "speaker": "Anna",
+   "en": "Prüfen ist besser als Angst.",
+   "ar": "المراجعة أفضل من الخوف.",
+   "start": 629.26,
+   "end": 632.06
+  },
+  {
+   "n": 162,
+   "speaker": "Anna",
+   "en": "Erst lesen, dann prüfen, dann antworten.",
+   "ar": "أولاً القراءة، ثم المراجعة، ثم الإجابة.",
+   "start": 633.06,
+   "end": 637.42
+  },
+  {
+   "n": 163,
+   "speaker": "Anna",
+   "en": "Letzte Übung: sechs Sätze über Wohnung und Geld.",
+   "ar": "التمرين الأخير: ست جمل عن الشقة والمال.",
+   "start": 637.77,
+   "end": 642.45
+  },
+  {
+   "n": 164,
+   "speaker": "Anna",
+   "en": "Ich zahle jeden Monat meine Miete.",
+   "ar": "أدفع إيجاري كل شهر.",
+   "start": 642.8,
+   "end": 646.24
+  },
+  {
+   "n": 165,
+   "speaker": "Anna",
+   "en": "Die Nebenkosten sind dieses Jahr gestiegen.",
+   "ar": "المصاريف الإضافية ارتفعت هذا العام.",
+   "start": 646.59,
+   "end": 649.71
+  },
+  {
+   "n": 166,
+   "speaker": "Anna",
+   "en": "Mein Vertrag ist zwei Jahre alt.",
+   "ar": "عقدي عمره سنتان.",
+   "start": 650.06,
+   "end": 652.7
+  },
+  {
+   "n": 167,
+   "speaker": "Anna",
+   "en": "Ich habe einen Ordner für alle Briefe.",
+   "ar": "لدي ملف لكل الخطابات.",
+   "start": 653.05,
+   "end": 656.29
+  },
+  {
+   "n": 168,
+   "speaker": "Anna",
+   "en": "Bei Fragen schreibe ich eine kurze E-Mail.",
+   "ar": "عند الأسئلة أكتب بريداً إلكترونياً قصيراً.",
+   "start": 656.64,
+   "end": 660.36
+  },
+  {
+   "n": 169,
+   "speaker": "Anna",
+   "en": "Prüfen kostet nichts. Angst kostet Schlaf.",
+   "ar": "المراجعة لا تكلّف شيئاً. الخوف يكلّف النوم.",
+   "start": 661.36,
+   "end": 665.24
+  },
+  {
+   "n": 170,
+   "speaker": "Anna",
+   "en": "Zehn Sätze, und ihr sprecht jeden Satz zweimal nach. Zuerst langsam.",
+   "ar": "عشر جمل، وستكرّرون كل جملة مرتين. أولاً ببطء.",
+   "start": 665.59,
+   "end": 672.11
+  },
+  {
+   "n": 171,
+   "speaker": "Anna",
+   "en": "Nummer eins. Ich habe einen Brief vom Vermieter bekommen.",
+   "ar": "الجملة الأولى: وصلني خطاب من صاحب البيت.",
+   "start": 672.46,
+   "end": 676.94
+  },
+  {
+   "n": 172,
+   "speaker": "Anna",
+   "en": "Noch einmal: Ich habe einen Brief vom Vermieter bekommen. Ihre Runde.",
+   "ar": "ومرة أخرى: وصلني خطاب من صاحب البيت. دوركم.",
+   "start": 677.29,
+   "end": 683.01
+  },
+  {
+   "n": 173,
+   "speaker": "Anna",
+   "en": "Nummer zwei. Meine Miete wird höher.",
+   "ar": "الجملة الثانية: إيجاري سيرتفع.",
+   "start": 688.69,
+   "end": 692.17
+  },
+  {
+   "n": 174,
+   "speaker": "Anna",
+   "en": "Noch einmal: Meine Miete wird höher. Ihre Runde.",
+   "ar": "ومرة أخرى: إيجاري سيرتفع. دوركم.",
+   "start": 692.52,
+   "end": 697.28
+  },
+  {
+   "n": 175,
+   "speaker": "Anna",
+   "en": "Nummer drei. Um vierzig Euro pro Monat.",
+   "ar": "الجملة الثالثة: بأربعين يورو في الشهر.",
+   "start": 702.96,
+   "end": 707.0
+  },
+  {
+   "n": 176,
+   "speaker": "Anna",
+   "en": "Noch einmal: Um vierzig Euro pro Monat. Ihre Runde.",
+   "ar": "ومرة أخرى: بأربعين يورو في الشهر. دوركم.",
+   "start": 707.35,
+   "end": 712.27
+  },
+  {
+   "n": 177,
+   "speaker": "Anna",
+   "en": "Nummer vier. Der Vermieter muss drei Monate vorher schreiben.",
+   "ar": "الجملة الرابعة: على صاحب البيت أن يكتب قبل ثلاثة أشهر.",
+   "start": 717.95,
+   "end": 723.87
+  },
+  {
+   "n": 178,
+   "speaker": "Anna",
+   "en": "Noch einmal: Der Vermieter muss drei Monate vorher schreiben. Ihre Runde.",
+   "ar": "ومرة أخرى: على صاحب البيت أن يكتب قبل ثلاثة أشهر. دوركم.",
+   "start": 724.22,
+   "end": 730.98
+  },
+  {
+   "n": 179,
+   "speaker": "Anna",
+   "en": "Nummer fünf. Ich prüfe den Vertrag.",
+   "ar": "الجملة الخامسة: أراجع العقد.",
+   "start": 736.66,
+   "end": 739.86
+  },
+  {
+   "n": 180,
+   "speaker": "Anna",
+   "en": "Noch einmal: Ich prüfe den Vertrag. Ihre Runde.",
+   "ar": "ومرة أخرى: أراجع العقد. دوركم.",
+   "start": 740.21,
+   "end": 745.41
+  },
+  {
+   "n": 181,
+   "speaker": "Anna",
+   "en": "Nummer sechs. Ich habe eine Frage zu den Nebenkosten.",
+   "ar": "الجملة السادسة: لدي سؤال عن المصاريف الإضافية.",
+   "start": 751.09,
+   "end": 755.49
+  },
+  {
+   "n": 182,
+   "speaker": "Anna",
+   "en": "Noch einmal: Ich habe eine Frage zu den Nebenkosten. Ihre Runde.",
+   "ar": "ومرة أخرى: لدي سؤال عن المصاريف الإضافية. دوركم.",
+   "start": 755.84,
+   "end": 761.68
+  },
+  {
+   "n": 183,
+   "speaker": "Anna",
+   "en": "Nummer sieben. Die Nebenkosten sind gestiegen.",
+   "ar": "الجملة السابعة: المصاريف الإضافية ارتفعت.",
+   "start": 767.36,
+   "end": 771.2
+  },
+  {
+   "n": 184,
+   "speaker": "Anna",
+   "en": "Noch einmal: Die Nebenkosten sind gestiegen. Ihre Runde.",
+   "ar": "ومرة أخرى: المصاريف الإضافية ارتفعت. دوركم.",
+   "start": 771.55,
+   "end": 776.87
+  },
+  {
+   "n": 185,
+   "speaker": "Anna",
+   "en": "Nummer acht. Ich kündige das Fitnessstudio.",
+   "ar": "الجملة الثامنة: سألغي اشتراك النادي الرياضي.",
+   "start": 782.55,
+   "end": 786.51
+  },
+  {
+   "n": 186,
+   "speaker": "Anna",
+   "en": "Noch einmal: Ich kündige das Fitnessstudio. Ihre Runde.",
+   "ar": "ومرة أخرى: سألغي اشتراك النادي الرياضي. دوركم.",
+   "start": 786.86,
+   "end": 791.58
+  },
+  {
+   "n": 187,
+   "speaker": "Anna",
+   "en": "Nummer neun. Ich zahle die Miete am dritten jedes Monats.",
+   "ar": "الجملة التاسعة: أدفع الإيجار في الثالث من كل شهر.",
+   "start": 797.26,
+   "end": 802.74
+  },
+  {
+   "n": 188,
+   "speaker": "Anna",
+   "en": "Noch einmal: Ich zahle die Miete am dritten jedes Monats. Ihre Runde.",
+   "ar": "ومرة أخرى: أدفع الإيجار في الثالث من كل شهر. دوركم.",
+   "start": 803.09,
+   "end": 809.73
+  },
+  {
+   "n": 189,
+   "speaker": "Anna",
+   "en": "Nummer zehn. Prüfen ist besser als Angst.",
+   "ar": "الجملة العاشرة: المراجعة أفضل من الخوف.",
+   "start": 815.41,
+   "end": 819.65
+  },
+  {
+   "n": 190,
+   "speaker": "Anna",
+   "en": "Noch einmal: Prüfen ist besser als Angst. Ihre Runde.",
+   "ar": "ومرة أخرى: المراجعة أفضل من الخوف. دوركم.",
+   "start": 820.65,
+   "end": 825.97
+  },
+  {
+   "n": 191,
+   "speaker": "Anna",
+   "en": "Das sind eure Hausaufgaben für heute.",
+   "ar": "هذه واجباتكم لليوم.",
+   "start": 831.65,
+   "end": 834.45
+  },
+  {
+   "n": 192,
+   "speaker": "Anna",
+   "en": "Aufgabe eins: schreibt fünf Sätze über eure Wohnung und eure Miete.",
+   "ar": "المهمة الأولى: اكتبوا خمس جمل عن شقتكم وإيجاركم.",
+   "start": 834.8,
+   "end": 840.48
+  },
+  {
+   "n": 193,
+   "speaker": "Anna",
+   "en": "Aufgabe zwei: schreibt drei Sätze mit «werden» und einem Vergleich.",
+   "ar": "المهمة الثانية: اكتبوا ثلاث جمل باستخدام «werden» ومقارنة.",
+   "start": 840.83,
+   "end": 846.91
+  },
+  {
+   "n": 194,
+   "speaker": "Anna",
+   "en": "Aufgabe drei: übt den Satz «Die Miete wird höher» laut.",
+   "ar": "المهمة الثالثة: تدرّبوا على جملة «الإيجار يرتفع» بصوت عالٍ.",
+   "start": 847.26,
+   "end": 852.86
+  },
+  {
+   "n": 195,
+   "speaker": "Anna",
+   "en": "Aufgabe vier: hört diese Folge noch einmal, ohne den Text zu lesen.",
+   "ar": "المهمة الرابعة: استمعوا إلى هذه الحلقة مرة أخرى دون أن تقرؤوا النص.",
+   "start": 853.21,
+   "end": 859.37
+  },
+  {
+   "n": 196,
+   "speaker": "Anna",
+   "en": "Sprecht eure Sätze heute dreimal laut. Laut ist wichtig.",
+   "ar": "قولوا جملكم بصوت عالٍ ثلاث مرات اليوم. الصوت العالي مهم.",
+   "start": 859.72,
+   "end": 864.32
+  },
+  {
+   "n": 197,
+   "speaker": "Anna",
+   "en": "Wenn einige Teile schwierig waren, hört die Folge morgen noch einmal.",
+   "ar": "إذا كانت بعض الأجزاء صعبة، فاستمعوا إلى الحلقة غداً مرة أخرى.",
+   "start": 864.67,
+   "end": 869.91
+  },
+  {
+   "n": 198,
+   "speaker": "Anna",
+   "en": "In der nächsten Folge fährt Anna zum ersten Mal allein in den Urlaub, und der Zug hat Verspätung.",
+   "ar": "في الحلقة القادمة تسافر آنا وحدها في عطلة لأول مرة، ويتأخر القطار.",
+   "start": 870.26,
+   "end": 877.02
+  },
+  {
+   "n": 199,
+   "speaker": "Anna",
+   "en": "Dieser Podcast ist Teil eurer Reise mit euren täglichen Videos.",
+   "ar": "هذا البودكاست جزء من رحلتكم مع فيديوهاتكم اليومية.",
+   "start": 877.37,
+   "end": 881.93
+  },
+  {
+   "n": 200,
+   "speaker": "Anna",
+   "en": "Seht euer Video jeden Tag, lernt eure Sätze und sprecht laut.",
+   "ar": "شاهدوا فيديوهاتكم كل يوم، وتعلّموا جملكم، وتحدثوا بصوت عالٍ.",
+   "start": 882.28,
+   "end": 887.72
+  },
+  {
+   "n": 201,
+   "speaker": "Anna",
+   "en": "Stück für Stück, Tag für Tag werdet ihr Deutsch sprechen.",
+   "ar": "قطعة بعد قطعة، ويوماً بعد يوم، ستتحدثون الألمانية.",
+   "start": 888.07,
+   "end": 892.87
+  },
+  {
+   "n": 202,
+   "speaker": "Anna",
+   "en": "Danke, dass ihr «Deutsch Einfach» gehört habt, Niveau A2.",
+   "ar": "شكراً لاستماعكم إلى «دويتش أينفاخ»، المستوى المبتدئ الثاني.",
+   "start": 893.22,
+   "end": 898.1
+  },
+  {
+   "n": 203,
+   "speaker": "Anna",
+   "en": "Weiter üben, weiter lächeln, bis bald.",
+   "ar": "واصلوا التمرين، وواصلوا الابتسام، إلى اللقاء قريباً.",
+   "start": 898.45,
+   "end": 902.41
+  },
+  {
+   "n": 204,
+   "speaker": "Anna",
+   "en": "Ein letztes Mal unser Motto: hören, wiederholen, behalten.",
+   "ar": "وللمرة الأخيرة شعارنا: استمعوا، وكرّروا، واحفظوا.",
+   "start": 902.76,
+   "end": 909.08
+  },
+  {
+   "n": 205,
+   "speaker": "Anna",
+   "en": "Hören. Wiederholen. Behalten.",
+   "ar": "استمعوا. كرّروا. احفظوا.",
+   "start": 909.43,
+   "end": 913.07
+  },
+  {
+   "n": 206,
+   "speaker": "Anna",
+   "en": "Bis zur nächsten Folge bei «Deutsch Einfach».",
+   "ar": "إلى الحلقة القادمة في «دويتش أينفاخ».",
+   "start": 913.42,
+   "end": 917.18
+  }
+ ],
+ "lineAudio": {
+  "base": "https://raw.githubusercontent.com/ahmedelzeaky85/german-podcasts-a2/main/ep17/lines/",
+  "ext": "mp3",
+  "count": 206,
+  "ver": "8ad2c3bf",
+  "prefix": "de-a2-ep17"
+ }
+}
