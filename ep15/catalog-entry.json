@@ -1,0 +1,1736 @@
+{
+ "id": "de-a2-ep15",
+ "kind": "podcast",
+ "level": "A2",
+ "order": 15,
+ "titleEn": "Mit dem Fahrrad durch die Stadt",
+ "titleAr": "بالدراجة عبر المدينة",
+ "productionStatus": "ready",
+ "voiceRevision": "de-aoede-charon-1",
+ "producerReleaseHold": false,
+ "releaseStatus": "preview_ready",
+ "holdReasons": [],
+ "durationSeconds": 916.42,
+ "renditions": [
+  {
+   "quality": "720p",
+   "url": "https://raw.githubusercontent.com/ahmedelzeaky85/german-podcasts-a2/main/ep15/720.mp4",
+   "bytes": 21509049,
+   "producerVerified": false,
+   "sha256": "b29a7feb3b54569f62dc53f9144c3c251b14a5550d9bdba38df394e33c0aa8a8"
+  },
+  {
+   "quality": "480p",
+   "url": "https://raw.githubusercontent.com/ahmedelzeaky85/german-podcasts-a2/main/ep15/480.mp4",
+   "bytes": 14741510,
+   "producerVerified": false,
+   "sha256": "5eefd8a54daa8a1a0bc96d0210c399031ec6bcaf02ad47929f28b3e6cda55f5d"
+  },
+  {
+   "quality": "240p",
+   "url": "https://raw.githubusercontent.com/ahmedelzeaky85/german-podcasts-a2/main/ep15/240.mp4",
+   "bytes": 11714792,
+   "producerVerified": false,
+   "sha256": "532f8921a5a5c0bf7dedf3ef54a0f159902a83e9da474ba9bacde762e98ea984"
+  }
+ ],
+ "missing": [
+  "quizzes"
+ ],
+ "sentences": [],
+ "quiz": [],
+ "quizAvailable": false,
+ "arVtt": "https://raw.githubusercontent.com/ahmedelzeaky85/german-podcasts-a2/main/ep15/ep15.ar.vtt",
+ "mediaNeedsReverify": false,
+ "contentMissing": false,
+ "format": "dialogue",
+ "transcript": [
+  {
+   "n": 1,
+   "speaker": "Anna",
+   "en": "Hallo und willkommen zurück bei «Deutsch Einfach», dem Podcast, der euch Deutsch Schritt für Schritt beibringt.",
+   "ar": "أهلاً بعودتكم إلى «دويتش أينفاخ»، البودكاست الذي يعلّمكم الألمانية خطوة بخطوة.",
+   "start": 0.0,
+   "end": 7.04
+  },
+  {
+   "n": 2,
+   "speaker": "Anna",
+   "en": "Das ist Niveau A2, Folge fünfzehn.",
+   "ar": "هذا المستوى المبتدئ الثاني، الحلقة الخامسة عشرة.",
+   "start": 7.39,
+   "end": 11.11
+  },
+  {
+   "n": 3,
+   "speaker": "Anna",
+   "en": "Anna hat ein Fahrrad gekauft. Sie will damit zur Arbeit fahren.",
+   "ar": "اشترت آنا دراجة. تريد أن تذهب بها إلى العمل.",
+   "start": 11.46,
+   "end": 16.9
+  },
+  {
+   "n": 4,
+   "speaker": "Anna",
+   "en": "Aber sie kennt die Straßen nicht, und sie verfährt sich.",
+   "ar": "لكنها لا تعرف الشوارع، فتضلّ الطريق.",
+   "start": 17.25,
+   "end": 20.85
+  },
+  {
+   "n": 5,
+   "speaker": "Anna",
+   "en": "Die Geschichte heißt «Mit dem Fahrrad durch die Stadt».",
+   "ar": "القصة عنوانها «بالدراجة عبر المدينة».",
+   "start": 21.2,
+   "end": 25.64
+  },
+  {
+   "n": 6,
+   "speaker": "Anna",
+   "en": "Jonas erklärt ihr zuerst den Weg, und dann fährt sie allein.",
+   "ar": "يشرح لها يوناس الطريق أولاً، ثم تذهب وحدها.",
+   "start": 25.99,
+   "end": 30.59
+  },
+  {
+   "n": 7,
+   "speaker": "Anna",
+   "en": "Hört das Gespräch, dann hört es noch einmal und sprecht laut nach.",
+   "ar": "استمعوا إلى المحادثة، ثم استمعوا إليها مرة أخرى وكرّروا بصوت عالٍ.",
+   "start": 30.94,
+   "end": 36.42
+  },
+  {
+   "n": 8,
+   "speaker": "Anna",
+   "en": "Die Geschichte hat drei Teile. Nach jedem Teil wiederhole ich die wichtigen Sätze.",
+   "ar": "القصة من ثلاثة أجزاء. بعد كل جزء أكرّر الجمل المهمة.",
+   "start": 36.77,
+   "end": 42.81
+  },
+  {
+   "n": 9,
+   "speaker": "Anna",
+   "en": "Am Ende wiederholen wir zusammen zehn Sätze, und ihr antwortet laut.",
+   "ar": "في النهاية نكرّر معاً عشر جمل، وأنتم تجيبون بصوت عالٍ.",
+   "start": 43.16,
+   "end": 49.0
+  },
+  {
+   "n": 10,
+   "speaker": "Anna",
+   "en": "Seid ihr bereit? Fangen wir an.",
+   "ar": "هل أنتم مستعدون؟ لنبدأ.",
+   "start": 50.0,
+   "end": 52.68
+  },
+  {
+   "n": 11,
+   "speaker": "Anna",
+   "en": "Jonas, das ist mein neues Fahrrad. Ich habe es gestern gekauft.",
+   "ar": "يوناس، هذه دراجتي الجديدة. اشتريتها أمس.",
+   "start": 53.03,
+   "end": 57.91
+  },
+  {
+   "n": 12,
+   "speaker": "Jonas",
+   "en": "Schön! Es sieht gut aus. Wie viel hat es gekostet?",
+   "ar": "جميلة! تبدو جيدة. كم كلّفت؟",
+   "start": 58.26,
+   "end": 62.94
+  },
+  {
+   "n": 13,
+   "speaker": "Anna",
+   "en": "Hundertzwanzig Euro. Es ist gebraucht, aber es fährt gut.",
+   "ar": "مئة وعشرون يورو. إنها مستعملة، لكنها تسير جيداً.",
+   "start": 63.29,
+   "end": 68.25
+  },
+  {
+   "n": 14,
+   "speaker": "Jonas",
+   "en": "Hast du einen Helm?",
+   "ar": "هل لديك خوذة؟",
+   "start": 68.6,
+   "end": 70.52
+  },
+  {
+   "n": 15,
+   "speaker": "Anna",
+   "en": "Ja, hier. Aber ich trage ihn nicht gern.",
+   "ar": "نعم، هنا. لكنني لا أحب أن ألبسها.",
+   "start": 70.87,
+   "end": 74.35
+  },
+  {
+   "n": 16,
+   "speaker": "Jonas",
+   "en": "Du musst ihn tragen. In der Stadt ist es gefährlich.",
+   "ar": "يجب أن تلبسيها. في المدينة الأمر خطير.",
+   "start": 74.7,
+   "end": 78.42
+  },
+  {
+   "n": 17,
+   "speaker": "Anna",
+   "en": "Ich weiß. Ich trage ihn.",
+   "ar": "أعرف. سألبسها.",
+   "start": 78.77,
+   "end": 81.29
+  },
+  {
+   "n": 18,
+   "speaker": "Jonas",
+   "en": "Und das Licht? Funktioniert das Licht?",
+   "ar": "والضوء؟ هل يعمل الضوء؟",
+   "start": 81.64,
+   "end": 84.6
+  },
+  {
+   "n": 19,
+   "speaker": "Anna",
+   "en": "Vorne ja. Hinten nicht. Und der Reifen ist ein bisschen weich.",
+   "ar": "في الأمام نعم. في الخلف لا. والإطار ناعم قليلاً.",
+   "start": 84.95,
+   "end": 89.91
+  },
+  {
+   "n": 20,
+   "speaker": "Jonas",
+   "en": "Dann fahr zuerst zur Werkstatt. Der Weg ist lang.",
+   "ar": "إذاً اذهبي أولاً إلى الورشة. الطريق طويل.",
+   "start": 90.26,
+   "end": 94.06
+  },
+  {
+   "n": 21,
+   "speaker": "Anna",
+   "en": "Zur Werkstatt. Ja. Und dann?",
+   "ar": "إلى الورشة. نعم. ثم ماذا؟",
+   "start": 94.41,
+   "end": 97.09
+  },
+  {
+   "n": 22,
+   "speaker": "Jonas",
+   "en": "Wohin willst du überhaupt fahren?",
+   "ar": "إلى أين تريدين أن تذهبي أصلاً؟",
+   "start": 97.44,
+   "end": 99.96
+  },
+  {
+   "n": 23,
+   "speaker": "Anna",
+   "en": "Zur Arbeit. Aber ich kenne den Weg nicht.",
+   "ar": "إلى العمل. لكنني لا أعرف الطريق.",
+   "start": 100.31,
+   "end": 103.87
+  },
+  {
+   "n": 24,
+   "speaker": "Jonas",
+   "en": "Das ist einfach. Du fährst geradeaus bis zur Ampel.",
+   "ar": "الأمر سهل. تسيرين إلى الأمام حتى إشارة المرور.",
+   "start": 104.22,
+   "end": 108.42
+  },
+  {
+   "n": 25,
+   "speaker": "Anna",
+   "en": "Geradeaus bis zur Ampel. Und dann?",
+   "ar": "إلى الأمام حتى الإشارة. ثم ماذا؟",
+   "start": 108.77,
+   "end": 112.45
+  },
+  {
+   "n": 26,
+   "speaker": "Jonas",
+   "en": "Dann biegst du links ab. In die Schillerstraße.",
+   "ar": "ثم تنعطفين يساراً. إلى شارع شيلر.",
+   "start": 112.8,
+   "end": 116.6
+  },
+  {
+   "n": 27,
+   "speaker": "Anna",
+   "en": "Links abbiegen, in die Schillerstraße.",
+   "ar": "الانعطاف يساراً، إلى شارع شيلر.",
+   "start": 116.95,
+   "end": 120.07
+  },
+  {
+   "n": 28,
+   "speaker": "Jonas",
+   "en": "Nach der Brücke kommt eine Kreuzung. Dort fährst du geradeaus.",
+   "ar": "بعد الجسر يأتي تقاطع. هناك تسيرين إلى الأمام.",
+   "start": 120.42,
+   "end": 125.34
+  },
+  {
+   "n": 29,
+   "speaker": "Anna",
+   "en": "Nach der Brücke geradeaus.",
+   "ar": "بعد الجسر إلى الأمام.",
+   "start": 125.69,
+   "end": 128.17
+  },
+  {
+   "n": 30,
+   "speaker": "Jonas",
+   "en": "Dann siehst du einen großen Platz. Die Firma ist rechts.",
+   "ar": "ثم ترين ساحة كبيرة. الشركة على اليمين.",
+   "start": 128.52,
+   "end": 133.6
+  },
+  {
+   "n": 31,
+   "speaker": "Anna",
+   "en": "Wie lange dauert das?",
+   "ar": "كم يستغرق ذلك؟",
+   "start": 133.95,
+   "end": 135.91
+  },
+  {
+   "n": 32,
+   "speaker": "Jonas",
+   "en": "Zwanzig Minuten. Vielleicht fünfundzwanzig.",
+   "ar": "عشرون دقيقة. ربما خمس وعشرون.",
+   "start": 136.26,
+   "end": 140.18
+  },
+  {
+   "n": 33,
+   "speaker": "Anna",
+   "en": "Zwanzig Minuten mit dem Fahrrad. Zu Fuß brauche ich vierzig.",
+   "ar": "عشرون دقيقة بالدراجة. سيراً على الأقدام أحتاج أربعين.",
+   "start": 140.53,
+   "end": 145.73
+  },
+  {
+   "n": 34,
+   "speaker": "Jonas",
+   "en": "Dann nimm das Navi mit.",
+   "ar": "إذاً خذي معك الملاحة.",
+   "start": 146.08,
+   "end": 147.92
+  },
+  {
+   "n": 35,
+   "speaker": "Anna",
+   "en": "Mein Handy ist alt. Der Akku ist schnell leer.",
+   "ar": "هاتفي قديم. بطاريته تفرغ بسرعة.",
+   "start": 148.27,
+   "end": 152.31
+  },
+  {
+   "n": 36,
+   "speaker": "Jonas",
+   "en": "Dann lade es heute Abend.",
+   "ar": "إذاً اشحنيه هذا المساء.",
+   "start": 152.66,
+   "end": 154.62
+  },
+  {
+   "n": 37,
+   "speaker": "Anna",
+   "en": "Ich lade es. Und wenn ich mich verfahre?",
+   "ar": "سأشحنه. وإذا ضللت الطريق؟",
+   "start": 154.97,
+   "end": 158.25
+  },
+  {
+   "n": 38,
+   "speaker": "Jonas",
+   "en": "Dann fragst du jemanden. Fragen ist kostenlos.",
+   "ar": "حينها تسألين أحداً. السؤال لا يكلّف شيئاً.",
+   "start": 158.6,
+   "end": 161.96
+  },
+  {
+   "n": 39,
+   "speaker": "Anna",
+   "en": "Fragen ist kostenlos. Das ist ein guter Satz.",
+   "ar": "السؤال لا يكلّف شيئاً. هذه جملة جيدة.",
+   "start": 162.31,
+   "end": 165.79
+  },
+  {
+   "n": 40,
+   "speaker": "Jonas",
+   "en": "Und fahr langsam. Du hast Zeit.",
+   "ar": "وسيري على مهل. لديك وقت.",
+   "start": 166.14,
+   "end": 168.82
+  },
+  {
+   "n": 41,
+   "speaker": "Anna",
+   "en": "Langsam. Ich habe Zeit.",
+   "ar": "على مهل. لدي وقت.",
+   "start": 169.17,
+   "end": 171.73
+  },
+  {
+   "n": 42,
+   "speaker": "Jonas",
+   "en": "Viel Glück, Anna.",
+   "ar": "حظاً سعيداً يا آنا.",
+   "start": 172.08,
+   "end": 173.76
+  },
+  {
+   "n": 43,
+   "speaker": "Anna",
+   "en": "Danke. Ich erzähle dir heute Abend alles.",
+   "ar": "شكراً. سأحكي لك كل شيء هذا المساء.",
+   "start": 174.76,
+   "end": 178.6
+  },
+  {
+   "n": 44,
+   "speaker": "Anna",
+   "en": "Das war der erste Teil. Hören wir die wichtigen Sätze noch einmal.",
+   "ar": "كان هذا الجزء الأول. لنسمع الجمل المهمة مرة أخرى.",
+   "start": 178.95,
+   "end": 183.63
+  },
+  {
+   "n": 45,
+   "speaker": "Anna",
+   "en": "Ich habe ein Fahrrad gekauft.",
+   "ar": "اشتريت دراجة.",
+   "start": 183.98,
+   "end": 186.46
+  },
+  {
+   "n": 46,
+   "speaker": "Anna",
+   "en": "Ich fahre geradeaus bis zur Ampel.",
+   "ar": "أسير إلى الأمام حتى إشارة المرور.",
+   "start": 186.81,
+   "end": 189.85
+  },
+  {
+   "n": 47,
+   "speaker": "Anna",
+   "en": "Dann biegst du links ab.",
+   "ar": "ثم تنعطف يساراً.",
+   "start": 190.2,
+   "end": 192.64
+  },
+  {
+   "n": 48,
+   "speaker": "Anna",
+   "en": "Nach der Brücke kommt eine Kreuzung.",
+   "ar": "بعد الجسر يأتي تقاطع.",
+   "start": 192.99,
+   "end": 195.83
+  },
+  {
+   "n": 49,
+   "speaker": "Anna",
+   "en": "«Abbiegen» heißt: die Richtung ändern. Ich biege links ab.",
+   "ar": "«abbiegen» تعني: تغيّر الاتجاه. أنا أنعطف يساراً.",
+   "start": 196.18,
+   "end": 201.66
+  },
+  {
+   "n": 50,
+   "speaker": "Anna",
+   "en": "«Geradeaus» heißt: immer weiter, nicht links, nicht rechts.",
+   "ar": "«geradeaus» تعني: إلى الأمام دائماً، لا يساراً ولا يميناً.",
+   "start": 202.01,
+   "end": 207.49
+  },
+  {
+   "n": 51,
+   "speaker": "Anna",
+   "en": "Fragen ist kostenlos.",
+   "ar": "السؤال لا يكلّف شيئاً.",
+   "start": 207.84,
+   "end": 210.2
+  },
+  {
+   "n": 52,
+   "speaker": "Anna",
+   "en": "Und fahr langsam. Du hast Zeit.",
+   "ar": "وسر على مهل. لديك وقت.",
+   "start": 211.2,
+   "end": 213.8
+  },
+  {
+   "n": 53,
+   "speaker": "Jonas",
+   "en": "Anna? Wo bist du? Du bist spät.",
+   "ar": "آنا؟ أين أنت؟ لقد تأخرت.",
+   "start": 214.15,
+   "end": 217.63
+  },
+  {
+   "n": 54,
+   "speaker": "Anna",
+   "en": "Jonas, ich habe mich verfahren.",
+   "ar": "يوناس، لقد ضللت الطريق.",
+   "start": 217.98,
+   "end": 220.38
+  },
+  {
+   "n": 55,
+   "speaker": "Jonas",
+   "en": "Was? Wo bist du?",
+   "ar": "ماذا؟ أين أنت؟",
+   "start": 220.73,
+   "end": 223.09
+  },
+  {
+   "n": 56,
+   "speaker": "Anna",
+   "en": "Ich weiß es nicht. Ich stehe an einer großen Kreuzung.",
+   "ar": "لا أعرف. أقف عند تقاطع كبير.",
+   "start": 223.44,
+   "end": 227.4
+  },
+  {
+   "n": 57,
+   "speaker": "Jonas",
+   "en": "Was siehst du?",
+   "ar": "ماذا ترين؟",
+   "start": 227.75,
+   "end": 229.15
+  },
+  {
+   "n": 58,
+   "speaker": "Anna",
+   "en": "Eine Kirche. Und ein Café. Und viele Autos.",
+   "ar": "كنيسة. ومقهى. وسيارات كثيرة.",
+   "start": 229.5,
+   "end": 235.02
+  },
+  {
+   "n": 59,
+   "speaker": "Jonas",
+   "en": "Hast du die Brücke gesehen?",
+   "ar": "هل رأيت الجسر؟",
+   "start": 235.37,
+   "end": 237.05
+  },
+  {
+   "n": 60,
+   "speaker": "Anna",
+   "en": "Welche Brücke? Ich bin nicht über eine Brücke gefahren.",
+   "ar": "أي جسر؟ لم أمرّ فوق أي جسر.",
+   "start": 237.4,
+   "end": 241.2
+  },
+  {
+   "n": 61,
+   "speaker": "Jonas",
+   "en": "Dann bist du zu früh abgebogen.",
+   "ar": "إذاً انعطفت مبكراً جداً.",
+   "start": 241.55,
+   "end": 243.87
+  },
+  {
+   "n": 62,
+   "speaker": "Anna",
+   "en": "Es gab eine Baustelle. Die Straße war zu.",
+   "ar": "كانت هناك ورشة بناء. كان الشارع مغلقاً.",
+   "start": 244.22,
+   "end": 247.54
+  },
+  {
+   "n": 63,
+   "speaker": "Jonas",
+   "en": "Ah, die Baustelle. Deshalb.",
+   "ar": "آه، ورشة البناء. لهذا السبب.",
+   "start": 247.89,
+   "end": 250.73
+  },
+  {
+   "n": 64,
+   "speaker": "Anna",
+   "en": "Ich bin rechts gefahren. Dann war ich in einer kleinen Straße.",
+   "ar": "سرت إلى اليمين. ثم وجدت نفسي في شارع صغير.",
+   "start": 251.08,
+   "end": 255.64
+  },
+  {
+   "n": 65,
+   "speaker": "Jonas",
+   "en": "Und dann?",
+   "ar": "ثم ماذا؟",
+   "start": 255.99,
+   "end": 257.23
+  },
+  {
+   "n": 66,
+   "speaker": "Anna",
+   "en": "Dann habe ich gefragt. Eine Frau hat mir den Weg gezeigt.",
+   "ar": "ثم سألت. أرشدتني امرأة إلى الطريق.",
+   "start": 257.58,
+   "end": 262.1
+  },
+  {
+   "n": 67,
+   "speaker": "Jonas",
+   "en": "Und? Wo bist du jetzt?",
+   "ar": "وماذا؟ أين أنت الآن؟",
+   "start": 262.45,
+   "end": 264.81
+  },
+  {
+   "n": 68,
+   "speaker": "Anna",
+   "en": "Ich glaube, ich bin in der Nähe. Aber ich sehe die Firma nicht.",
+   "ar": "أظن أنني قريبة. لكنني لا أرى الشركة.",
+   "start": 265.16,
+   "end": 269.88
+  },
+  {
+   "n": 69,
+   "speaker": "Jonas",
+   "en": "Wie heißt die Straße?",
+   "ar": "ما اسم الشارع؟",
+   "start": 270.23,
+   "end": 272.67
+  },
+  {
+   "n": 70,
+   "speaker": "Anna",
+   "en": "Ich lese das Schild. «Lindenweg».",
+   "ar": "أقرأ اللافتة. «Lindenweg».",
+   "start": 273.02,
+   "end": 276.58
+  },
+  {
+   "n": 71,
+   "speaker": "Jonas",
+   "en": "Lindenweg? Der ist hinter dem Bahnhof. Du bist weit weg.",
+   "ar": "«Lindenweg»؟ إنه خلف محطة القطار. أنت بعيدة.",
+   "start": 276.93,
+   "end": 281.81
+  },
+  {
+   "n": 72,
+   "speaker": "Anna",
+   "en": "Wie weit?",
+   "ar": "كم أنا بعيدة؟",
+   "start": 282.16,
+   "end": 283.56
+  },
+  {
+   "n": 73,
+   "speaker": "Jonas",
+   "en": "Zehn Minuten mit dem Fahrrad. Vielleicht fünfzehn.",
+   "ar": "عشر دقائق بالدراجة. ربما خمس عشرة.",
+   "start": 283.91,
+   "end": 287.47
+  },
+  {
+   "n": 74,
+   "speaker": "Anna",
+   "en": "Mein Akku ist leer. Das Handy geht gleich aus.",
+   "ar": "بطاريتي فارغة. الهاتف سينطفئ بعد قليل.",
+   "start": 287.82,
+   "end": 291.66
+  },
+  {
+   "n": 75,
+   "speaker": "Jonas",
+   "en": "Dann fahr zum Bahnhof. Dort kennst du dich aus.",
+   "ar": "إذاً اذهبي إلى المحطة. هناك تعرفين الطرق.",
+   "start": 292.01,
+   "end": 295.77
+  },
+  {
+   "n": 76,
+   "speaker": "Anna",
+   "en": "Zum Bahnhof. Ja. Das kenne ich.",
+   "ar": "إلى المحطة. نعم. هذا المكان أعرفه.",
+   "start": 296.12,
+   "end": 298.84
+  },
+  {
+   "n": 77,
+   "speaker": "Jonas",
+   "en": "Und Anna? Es ist nicht schlimm.",
+   "ar": "ويا آنا؟ الأمر ليس سيئاً.",
+   "start": 299.19,
+   "end": 301.79
+  },
+  {
+   "n": 78,
+   "speaker": "Anna",
+   "en": "Ich weiß. Ich bin nur müde.",
+   "ar": "أعرف. أنا متعبة فقط.",
+   "start": 302.79,
+   "end": 305.55
+  },
+  {
+   "n": 79,
+   "speaker": "Anna",
+   "en": "Das war der zweite Teil. Die wichtigen Sätze noch einmal.",
+   "ar": "كان هذا الجزء الثاني. الجمل المهمة مرة أخرى.",
+   "start": 305.9,
+   "end": 310.22
+  },
+  {
+   "n": 80,
+   "speaker": "Anna",
+   "en": "Ich habe mich verfahren.",
+   "ar": "لقد ضللت الطريق.",
+   "start": 310.57,
+   "end": 312.49
+  },
+  {
+   "n": 81,
+   "speaker": "Anna",
+   "en": "Wo bist du?",
+   "ar": "أين أنت؟",
+   "start": 312.84,
+   "end": 314.28
+  },
+  {
+   "n": 82,
+   "speaker": "Anna",
+   "en": "Ich stehe an einer großen Kreuzung.",
+   "ar": "أقف عند تقاطع كبير.",
+   "start": 314.63,
+   "end": 317.55
+  },
+  {
+   "n": 83,
+   "speaker": "Anna",
+   "en": "Es gab eine Baustelle. Die Straße war zu.",
+   "ar": "كانت هناك ورشة بناء. كان الشارع مغلقاً.",
+   "start": 317.9,
+   "end": 321.3
+  },
+  {
+   "n": 84,
+   "speaker": "Anna",
+   "en": "Dann habe ich gefragt.",
+   "ar": "ثم سألت.",
+   "start": 321.65,
+   "end": 323.89
+  },
+  {
+   "n": 85,
+   "speaker": "Anna",
+   "en": "Eine Frau hat mir den Weg gezeigt.",
+   "ar": "أرشدتني امرأة إلى الطريق.",
+   "start": 324.24,
+   "end": 327.04
+  },
+  {
+   "n": 86,
+   "speaker": "Anna",
+   "en": "«Sich verfahren» heißt: den Weg verlieren. Ich habe mich verfahren.",
+   "ar": "«sich verfahren» تعني: يضلّ الطريق. لقد ضللت الطريق.",
+   "start": 327.39,
+   "end": 332.63
+  },
+  {
+   "n": 87,
+   "speaker": "Anna",
+   "en": "Mein Akku ist leer.",
+   "ar": "بطاريتي فارغة.",
+   "start": 332.98,
+   "end": 334.86
+  },
+  {
+   "n": 88,
+   "speaker": "Anna",
+   "en": "Es ist nicht schlimm.",
+   "ar": "الأمر ليس سيئاً.",
+   "start": 335.86,
+   "end": 337.34
+  },
+  {
+   "n": 89,
+   "speaker": "Jonas",
+   "en": "Endlich! Wie geht es dir?",
+   "ar": "أخيراً! كيف حالك؟",
+   "start": 337.69,
+   "end": 340.13
+  },
+  {
+   "n": 90,
+   "speaker": "Anna",
+   "en": "Ich bin da. Nach fünfzig Minuten.",
+   "ar": "وصلت. بعد خمسين دقيقة.",
+   "start": 340.48,
+   "end": 343.8
+  },
+  {
+   "n": 91,
+   "speaker": "Jonas",
+   "en": "Fünfzig Minuten für einen Weg von zwanzig Minuten.",
+   "ar": "خمسون دقيقة لطريق مدته عشرون دقيقة.",
+   "start": 344.15,
+   "end": 348.75
+  },
+  {
+   "n": 92,
+   "speaker": "Anna",
+   "en": "Ja. Aber ich bin angekommen.",
+   "ar": "نعم. لكنني وصلت.",
+   "start": 349.1,
+   "end": 351.66
+  },
+  {
+   "n": 93,
+   "speaker": "Jonas",
+   "en": "Was ist passiert?",
+   "ar": "ماذا حدث؟",
+   "start": 352.01,
+   "end": 353.73
+  },
+  {
+   "n": 94,
+   "speaker": "Anna",
+   "en": "Die Baustelle war das Problem. Und mein Akku.",
+   "ar": "ورشة البناء كانت المشكلة. وبطاريتي.",
+   "start": 354.08,
+   "end": 357.76
+  },
+  {
+   "n": 95,
+   "speaker": "Jonas",
+   "en": "Und die Frau?",
+   "ar": "والمرأة؟",
+   "start": 358.11,
+   "end": 359.79
+  },
+  {
+   "n": 96,
+   "speaker": "Anna",
+   "en": "Sie war sehr freundlich. Sie hat gesagt: «Fahren Sie geradeaus, dann links.»",
+   "ar": "كانت لطيفة جداً. قالت: «سيروا إلى الأمام، ثم يساراً.»",
+   "start": 360.14,
+   "end": 366.78
+  },
+  {
+   "n": 97,
+   "speaker": "Jonas",
+   "en": "Und dann?",
+   "ar": "ثم ماذا؟",
+   "start": 367.13,
+   "end": 368.25
+  },
+  {
+   "n": 98,
+   "speaker": "Anna",
+   "en": "Dann war ich am Bahnhof. Von dort kenne ich den Weg.",
+   "ar": "ثم وصلت إلى المحطة. من هناك أعرف الطريق.",
+   "start": 368.6,
+   "end": 372.48
+  },
+  {
+   "n": 99,
+   "speaker": "Jonas",
+   "en": "Du hast also gefragt.",
+   "ar": "إذاً أنت سألت.",
+   "start": 372.83,
+   "end": 375.03
+  },
+  {
+   "n": 100,
+   "speaker": "Anna",
+   "en": "Ich habe dreimal gefragt. Drei verschiedene Menschen.",
+   "ar": "سألت ثلاث مرات. ثلاثة أشخاص مختلفين.",
+   "start": 375.38,
+   "end": 379.58
+  },
+  {
+   "n": 101,
+   "speaker": "Jonas",
+   "en": "Und alle waren freundlich?",
+   "ar": "وهل كان الجميع لطفاء؟",
+   "start": 379.93,
+   "end": 382.17
+  },
+  {
+   "n": 102,
+   "speaker": "Anna",
+   "en": "Fast alle. Ein Mann hat nur genickt.",
+   "ar": "الجميع تقريباً. رجل واحد أومأ برأسه فقط.",
+   "start": 382.52,
+   "end": 385.84
+  },
+  {
+   "n": 103,
+   "speaker": "Jonas",
+   "en": "Genickt?",
+   "ar": "أومأ برأسه؟",
+   "start": 386.19,
+   "end": 387.43
+  },
+  {
+   "n": 104,
+   "speaker": "Anna",
+   "en": "Ja. Er hat nach rechts gezeigt und nichts gesagt.",
+   "ar": "نعم. أشار إلى اليمين ولم يقل شيئاً.",
+   "start": 387.78,
+   "end": 391.7
+  },
+  {
+   "n": 105,
+   "speaker": "Jonas",
+   "en": "Das ist auch eine Antwort.",
+   "ar": "هذه إجابة أيضاً.",
+   "start": 392.05,
+   "end": 394.01
+  },
+  {
+   "n": 106,
+   "speaker": "Anna",
+   "en": "Ich habe es verstanden. Zwei Minuten später war ich da.",
+   "ar": "لقد فهمتها. وبعد دقيقتين كنت هناك.",
+   "start": 394.36,
+   "end": 398.36
+  },
+  {
+   "n": 107,
+   "speaker": "Jonas",
+   "en": "Und das Fahrrad?",
+   "ar": "والدراجة؟",
+   "start": 398.71,
+   "end": 400.31
+  },
+  {
+   "n": 108,
+   "speaker": "Anna",
+   "en": "Es fährt gut. Nur der Reifen ist weich.",
+   "ar": "تسير جيداً. فقط الإطار ناعم.",
+   "start": 400.66,
+   "end": 404.06
+  },
+  {
+   "n": 109,
+   "speaker": "Jonas",
+   "en": "Dann pumpst du ihn morgen auf.",
+   "ar": "إذاً تنفخينه غداً.",
+   "start": 404.41,
+   "end": 406.49
+  },
+  {
+   "n": 110,
+   "speaker": "Anna",
+   "en": "Morgen. Heute trinke ich erst einen Kaffee.",
+   "ar": "غداً. أما اليوم فسأشرب قهوة أولاً.",
+   "start": 406.84,
+   "end": 410.24
+  },
+  {
+   "n": 111,
+   "speaker": "Jonas",
+   "en": "Du hast es geschafft, Anna.",
+   "ar": "لقد نجحت يا آنا.",
+   "start": 410.59,
+   "end": 412.75
+  },
+  {
+   "n": 112,
+   "speaker": "Anna",
+   "en": "Ich habe mich verfahren, aber ich bin angekommen.",
+   "ar": "ضللت الطريق، لكنني وصلت.",
+   "start": 413.1,
+   "end": 417.38
+  },
+  {
+   "n": 113,
+   "speaker": "Jonas",
+   "en": "Das ist der Satz des Tages.",
+   "ar": "هذه جملة اليوم.",
+   "start": 417.73,
+   "end": 420.17
+  },
+  {
+   "n": 114,
+   "speaker": "Anna",
+   "en": "Fragen ist besser als Angst. Und besser als ein leeres Navi.",
+   "ar": "السؤال أفضل من الخوف. وأفضل من ملاحة فارغة.",
+   "start": 420.52,
+   "end": 425.32
+  },
+  {
+   "n": 115,
+   "speaker": "Jonas",
+   "en": "Und beim nächsten Mal?",
+   "ar": "وفي المرة القادمة؟",
+   "start": 425.67,
+   "end": 427.71
+  },
+  {
+   "n": 116,
+   "speaker": "Anna",
+   "en": "Beim nächsten Mal nehme ich den Weg über die Brücke.",
+   "ar": "في المرة القادمة سآخذ الطريق عبر الجسر.",
+   "start": 428.06,
+   "end": 431.22
+  },
+  {
+   "n": 117,
+   "speaker": "Jonas",
+   "en": "Gut. Und jetzt trinken wir Kaffee.",
+   "ar": "جيد. والآن نشرب القهوة.",
+   "start": 432.22,
+   "end": 435.02
+  },
+  {
+   "n": 118,
+   "speaker": "Anna",
+   "en": "Das war der dritte Teil. Die wichtigen Sätze noch einmal.",
+   "ar": "كان هذا الجزء الثالث. الجمل المهمة مرة أخرى.",
+   "start": 435.37,
+   "end": 439.69
+  },
+  {
+   "n": 119,
+   "speaker": "Anna",
+   "en": "Ich bin angekommen.",
+   "ar": "لقد وصلت.",
+   "start": 440.04,
+   "end": 441.8
+  },
+  {
+   "n": 120,
+   "speaker": "Anna",
+   "en": "Fünfzig Minuten für einen Weg von zwanzig Minuten.",
+   "ar": "خمسون دقيقة لطريق مدته عشرون دقيقة.",
+   "start": 442.15,
+   "end": 446.51
+  },
+  {
+   "n": 121,
+   "speaker": "Anna",
+   "en": "Ich habe dreimal gefragt.",
+   "ar": "سألت ثلاث مرات.",
+   "start": 446.86,
+   "end": 449.14
+  },
+  {
+   "n": 122,
+   "speaker": "Anna",
+   "en": "Fast alle waren freundlich.",
+   "ar": "كان الجميع تقريباً لطفاء.",
+   "start": 449.49,
+   "end": 452.01
+  },
+  {
+   "n": 123,
+   "speaker": "Anna",
+   "en": "Fragen ist besser als Angst.",
+   "ar": "السؤال أفضل من الخوف.",
+   "start": 452.36,
+   "end": 455.12
+  },
+  {
+   "n": 124,
+   "speaker": "Anna",
+   "en": "«Ankommen» heißt: am Ziel sein. Ich bin angekommen.",
+   "ar": "«ankommen» تعني: يكون عند الهدف. لقد وصلت.",
+   "start": 455.47,
+   "end": 460.19
+  },
+  {
+   "n": 125,
+   "speaker": "Anna",
+   "en": "«Nicken» heißt: mit dem Kopf «ja» sagen.",
+   "ar": "«nicken» تعني: يقول «نعم» بحركة الرأس.",
+   "start": 460.54,
+   "end": 464.02
+  },
+  {
+   "n": 126,
+   "speaker": "Anna",
+   "en": "Ich habe mich verfahren, aber ich bin angekommen.",
+   "ar": "ضللت الطريق، لكنني وصلت.",
+   "start": 464.37,
+   "end": 468.25
+  },
+  {
+   "n": 127,
+   "speaker": "Anna",
+   "en": "Beim nächsten Mal nehme ich den Weg über die Brücke.",
+   "ar": "في المرة القادمة سآخذ الطريق عبر الجسر.",
+   "start": 469.25,
+   "end": 472.97
+  },
+  {
+   "n": 128,
+   "speaker": "Anna",
+   "en": "Jetzt eine kurze Übung zum Hören. Zuerst langsam.",
+   "ar": "الآن تمرين قصير على الاستماع. أولاً ببطء.",
+   "start": 473.32,
+   "end": 478.36
+  },
+  {
+   "n": 129,
+   "speaker": "Jonas",
+   "en": "Was hat Anna gekauft?",
+   "ar": "ماذا اشترت آنا؟",
+   "start": 478.71,
+   "end": 481.03
+  },
+  {
+   "n": 130,
+   "speaker": "Anna",
+   "en": "Ein Fahrrad. Ein gebrauchtes Fahrrad.",
+   "ar": "دراجة. دراجة مستعملة.",
+   "start": 481.38,
+   "end": 484.98
+  },
+  {
+   "n": 131,
+   "speaker": "Jonas",
+   "en": "Warum ist sie zu spät?",
+   "ar": "لماذا تأخرت؟",
+   "start": 485.33,
+   "end": 487.65
+  },
+  {
+   "n": 132,
+   "speaker": "Anna",
+   "en": "Sie hat sich verfahren.",
+   "ar": "لقد ضلّت الطريق.",
+   "start": 488.0,
+   "end": 489.92
+  },
+  {
+   "n": 133,
+   "speaker": "Jonas",
+   "en": "Was war das Problem?",
+   "ar": "ما كانت المشكلة؟",
+   "start": 490.27,
+   "end": 492.59
+  },
+  {
+   "n": 134,
+   "speaker": "Anna",
+   "en": "Eine Baustelle und ein leerer Akku.",
+   "ar": "ورشة بناء وبطارية فارغة.",
+   "start": 493.59,
+   "end": 497.07
+  },
+  {
+   "n": 135,
+   "speaker": "Anna",
+   "en": "Und jetzt noch einmal, etwas schneller.",
+   "ar": "والآن مرة أخرى، أسرع قليلاً.",
+   "start": 497.42,
+   "end": 500.06
+  },
+  {
+   "n": 136,
+   "speaker": "Jonas",
+   "en": "Was hat Anna gekauft?",
+   "ar": "ماذا اشترت آنا؟",
+   "start": 500.41,
+   "end": 502.41
+  },
+  {
+   "n": 137,
+   "speaker": "Anna",
+   "en": "Ein Fahrrad. Ein gebrauchtes Fahrrad.",
+   "ar": "دراجة. دراجة مستعملة.",
+   "start": 502.76,
+   "end": 506.16
+  },
+  {
+   "n": 138,
+   "speaker": "Jonas",
+   "en": "Warum ist sie zu spät?",
+   "ar": "لماذا تأخرت؟",
+   "start": 506.51,
+   "end": 508.95
+  },
+  {
+   "n": 139,
+   "speaker": "Anna",
+   "en": "Sie hat sich verfahren.",
+   "ar": "لقد ضلّت الطريق.",
+   "start": 509.3,
+   "end": 511.22
+  },
+  {
+   "n": 140,
+   "speaker": "Jonas",
+   "en": "Was war das Problem?",
+   "ar": "ما كانت المشكلة؟",
+   "start": 511.57,
+   "end": 513.41
+  },
+  {
+   "n": 141,
+   "speaker": "Anna",
+   "en": "Eine Baustelle und ein leerer Akku.",
+   "ar": "ورشة بناء وبطارية فارغة.",
+   "start": 514.41,
+   "end": 517.97
+  },
+  {
+   "n": 142,
+   "speaker": "Anna",
+   "en": "Schnelle Wiederholung. Vier Fragen zur Geschichte, und ihr antwortet laut.",
+   "ar": "تكرار سريع. أربعة أسئلة عن القصة، وأنتم تجيبون بصوت عالٍ.",
+   "start": 518.32,
+   "end": 523.84
+  },
+  {
+   "n": 143,
+   "speaker": "Anna",
+   "en": "Wohin will Anna fahren? Ihre Runde.",
+   "ar": "إلى أين تريد آنا أن تذهب؟ دوركم.",
+   "start": 524.19,
+   "end": 528.11
+  },
+  {
+   "n": 144,
+   "speaker": "Anna",
+   "en": "Zur Arbeit.",
+   "ar": "إلى العمل.",
+   "start": 533.79,
+   "end": 535.15
+  },
+  {
+   "n": 145,
+   "speaker": "Anna",
+   "en": "Warum ist die Straße zu? Ihre Runde.",
+   "ar": "لماذا الشارع مغلق؟ دوركم.",
+   "start": 535.5,
+   "end": 538.86
+  },
+  {
+   "n": 146,
+   "speaker": "Anna",
+   "en": "Es gibt eine Baustelle.",
+   "ar": "هناك ورشة بناء.",
+   "start": 544.54,
+   "end": 546.58
+  },
+  {
+   "n": 147,
+   "speaker": "Anna",
+   "en": "Wer zeigt Anna den Weg? Ihre Runde.",
+   "ar": "من يرشد آنا إلى الطريق؟ دوركم.",
+   "start": 546.93,
+   "end": 550.29
+  },
+  {
+   "n": 148,
+   "speaker": "Anna",
+   "en": "Eine Frau an der Kreuzung.",
+   "ar": "امرأة عند التقاطع.",
+   "start": 555.97,
+   "end": 558.25
+  },
+  {
+   "n": 149,
+   "speaker": "Anna",
+   "en": "Wie lange braucht Anna? Ihre Runde.",
+   "ar": "كم تحتاج آنا من الوقت؟ دوركم.",
+   "start": 558.6,
+   "end": 561.68
+  },
+  {
+   "n": 150,
+   "speaker": "Anna",
+   "en": "Fünfzig Minuten.",
+   "ar": "خمسون دقيقة.",
+   "start": 562.68,
+   "end": 564.8
+  },
+  {
+   "n": 151,
+   "speaker": "Anna",
+   "en": "Ein letzter Punkt: «abbiegen», «anhalten» und die Richtung. Hört die Beispiele.",
+   "ar": "نقطة أخيرة: «abbiegen» و«anhalten» والاتجاه. استمعوا إلى الأمثلة.",
+   "start": 565.15,
+   "end": 571.87
+  },
+  {
+   "n": 152,
+   "speaker": "Anna",
+   "en": "Ich biege links ab. Ich bin links abgebogen.",
+   "ar": "أنعطف يساراً. لقد انعطفت يساراً.",
+   "start": 572.22,
+   "end": 576.46
+  },
+  {
+   "n": 153,
+   "speaker": "Anna",
+   "en": "Ich halte an der Ampel an. Ich habe an der Ampel angehalten.",
+   "ar": "أتوقف عند إشارة المرور. لقد توقفت عند إشارة المرور.",
+   "start": 576.81,
+   "end": 582.77
+  },
+  {
+   "n": 154,
+   "speaker": "Anna",
+   "en": "Ich fahre in die Stadt. Ich bin in der Stadt.",
+   "ar": "أدخل إلى المدينة. أنا في المدينة.",
+   "start": 583.12,
+   "end": 587.4
+  },
+  {
+   "n": 155,
+   "speaker": "Anna",
+   "en": "«Abbiegen» und «anhalten» sind trennbar: ich biege ab, ich halte an.",
+   "ar": "«abbiegen» و«anhalten» فعلان منفصلان: أنعطف، وأتوقف.",
+   "start": 587.75,
+   "end": 594.23
+  },
+  {
+   "n": 156,
+   "speaker": "Anna",
+   "en": "Richtung braucht den Akkusativ: in die Stadt. Ort braucht den Dativ: in der Stadt.",
+   "ar": "الاتجاه يحتاج حالة النصب: إلى المدينة. المكان يحتاج حالة الجر: في المدينة.",
+   "start": 594.58,
+   "end": 602.74
+  },
+  {
+   "n": 157,
+   "speaker": "Anna",
+   "en": "Achtung: «abbiegen» ist stark. Ich bog ab, ich bin abgebogen.",
+   "ar": "انتبهوا: «abbiegen» فعل شاذ. انعطفت، وقد انعطفت.",
+   "start": 603.74,
+   "end": 610.18
+  },
+  {
+   "n": 158,
+   "speaker": "Anna",
+   "en": "Acht Sätze zum Schluss. Sprecht nach, ohne zu lesen.",
+   "ar": "ثماني جمل في الختام. كرّروا دون أن تقرؤوا.",
+   "start": 610.53,
+   "end": 615.17
+  },
+  {
+   "n": 159,
+   "speaker": "Anna",
+   "en": "Ich habe ein Fahrrad gekauft.",
+   "ar": "اشتريت دراجة.",
+   "start": 615.52,
+   "end": 618.16
+  },
+  {
+   "n": 160,
+   "speaker": "Anna",
+   "en": "Ich fahre geradeaus bis zur Ampel.",
+   "ar": "أسير إلى الأمام حتى إشارة المرور.",
+   "start": 618.51,
+   "end": 621.71
+  },
+  {
+   "n": 161,
+   "speaker": "Anna",
+   "en": "Dann biegst du links ab.",
+   "ar": "ثم تنعطف يساراً.",
+   "start": 622.06,
+   "end": 624.06
+  },
+  {
+   "n": 162,
+   "speaker": "Anna",
+   "en": "Ich habe mich verfahren.",
+   "ar": "لقد ضللت الطريق.",
+   "start": 624.41,
+   "end": 626.49
+  },
+  {
+   "n": 163,
+   "speaker": "Anna",
+   "en": "Eine Frau hat mir den Weg gezeigt.",
+   "ar": "أرشدتني امرأة إلى الطريق.",
+   "start": 626.84,
+   "end": 629.4
+  },
+  {
+   "n": 164,
+   "speaker": "Anna",
+   "en": "Ich habe dreimal gefragt.",
+   "ar": "سألت ثلاث مرات.",
+   "start": 629.75,
+   "end": 631.87
+  },
+  {
+   "n": 165,
+   "speaker": "Anna",
+   "en": "Ich habe mich verfahren, aber ich bin angekommen.",
+   "ar": "ضللت الطريق، لكنني وصلت.",
+   "start": 632.22,
+   "end": 636.1
+  },
+  {
+   "n": 166,
+   "speaker": "Anna",
+   "en": "Fragen ist besser als Angst.",
+   "ar": "السؤال أفضل من الخوف.",
+   "start": 637.1,
+   "end": 640.14
+  },
+  {
+   "n": 167,
+   "speaker": "Anna",
+   "en": "Letzte Übung: sechs Sätze über Wege und Richtungen.",
+   "ar": "التمرين الأخير: ست جمل عن الطرق والاتجاهات.",
+   "start": 640.49,
+   "end": 644.93
+  },
+  {
+   "n": 168,
+   "speaker": "Anna",
+   "en": "Gehen Sie geradeaus bis zur Kreuzung.",
+   "ar": "سيروا إلى الأمام حتى التقاطع.",
+   "start": 645.28,
+   "end": 648.36
+  },
+  {
+   "n": 169,
+   "speaker": "Anna",
+   "en": "Biegen Sie nach der Brücke rechts ab.",
+   "ar": "انعطفوا يميناً بعد الجسر.",
+   "start": 648.71,
+   "end": 651.71
+  },
+  {
+   "n": 170,
+   "speaker": "Anna",
+   "en": "Die Firma ist auf der linken Seite.",
+   "ar": "الشركة على الجانب الأيسر.",
+   "start": 652.06,
+   "end": 655.02
+  },
+  {
+   "n": 171,
+   "speaker": "Anna",
+   "en": "Ich fahre mit dem Fahrrad zur Arbeit.",
+   "ar": "أذهب إلى العمل بالدراجة.",
+   "start": 655.37,
+   "end": 658.93
+  },
+  {
+   "n": 172,
+   "speaker": "Anna",
+   "en": "Ohne Navi frage ich die Menschen auf der Straße.",
+   "ar": "بدون ملاحة أسأل الناس في الشارع.",
+   "start": 659.28,
+   "end": 662.72
+  },
+  {
+   "n": 173,
+   "speaker": "Anna",
+   "en": "Fragen ist besser als ein leerer Akku.",
+   "ar": "السؤال أفضل من بطارية فارغة.",
+   "start": 663.72,
+   "end": 667.2
+  },
+  {
+   "n": 174,
+   "speaker": "Anna",
+   "en": "Zehn Sätze, und ihr sprecht jeden Satz zweimal nach. Zuerst langsam.",
+   "ar": "عشر جمل، وستكرّرون كل جملة مرتين. أولاً ببطء.",
+   "start": 667.55,
+   "end": 673.79
+  },
+  {
+   "n": 175,
+   "speaker": "Anna",
+   "en": "Nummer eins. Ich habe ein Fahrrad gekauft.",
+   "ar": "الجملة الأولى: اشتريت دراجة.",
+   "start": 674.14,
+   "end": 678.22
+  },
+  {
+   "n": 176,
+   "speaker": "Anna",
+   "en": "Noch einmal: Ich habe ein Fahrrad gekauft. Ihre Runde.",
+   "ar": "ومرة أخرى: اشتريت دراجة. دوركم.",
+   "start": 678.57,
+   "end": 683.65
+  },
+  {
+   "n": 177,
+   "speaker": "Anna",
+   "en": "Nummer zwei. Ich fahre geradeaus bis zur Ampel.",
+   "ar": "الجملة الثانية: أسير إلى الأمام حتى إشارة المرور.",
+   "start": 689.33,
+   "end": 693.97
+  },
+  {
+   "n": 178,
+   "speaker": "Anna",
+   "en": "Noch einmal: Ich fahre geradeaus bis zur Ampel. Ihre Runde.",
+   "ar": "ومرة أخرى: أسير إلى الأمام حتى إشارة المرور. دوركم.",
+   "start": 694.32,
+   "end": 700.56
+  },
+  {
+   "n": 179,
+   "speaker": "Anna",
+   "en": "Nummer drei. Dann biegst du links ab.",
+   "ar": "الجملة الثالثة: ثم تنعطف يساراً.",
+   "start": 706.24,
+   "end": 709.48
+  },
+  {
+   "n": 180,
+   "speaker": "Anna",
+   "en": "Noch einmal: Dann biegst du links ab. Ihre Runde.",
+   "ar": "ومرة أخرى: ثم تنعطف يساراً. دوركم.",
+   "start": 709.83,
+   "end": 714.87
+  },
+  {
+   "n": 181,
+   "speaker": "Anna",
+   "en": "Nummer vier. Nach der Brücke kommt eine Kreuzung.",
+   "ar": "الجملة الرابعة: بعد الجسر يأتي تقاطع.",
+   "start": 720.55,
+   "end": 724.99
+  },
+  {
+   "n": 182,
+   "speaker": "Anna",
+   "en": "Noch einmal: Nach der Brücke kommt eine Kreuzung. Ihre Runde.",
+   "ar": "ومرة أخرى: بعد الجسر يأتي تقاطع. دوركم.",
+   "start": 725.34,
+   "end": 731.38
+  },
+  {
+   "n": 183,
+   "speaker": "Anna",
+   "en": "Nummer fünf. Ich habe mich verfahren.",
+   "ar": "الجملة الخامسة: لقد ضللت الطريق.",
+   "start": 737.06,
+   "end": 740.5
+  },
+  {
+   "n": 184,
+   "speaker": "Anna",
+   "en": "Noch einmal: Ich habe mich verfahren. Ihre Runde.",
+   "ar": "ومرة أخرى: لقد ضللت الطريق. دوركم.",
+   "start": 740.85,
+   "end": 745.65
+  },
+  {
+   "n": 185,
+   "speaker": "Anna",
+   "en": "Nummer sechs. Ich stehe an einer großen Kreuzung.",
+   "ar": "الجملة السادسة: أقف عند تقاطع كبير.",
+   "start": 751.33,
+   "end": 755.61
+  },
+  {
+   "n": 186,
+   "speaker": "Anna",
+   "en": "Noch einmal: Ich stehe an einer großen Kreuzung. Ihre Runde.",
+   "ar": "ومرة أخرى: أقف عند تقاطع كبير. دوركم.",
+   "start": 755.96,
+   "end": 761.68
+  },
+  {
+   "n": 187,
+   "speaker": "Anna",
+   "en": "Nummer sieben. Eine Frau hat mir den Weg gezeigt.",
+   "ar": "الجملة السابعة: أرشدتني امرأة إلى الطريق.",
+   "start": 767.36,
+   "end": 771.6
+  },
+  {
+   "n": 188,
+   "speaker": "Anna",
+   "en": "Noch einmal: Eine Frau hat mir den Weg gezeigt. Ihre Runde.",
+   "ar": "ومرة أخرى: أرشدتني امرأة إلى الطريق. دوركم.",
+   "start": 771.95,
+   "end": 777.39
+  },
+  {
+   "n": 189,
+   "speaker": "Anna",
+   "en": "Nummer acht. Mein Akku ist leer.",
+   "ar": "الجملة الثامنة: بطاريتي فارغة.",
+   "start": 783.07,
+   "end": 786.51
+  },
+  {
+   "n": 190,
+   "speaker": "Anna",
+   "en": "Noch einmal: Mein Akku ist leer. Ihre Runde.",
+   "ar": "ومرة أخرى: بطاريتي فارغة. دوركم.",
+   "start": 786.86,
+   "end": 791.34
+  },
+  {
+   "n": 191,
+   "speaker": "Anna",
+   "en": "Nummer neun. Ich habe dreimal gefragt.",
+   "ar": "الجملة التاسعة: سألت ثلاث مرات.",
+   "start": 797.02,
+   "end": 800.94
+  },
+  {
+   "n": 192,
+   "speaker": "Anna",
+   "en": "Noch einmal: Ich habe dreimal gefragt. Ihre Runde.",
+   "ar": "ومرة أخرى: سألت ثلاث مرات. دوركم.",
+   "start": 801.29,
+   "end": 806.57
+  },
+  {
+   "n": 193,
+   "speaker": "Anna",
+   "en": "Nummer zehn. Ich habe mich verfahren, aber ich bin angekommen.",
+   "ar": "الجملة العاشرة: ضللت الطريق، لكنني وصلت.",
+   "start": 812.25,
+   "end": 817.53
+  },
+  {
+   "n": 194,
+   "speaker": "Anna",
+   "en": "Noch einmal: Ich habe mich verfahren, aber ich bin angekommen. Ihre Runde.",
+   "ar": "ومرة أخرى: ضللت الطريق، لكنني وصلت. دوركم.",
+   "start": 818.53,
+   "end": 825.61
+  },
+  {
+   "n": 195,
+   "speaker": "Anna",
+   "en": "Das sind eure Hausaufgaben für heute.",
+   "ar": "هذه واجباتكم لليوم.",
+   "start": 831.29,
+   "end": 834.05
+  },
+  {
+   "n": 196,
+   "speaker": "Anna",
+   "en": "Aufgabe eins: schreibt fünf Sätze über euren Weg zur Arbeit oder zur Schule.",
+   "ar": "المهمة الأولى: اكتبوا خمس جمل عن طريقكم إلى العمل أو إلى المدرسة.",
+   "start": 834.4,
+   "end": 841.04
+  },
+  {
+   "n": 197,
+   "speaker": "Anna",
+   "en": "Aufgabe zwei: schreibt drei Sätze mit «abbiegen».",
+   "ar": "المهمة الثانية: اكتبوا ثلاث جمل باستخدام «abbiegen».",
+   "start": 841.39,
+   "end": 846.23
+  },
+  {
+   "n": 198,
+   "speaker": "Anna",
+   "en": "Aufgabe drei: übt den Satz «Ich habe mich verfahren» laut.",
+   "ar": "المهمة الثالثة: تدرّبوا على جملة «لقد ضللت الطريق» بصوت عالٍ.",
+   "start": 846.58,
+   "end": 852.22
+  },
+  {
+   "n": 199,
+   "speaker": "Anna",
+   "en": "Aufgabe vier: hört diese Folge noch einmal, ohne den Text zu lesen.",
+   "ar": "المهمة الرابعة: استمعوا إلى هذه الحلقة مرة أخرى دون أن تقرؤوا النص.",
+   "start": 852.57,
+   "end": 858.09
+  },
+  {
+   "n": 200,
+   "speaker": "Anna",
+   "en": "Sprecht eure Sätze heute dreimal laut. Laut ist wichtig.",
+   "ar": "قولوا جملكم بصوت عالٍ ثلاث مرات اليوم. الصوت العالي مهم.",
+   "start": 858.44,
+   "end": 863.88
+  },
+  {
+   "n": 201,
+   "speaker": "Anna",
+   "en": "Wenn einige Teile schwierig waren, hört die Folge morgen noch einmal.",
+   "ar": "إذا كانت بعض الأجزاء صعبة، فاستمعوا إلى الحلقة غداً مرة أخرى.",
+   "start": 864.23,
+   "end": 869.39
+  },
+  {
+   "n": 202,
+   "speaker": "Anna",
+   "en": "In der nächsten Folge verliert Anna ihren Schlüssel, und sie steht vor der Tür.",
+   "ar": "في الحلقة القادمة تفقد آنا مفتاحها، فتقف أمام الباب المغلق.",
+   "start": 869.74,
+   "end": 875.46
+  },
+  {
+   "n": 203,
+   "speaker": "Anna",
+   "en": "Dieser Podcast ist Teil eurer Reise mit euren täglichen Videos.",
+   "ar": "هذا البودكاست جزء من رحلتكم مع فيديوهاتكم اليومية.",
+   "start": 875.81,
+   "end": 880.85
+  },
+  {
+   "n": 204,
+   "speaker": "Anna",
+   "en": "Seht euer Video jeden Tag, lernt eure Sätze und sprecht laut.",
+   "ar": "شاهدوا فيديوهاتكم كل يوم، وتعلّموا جملكم، وتحدثوا بصوت عالٍ.",
+   "start": 881.2,
+   "end": 887.2
+  },
+  {
+   "n": 205,
+   "speaker": "Anna",
+   "en": "Stück für Stück, Tag für Tag werdet ihr Deutsch sprechen.",
+   "ar": "قطعة بعد قطعة، ويوماً بعد يوم، ستتحدثون الألمانية.",
+   "start": 887.55,
+   "end": 893.27
+  },
+  {
+   "n": 206,
+   "speaker": "Anna",
+   "en": "Danke, dass ihr «Deutsch Einfach» gehört habt, Niveau A2.",
+   "ar": "شكراً لاستماعكم إلى «دويتش أينفاخ»، المستوى المبتدئ الثاني.",
+   "start": 893.62,
+   "end": 898.66
+  },
+  {
+   "n": 207,
+   "speaker": "Anna",
+   "en": "Weiter üben, weiter lächeln, bis bald.",
+   "ar": "واصلوا التمرين، وواصلوا الابتسام، إلى اللقاء قريباً.",
+   "start": 899.01,
+   "end": 902.89
+  },
+  {
+   "n": 208,
+   "speaker": "Anna",
+   "en": "Ein letztes Mal unser Motto: hören, wiederholen, behalten.",
+   "ar": "وللمرة الأخيرة شعارنا: استمعوا، وكرّروا، واحفظوا.",
+   "start": 903.24,
+   "end": 908.68
+  },
+  {
+   "n": 209,
+   "speaker": "Anna",
+   "en": "Hören. Wiederholen. Behalten.",
+   "ar": "استمعوا. كرّروا. احفظوا.",
+   "start": 909.03,
+   "end": 912.71
+  },
+  {
+   "n": 210,
+   "speaker": "Anna",
+   "en": "Bis zur nächsten Folge bei «Deutsch Einfach».",
+   "ar": "إلى الحلقة القادمة في «دويتش أينفاخ».",
+   "start": 913.06,
+   "end": 916.42
+  }
+ ],
+ "lineAudio": {
+  "base": "https://raw.githubusercontent.com/ahmedelzeaky85/german-podcasts-a2/main/ep15/lines/",
+  "ext": "mp3",
+  "count": 210,
+  "ver": "9d604459",
+  "prefix": "de-a2-ep15"
+ }
+}

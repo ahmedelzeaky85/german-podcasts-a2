@@ -1,0 +1,41 @@
+{
+ "id": "de-a2-ep15",
+ "order": 15,
+ "level": "A2",
+ "language": "de",
+ "titleEn": "Mit dem Fahrrad durch die Stadt",
+ "titleAr": "بالدراجة عبر المدينة",
+ "durationSeconds": 916.42,
+ "renditions": {
+  "720p": {
+   "file": "720.mp4",
+   "bytes": 21509049,
+   "sha256": "b29a7feb3b54569f62dc53f9144c3c251b14a5550d9bdba38df394e33c0aa8a8"
+  },
+  "480p": {
+   "file": "480.mp4",
+   "bytes": 14741510,
+   "sha256": "5eefd8a54daa8a1a0bc96d0210c399031ec6bcaf02ad47929f28b3e6cda55f5d"
+  },
+  "240p": {
+   "file": "240.mp4",
+   "bytes": 11714792,
+   "sha256": "532f8921a5a5c0bf7dedf3ef54a0f159902a83e9da474ba9bacde762e98ea984"
+  }
+ },
+ "width": 720,
+ "height": 1280,
+ "fps": 15,
+ "lines": 210,
+ "lineAudio": {
+  "base": "https://raw.githubusercontent.com/ahmedelzeaky85/german-podcasts-a2/main/ep15/lines/",
+  "ext": "mp3",
+  "count": 210,
+  "ver": "9d604459",
+  "prefix": "de-a2-ep15"
+ },
+ "arVtt": "ep15.ar.vtt",
+ "arVttBytes": 19301,
+ "arVttSha256": "533d50b3db5abf0cd839d5dfa2a4f83da881f2da68e7b36c3b52b88814f3a6b2",
+ "arabicLatinLines": []
+}
