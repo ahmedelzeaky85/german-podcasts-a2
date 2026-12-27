@@ -1,0 +1,41 @@
+{
+ "id": "de-a2-ep20",
+ "order": 20,
+ "level": "A2",
+ "language": "de",
+ "titleEn": "Ein Jahr in Deutschland",
+ "titleAr": "سنة في ألمانيا",
+ "durationSeconds": 932.96,
+ "renditions": {
+  "720p": {
+   "file": "720.mp4",
+   "bytes": 21662710,
+   "sha256": "0b97abb8aad433e89bbcdc3dbe1da99427ebba058d1c361760e7a1f35f88771f"
+  },
+  "480p": {
+   "file": "480.mp4",
+   "bytes": 14902688,
+   "sha256": "96f13db1706222728c468cf78f15f00bde775627455dc32d084f85cae5ea387a"
+  },
+  "240p": {
+   "file": "240.mp4",
+   "bytes": 11963694,
+   "sha256": "3db41be7fe7ccae20131905ebe56e1f0286d99fe433d1c4d2a1f4537ab80924b"
+  }
+ },
+ "width": 720,
+ "height": 1280,
+ "fps": 15,
+ "lines": 208,
+ "lineAudio": {
+  "base": "https://raw.githubusercontent.com/ahmedelzeaky85/german-podcasts-a2/main/ep20/lines/",
+  "ext": "mp3",
+  "count": 208,
+  "ver": "5202ed6f",
+  "prefix": "de-a2-ep20"
+ },
+ "arVtt": "ep20.ar.vtt",
+ "arVttBytes": 19076,
+ "arVttSha256": "1fa15c893fd07cdde28f47208c46cc1d5d98bb004ca0cdf268fec70e1ff0af0d",
+ "arabicLatinLines": []
+}
