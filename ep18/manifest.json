@@ -1,0 +1,41 @@
+{
+ "id": "de-a2-ep18",
+ "order": 18,
+ "level": "A2",
+ "language": "de",
+ "titleEn": "Allein in den Urlaub",
+ "titleAr": "في عطلة وحدها",
+ "durationSeconds": 887.98,
+ "renditions": {
+  "720p": {
+   "file": "720.mp4",
+   "bytes": 20494126,
+   "sha256": "bd2a1b60548efee10a88f3ad0c52638aa672ff458cf97cd87ab18ccef327846c"
+  },
+  "480p": {
+   "file": "480.mp4",
+   "bytes": 14026124,
+   "sha256": "c4c76ad9c8c65eea0952441f50e1592cd820a921cec2dabddd81450172471c24"
+  },
+  "240p": {
+   "file": "240.mp4",
+   "bytes": 11261293,
+   "sha256": "bd240449ab4eca78dbbe518ec09a1c9be4d918e9282089260d137eb07b53dd55"
+  }
+ },
+ "width": 720,
+ "height": 1280,
+ "fps": 15,
+ "lines": 202,
+ "lineAudio": {
+  "base": "https://raw.githubusercontent.com/ahmedelzeaky85/german-podcasts-a2/main/ep18/lines/",
+  "ext": "mp3",
+  "count": 202,
+  "ver": "f00eb908",
+  "prefix": "de-a2-ep18"
+ },
+ "arVtt": "ep18.ar.vtt",
+ "arVttBytes": 18758,
+ "arVttSha256": "50993f1a2e679f3498f7b2ba016282c535f31f7f19101f1ccc8ed90594b78044",
+ "arabicLatinLines": []
+}
