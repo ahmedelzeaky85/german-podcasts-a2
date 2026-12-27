@@ -1,0 +1,1666 @@
+{
+ "id": "de-a2-ep14",
+ "kind": "podcast",
+ "level": "A2",
+ "order": 14,
+ "titleEn": "Ein Gespräch in der Schule",
+ "titleAr": "مقابلة في المدرسة",
+ "productionStatus": "ready",
+ "voiceRevision": "de-aoede-charon-1",
+ "producerReleaseHold": false,
+ "releaseStatus": "preview_ready",
+ "holdReasons": [],
+ "durationSeconds": 891.24,
+ "renditions": [],
+ "missing": [
+  "quizzes"
+ ],
+ "sentences": [],
+ "quiz": [],
+ "quizAvailable": false,
+ "arVtt": null,
+ "mediaNeedsReverify": false,
+ "contentMissing": false,
+ "format": "dialogue",
+ "transcript": [
+  {
+   "n": 1,
+   "speaker": "Anna",
+   "en": "Hallo und willkommen zurück bei «Deutsch Einfach», dem Podcast, der euch Deutsch Schritt für Schritt beibringt.",
+   "ar": "أهلاً بعودتكم إلى «دويتش أينفاخ»، البودكاست الذي يعلّمكم الألمانية خطوة بخطوة.",
+   "start": 0.0,
+   "end": 7.2
+  },
+  {
+   "n": 2,
+   "speaker": "Anna",
+   "en": "Das ist Niveau A2, Folge vierzehn.",
+   "ar": "هذا المستوى المبتدئ الثاني، الحلقة الرابعة عشرة.",
+   "start": 7.55,
+   "end": 11.59
+  },
+  {
+   "n": 3,
+   "speaker": "Anna",
+   "en": "Anna bekommt einen Brief von der Schule. Die Lehrerin möchte mit ihr sprechen.",
+   "ar": "تتلقى آنا خطاباً من المدرسة. المدرّسة تريد أن تتحدث معها.",
+   "start": 11.94,
+   "end": 17.26
+  },
+  {
+   "n": 4,
+   "speaker": "Anna",
+   "en": "Anna macht sich Sorgen. Ist etwas mit ihrem Sohn?",
+   "ar": "آنا قلقة. هل هناك شيء يخص ابنها؟",
+   "start": 17.61,
+   "end": 21.69
+  },
+  {
+   "n": 5,
+   "speaker": "Anna",
+   "en": "Die Geschichte heißt «Ein Gespräch in der Schule».",
+   "ar": "القصة عنوانها «مقابلة في المدرسة».",
+   "start": 22.04,
+   "end": 25.88
+  },
+  {
+   "n": 6,
+   "speaker": "Anna",
+   "en": "Jonas hilft Anna bei den Fragen, und dann geht sie allein in die Schule.",
+   "ar": "يساعد يوناس آنا في الأسئلة، ثم تذهب وحدها إلى المدرسة.",
+   "start": 26.23,
+   "end": 32.55
+  },
+  {
+   "n": 7,
+   "speaker": "Anna",
+   "en": "Hört das Gespräch, dann hört es noch einmal und sprecht laut nach.",
+   "ar": "استمعوا إلى المحادثة، ثم استمعوا إليها مرة أخرى وكرّروا بصوت عالٍ.",
+   "start": 32.9,
+   "end": 38.46
+  },
+  {
+   "n": 8,
+   "speaker": "Anna",
+   "en": "Die Geschichte hat drei Teile. Nach jedem Teil wiederhole ich die wichtigen Sätze.",
+   "ar": "القصة من ثلاثة أجزاء. بعد كل جزء أكرّر الجمل المهمة.",
+   "start": 38.81,
+   "end": 45.33
+  },
+  {
+   "n": 9,
+   "speaker": "Anna",
+   "en": "Am Ende wiederholen wir zusammen zehn Sätze, und ihr antwortet laut.",
+   "ar": "في النهاية نكرّر معاً عشر جمل، وأنتم تجيبون بصوت عالٍ.",
+   "start": 45.68,
+   "end": 51.68
+  },
+  {
+   "n": 10,
+   "speaker": "Anna",
+   "en": "Seid ihr bereit? Fangen wir an.",
+   "ar": "هل أنتم مستعدون؟ لنبدأ.",
+   "start": 52.68,
+   "end": 55.4
+  },
+  {
+   "n": 11,
+   "speaker": "Anna",
+   "en": "Jonas, schau mal. Ein Brief von der Schule.",
+   "ar": "يوناس، انظر. خطاب من المدرسة.",
+   "start": 55.75,
+   "end": 58.79
+  },
+  {
+   "n": 12,
+   "speaker": "Jonas",
+   "en": "Von wem?",
+   "ar": "من الذي أرسله؟",
+   "start": 59.14,
+   "end": 60.5
+  },
+  {
+   "n": 13,
+   "speaker": "Anna",
+   "en": "Von der Klassenlehrerin, Frau Wolf. Sie möchte mit mir sprechen.",
+   "ar": "من مدرّسة الصف، السيدة فولف. تريد أن تتحدث معي.",
+   "start": 60.85,
+   "end": 65.29
+  },
+  {
+   "n": 14,
+   "speaker": "Jonas",
+   "en": "Und warum?",
+   "ar": "ولماذا؟",
+   "start": 65.64,
+   "end": 67.12
+  },
+  {
+   "n": 15,
+   "speaker": "Anna",
+   "en": "Das steht nicht im Brief. Nur: «Ich möchte mit Ihnen über Ihren Sohn sprechen.»",
+   "ar": "هذا غير مكتوب في الخطاب. فقط: «أريد أن أتحدث معكم عن ابنكم.»",
+   "start": 67.47,
+   "end": 73.39
+  },
+  {
+   "n": 16,
+   "speaker": "Jonas",
+   "en": "Das klingt ernst.",
+   "ar": "هذا يبدو جدياً.",
+   "start": 73.74,
+   "end": 75.58
+  },
+  {
+   "n": 17,
+   "speaker": "Anna",
+   "en": "Ich weiß. Ich habe die ganze Nacht nicht geschlafen.",
+   "ar": "أعرف. لم أنم طوال الليل.",
+   "start": 75.93,
+   "end": 79.53
+  },
+  {
+   "n": 18,
+   "speaker": "Jonas",
+   "en": "Vielleicht ist es nichts Schlimmes.",
+   "ar": "ربما لا شيء سيئ.",
+   "start": 79.88,
+   "end": 81.96
+  },
+  {
+   "n": 19,
+   "speaker": "Anna",
+   "en": "Warum schreiben sie dann einen Brief?",
+   "ar": "ولماذا يكتبون خطاباً حينها؟",
+   "start": 82.31,
+   "end": 85.47
+  },
+  {
+   "n": 20,
+   "speaker": "Jonas",
+   "en": "In Deutschland schreiben Schulen oft Briefe. Auch für normale Gespräche.",
+   "ar": "في ألمانيا تكتب المدارس خطابات كثيراً. حتى للمحادثات العادية.",
+   "start": 85.82,
+   "end": 91.9
+  },
+  {
+   "n": 21,
+   "speaker": "Anna",
+   "en": "Wirklich?",
+   "ar": "حقاً؟",
+   "start": 92.25,
+   "end": 93.65
+  },
+  {
+   "n": 22,
+   "speaker": "Jonas",
+   "en": "Ja. Ein Brief ist kein Urteil.",
+   "ar": "نعم. الخطاب ليس حكماً.",
+   "start": 94.0,
+   "end": 96.96
+  },
+  {
+   "n": 23,
+   "speaker": "Anna",
+   "en": "Mein Sohn ist seit drei Monaten in der Klasse. Vielleicht ist er zu still.",
+   "ar": "ابني في الصف منذ ثلاثة أشهر. ربما هو هادئ جداً.",
+   "start": 97.31,
+   "end": 102.83
+  },
+  {
+   "n": 24,
+   "speaker": "Jonas",
+   "en": "Das kann sein. Aber Stillsein ist kein Problem.",
+   "ar": "هذا ممكن. لكن الهدوء ليس مشكلة.",
+   "start": 103.18,
+   "end": 106.9
+  },
+  {
+   "n": 25,
+   "speaker": "Anna",
+   "en": "In der Schule schon. Die Lehrer sagen dann: Er arbeitet nicht mit.",
+   "ar": "في المدرسة هو مشكلة. يقول المدرّسون حينها: إنه لا يشارك.",
+   "start": 107.25,
+   "end": 112.05
+  },
+  {
+   "n": 26,
+   "speaker": "Jonas",
+   "en": "Dann fragst du: Wie können wir ihm helfen?",
+   "ar": "إذاً تسألين: كيف نستطيع مساعدته؟",
+   "start": 112.4,
+   "end": 116.0
+  },
+  {
+   "n": 27,
+   "speaker": "Anna",
+   "en": "Wie können wir ihm helfen? Das ist ein guter Satz.",
+   "ar": "كيف نستطيع مساعدته؟ هذه جملة جيدة.",
+   "start": 116.35,
+   "end": 120.43
+  },
+  {
+   "n": 28,
+   "speaker": "Jonas",
+   "en": "Und du fragst auch: Was macht er gut?",
+   "ar": "وتسألين أيضاً: ما الذي يفعله جيداً؟",
+   "start": 120.78,
+   "end": 123.86
+  },
+  {
+   "n": 29,
+   "speaker": "Anna",
+   "en": "Was macht er gut? Ich hoffe, sie hat eine Antwort.",
+   "ar": "ما الذي يفعله جيداً؟ آمل أن تكون لديها إجابة.",
+   "start": 124.21,
+   "end": 128.25
+  },
+  {
+   "n": 30,
+   "speaker": "Jonas",
+   "en": "Jedes Kind macht etwas gut.",
+   "ar": "كل طفل يفعل شيئاً جيداً.",
+   "start": 128.6,
+   "end": 131.12
+  },
+  {
+   "n": 31,
+   "speaker": "Anna",
+   "en": "Er rechnet gern. Und er zeichnet sehr gut.",
+   "ar": "يحب الحساب. ويرسم جيداً جداً.",
+   "start": 131.47,
+   "end": 135.83
+  },
+  {
+   "n": 32,
+   "speaker": "Jonas",
+   "en": "Das sagst du ihr. Das ist wichtig.",
+   "ar": "قولي لها ذلك. هذا مهم.",
+   "start": 136.18,
+   "end": 138.9
+  },
+  {
+   "n": 33,
+   "speaker": "Anna",
+   "en": "Ich habe Angst, dass ich sie nicht verstehe.",
+   "ar": "أخاف ألا أفهمها.",
+   "start": 139.25,
+   "end": 142.21
+  },
+  {
+   "n": 34,
+   "speaker": "Jonas",
+   "en": "Du verstehst genug. Und wenn nicht, fragst du.",
+   "ar": "أنت تفهمين ما يكفي. وإذا لم تفهمي، تسألين.",
+   "start": 142.56,
+   "end": 146.44
+  },
+  {
+   "n": 35,
+   "speaker": "Anna",
+   "en": "Ich frage. Das ist mein Satz für alles.",
+   "ar": "سأسأل. هذه جملتي لكل شيء.",
+   "start": 146.79,
+   "end": 150.27
+  },
+  {
+   "n": 36,
+   "speaker": "Jonas",
+   "en": "Ein sehr guter Satz.",
+   "ar": "جملة جيدة جداً.",
+   "start": 151.27,
+   "end": 153.59
+  },
+  {
+   "n": 37,
+   "speaker": "Anna",
+   "en": "Das war der erste Teil. Hören wir die wichtigen Sätze noch einmal.",
+   "ar": "كان هذا الجزء الأول. لنسمع الجمل المهمة مرة أخرى.",
+   "start": 153.94,
+   "end": 158.58
+  },
+  {
+   "n": 38,
+   "speaker": "Anna",
+   "en": "Ich bekomme einen Brief von der Schule.",
+   "ar": "أتلقى خطاباً من المدرسة.",
+   "start": 158.93,
+   "end": 161.69
+  },
+  {
+   "n": 39,
+   "speaker": "Anna",
+   "en": "Die Lehrerin möchte mit mir sprechen.",
+   "ar": "المدرّسة تريد أن تتحدث معي.",
+   "start": 162.04,
+   "end": 164.56
+  },
+  {
+   "n": 40,
+   "speaker": "Anna",
+   "en": "Ich habe die ganze Nacht nicht geschlafen.",
+   "ar": "لم أنم طوال الليل.",
+   "start": 164.91,
+   "end": 168.03
+  },
+  {
+   "n": 41,
+   "speaker": "Anna",
+   "en": "Ein Brief ist kein Urteil.",
+   "ar": "الخطاب ليس حكماً.",
+   "start": 168.38,
+   "end": 171.14
+  },
+  {
+   "n": 42,
+   "speaker": "Anna",
+   "en": "Wie können wir ihm helfen?",
+   "ar": "كيف نستطيع مساعدته؟",
+   "start": 171.49,
+   "end": 173.53
+  },
+  {
+   "n": 43,
+   "speaker": "Anna",
+   "en": "«Sich Sorgen machen» heißt: Angst um etwas haben.",
+   "ar": "«يقلق» تعني: يخاف على شيء ما.",
+   "start": 173.88,
+   "end": 177.84
+  },
+  {
+   "n": 44,
+   "speaker": "Anna",
+   "en": "«Ich mache mir Sorgen um meinen Sohn.»",
+   "ar": "أنا قلقة على ابني.",
+   "start": 178.19,
+   "end": 180.95
+  },
+  {
+   "n": 45,
+   "speaker": "Anna",
+   "en": "«Können» fragt nach einer Möglichkeit: Wie können wir helfen?",
+   "ar": "«können» تسأل عن إمكانية: كيف نستطيع المساعدة؟",
+   "start": 181.3,
+   "end": 186.5
+  },
+  {
+   "n": 46,
+   "speaker": "Anna",
+   "en": "Jedes Kind macht etwas gut.",
+   "ar": "كل طفل يفعل شيئاً جيداً.",
+   "start": 187.5,
+   "end": 190.34
+  },
+  {
+   "n": 47,
+   "speaker": "Jonas",
+   "en": "Und? Wie war es?",
+   "ar": "وماذا؟ كيف كان؟",
+   "start": 190.69,
+   "end": 192.61
+  },
+  {
+   "n": 48,
+   "speaker": "Anna",
+   "en": "Es war gut. Wirklich gut.",
+   "ar": "كان جيداً. جيداً فعلاً.",
+   "start": 192.96,
+   "end": 195.8
+  },
+  {
+   "n": 49,
+   "speaker": "Jonas",
+   "en": "Erzähl!",
+   "ar": "احكي!",
+   "start": 196.15,
+   "end": 197.23
+  },
+  {
+   "n": 50,
+   "speaker": "Anna",
+   "en": "Frau Wolf war sehr freundlich. Sie hat Kaffee gemacht.",
+   "ar": "كانت السيدة فولف لطيفة جداً. أعدّت القهوة.",
+   "start": 197.58,
+   "end": 201.66
+  },
+  {
+   "n": 51,
+   "speaker": "Jonas",
+   "en": "Und das Problem?",
+   "ar": "والمشكلة؟",
+   "start": 202.01,
+   "end": 203.97
+  },
+  {
+   "n": 52,
+   "speaker": "Anna",
+   "en": "Es gibt kein Problem. Sie wollte nur wissen, wie es ihm geht.",
+   "ar": "لا توجد مشكلة. أرادت فقط أن تعرف كيف حاله.",
+   "start": 204.32,
+   "end": 208.64
+  },
+  {
+   "n": 53,
+   "speaker": "Jonas",
+   "en": "Siehst du.",
+   "ar": "أرأيت؟",
+   "start": 208.99,
+   "end": 210.19
+  },
+  {
+   "n": 54,
+   "speaker": "Anna",
+   "en": "Er ist still, aber er arbeitet mit. Er versteht alles.",
+   "ar": "إنه هادئ، لكنه يشارك. ويفهم كل شيء.",
+   "start": 210.54,
+   "end": 215.06
+  },
+  {
+   "n": 55,
+   "speaker": "Jonas",
+   "en": "Und warum der Brief?",
+   "ar": "ولماذا الخطاب؟",
+   "start": 215.41,
+   "end": 217.45
+  },
+  {
+   "n": 56,
+   "speaker": "Anna",
+   "en": "Sie hat gesagt: «Wir schreiben Briefe, wenn wir etwas besprechen möchten.»",
+   "ar": "قالت: «نكتب خطابات عندما نريد مناقشة شيء ما.»",
+   "start": 217.8,
+   "end": 223.04
+  },
+  {
+   "n": 57,
+   "speaker": "Jonas",
+   "en": "Das habe ich dir gesagt.",
+   "ar": "هذا ما قلته لك.",
+   "start": 223.39,
+   "end": 225.39
+  },
+  {
+   "n": 58,
+   "speaker": "Anna",
+   "en": "Ja. Und ich habe mich umsonst geärgert.",
+   "ar": "نعم. وقد غضبت دون سبب.",
+   "start": 225.74,
+   "end": 228.9
+  },
+  {
+   "n": 59,
+   "speaker": "Jonas",
+   "en": "Und was macht er gut?",
+   "ar": "وماذا يفعل جيداً؟",
+   "start": 229.25,
+   "end": 231.29
+  },
+  {
+   "n": 60,
+   "speaker": "Anna",
+   "en": "Sie hat gesagt, dass er sehr gut rechnet. Und dass er gut zeichnet.",
+   "ar": "قالت إنه يحسب جيداً جداً. وإنه يرسم جيداً.",
+   "start": 231.64,
+   "end": 236.84
+  },
+  {
+   "n": 61,
+   "speaker": "Jonas",
+   "en": "Das hast du auch gesagt.",
+   "ar": "هذا ما قلتِه أنت أيضاً.",
+   "start": 237.19,
+   "end": 239.35
+  },
+  {
+   "n": 62,
+   "speaker": "Anna",
+   "en": "Ich habe ihr von seinen Bildern erzählt. Sie hat gesagt: «Zeigen Sie mir eines.»",
+   "ar": "أخبرتها عن رسوماته. فقالت: «أريني واحدة منها.»",
+   "start": 239.7,
+   "end": 245.38
+  },
+  {
+   "n": 63,
+   "speaker": "Jonas",
+   "en": "Und?",
+   "ar": "وماذا بعد؟",
+   "start": 245.73,
+   "end": 246.69
+  },
+  {
+   "n": 64,
+   "speaker": "Anna",
+   "en": "Ich habe ihr ein Bild gezeigt. Sie hat gesagt, dass er Talent hat.",
+   "ar": "أريتها صورة. قالت إن لديه موهبة.",
+   "start": 247.04,
+   "end": 251.88
+  },
+  {
+   "n": 65,
+   "speaker": "Jonas",
+   "en": "Das ist schön, Anna.",
+   "ar": "هذا جميل يا آنا.",
+   "start": 252.23,
+   "end": 254.07
+  },
+  {
+   "n": 66,
+   "speaker": "Anna",
+   "en": "Dann hat sie etwas vorgeschlagen.",
+   "ar": "ثم اقترحت شيئاً.",
+   "start": 254.42,
+   "end": 256.98
+  },
+  {
+   "n": 67,
+   "speaker": "Jonas",
+   "en": "Was denn?",
+   "ar": "وماذا؟",
+   "start": 257.33,
+   "end": 258.49
+  },
+  {
+   "n": 68,
+   "speaker": "Anna",
+   "en": "Einen Kunstkurs am Nachmittag. In der Schule. Er ist kostenlos.",
+   "ar": "دورة فنون بعد الظهر. في المدرسة. وهي مجانية.",
+   "start": 258.84,
+   "end": 264.4
+  },
+  {
+   "n": 69,
+   "speaker": "Jonas",
+   "en": "Kostenlos? Das ist selten.",
+   "ar": "مجانية؟ هذا نادر.",
+   "start": 264.75,
+   "end": 267.99
+  },
+  {
+   "n": 70,
+   "speaker": "Anna",
+   "en": "Die Schule hat ein Programm für Kinder, die gut zeichnen.",
+   "ar": "المدرسة لديها برنامج للأطفال الذين يرسمون جيداً.",
+   "start": 268.34,
+   "end": 272.54
+  },
+  {
+   "n": 71,
+   "speaker": "Jonas",
+   "en": "Und er will das?",
+   "ar": "وهل يريد ذلك؟",
+   "start": 272.89,
+   "end": 274.37
+  },
+  {
+   "n": 72,
+   "speaker": "Anna",
+   "en": "Ich habe ihn gefragt. Er hat gesagt: «Ja, sehr.»",
+   "ar": "سألته. قال: «نعم، كثيراً.»",
+   "start": 274.72,
+   "end": 279.08
+  },
+  {
+   "n": 73,
+   "speaker": "Jonas",
+   "en": "Dann ist der Brief das Beste, was passieren konnte.",
+   "ar": "إذاً الخطاب هو أفضل ما كان يمكن أن يحدث.",
+   "start": 279.43,
+   "end": 282.79
+  },
+  {
+   "n": 74,
+   "speaker": "Anna",
+   "en": "Das ist wahr. Ich habe zwei Nächte schlecht geschlafen - umsonst.",
+   "ar": "هذا صحيح. لم أنم جيداً ليلتين، دون سبب.",
+   "start": 283.79,
+   "end": 289.11
+  },
+  {
+   "n": 75,
+   "speaker": "Anna",
+   "en": "Das war der zweite Teil. Die wichtigen Sätze noch einmal.",
+   "ar": "كان هذا الجزء الثاني. الجمل المهمة مرة أخرى.",
+   "start": 289.46,
+   "end": 293.46
+  },
+  {
+   "n": 76,
+   "speaker": "Anna",
+   "en": "Es war gut. Wirklich gut.",
+   "ar": "كان جيداً. جيداً فعلاً.",
+   "start": 293.81,
+   "end": 296.53
+  },
+  {
+   "n": 77,
+   "speaker": "Anna",
+   "en": "Sie wollte nur wissen, wie es ihm geht.",
+   "ar": "أرادت فقط أن تعرف كيف حاله.",
+   "start": 296.88,
+   "end": 299.6
+  },
+  {
+   "n": 78,
+   "speaker": "Anna",
+   "en": "Er ist still, aber er arbeitet mit.",
+   "ar": "إنه هادئ، لكنه يشارك.",
+   "start": 299.95,
+   "end": 302.91
+  },
+  {
+   "n": 79,
+   "speaker": "Anna",
+   "en": "Sie hat gesagt, dass er gut rechnet.",
+   "ar": "قالت إنه يحسب جيداً.",
+   "start": 303.26,
+   "end": 306.14
+  },
+  {
+   "n": 80,
+   "speaker": "Anna",
+   "en": "Sie hat einen Kunstkurs vorgeschlagen.",
+   "ar": "اقترحت دورة فنون.",
+   "start": 306.49,
+   "end": 309.25
+  },
+  {
+   "n": 81,
+   "speaker": "Anna",
+   "en": "«Vorschlagen» heißt: eine Idee geben. Sie hat einen Kurs vorgeschlagen.",
+   "ar": "«يقترح» تعني: يقدم فكرة. لقد اقترحت دورة.",
+   "start": 309.6,
+   "end": 315.6
+  },
+  {
+   "n": 82,
+   "speaker": "Anna",
+   "en": "«Umsonst» heißt: ohne Grund, oder ohne Geld.",
+   "ar": "«umsonst» تعني: بلا سبب، أو بلا مال.",
+   "start": 315.95,
+   "end": 320.75
+  },
+  {
+   "n": 83,
+   "speaker": "Anna",
+   "en": "Ich habe mich umsonst geärgert.",
+   "ar": "غضبت دون سبب.",
+   "start": 321.1,
+   "end": 323.74
+  },
+  {
+   "n": 84,
+   "speaker": "Anna",
+   "en": "Das ist das Beste, was passieren konnte.",
+   "ar": "هذا أفضل ما كان يمكن أن يحدث.",
+   "start": 324.74,
+   "end": 327.74
+  },
+  {
+   "n": 85,
+   "speaker": "Jonas",
+   "en": "Und was macht dein Sohn jetzt?",
+   "ar": "وماذا يفعل ابنك الآن؟",
+   "start": 328.09,
+   "end": 330.37
+  },
+  {
+   "n": 86,
+   "speaker": "Anna",
+   "en": "Er geht zweimal pro Woche zum Kunstkurs.",
+   "ar": "يذهب مرتين في الأسبوع إلى دورة الفنون.",
+   "start": 330.72,
+   "end": 334.56
+  },
+  {
+   "n": 87,
+   "speaker": "Jonas",
+   "en": "Und wie ist es dort?",
+   "ar": "وكيف الأمر هناك؟",
+   "start": 334.91,
+   "end": 336.71
+  },
+  {
+   "n": 88,
+   "speaker": "Anna",
+   "en": "Er ist glücklich. Er spricht mehr als zu Hause.",
+   "ar": "إنه سعيد. يتحدث أكثر من البيت.",
+   "start": 337.06,
+   "end": 341.1
+  },
+  {
+   "n": 89,
+   "speaker": "Jonas",
+   "en": "Wirklich? Auf Deutsch?",
+   "ar": "حقاً؟ بالألمانية؟",
+   "start": 341.45,
+   "end": 343.89
+  },
+  {
+   "n": 90,
+   "speaker": "Anna",
+   "en": "Auf Deutsch. Über Farben und über seine Bilder.",
+   "ar": "بالألمانية. عن الألوان وعن رسوماته.",
+   "start": 344.24,
+   "end": 348.44
+  },
+  {
+   "n": 91,
+   "speaker": "Jonas",
+   "en": "Dann war der Kurs die richtige Idee.",
+   "ar": "إذاً كانت الدورة الفكرة الصحيحة.",
+   "start": 348.79,
+   "end": 351.55
+  },
+  {
+   "n": 92,
+   "speaker": "Anna",
+   "en": "Die Lehrerin hat gesagt, dass Kinder oft über etwas sprechen, das sie gern machen.",
+   "ar": "قالت المدرّسة إن الأطفال كثيراً ما يتحدثون عن شيء يحبونه.",
+   "start": 351.9,
+   "end": 357.42
+  },
+  {
+   "n": 93,
+   "speaker": "Jonas",
+   "en": "Das stimmt. Bei mir war es Fußball.",
+   "ar": "هذا صحيح. عندي كانت كرة القدم.",
+   "start": 357.77,
+   "end": 360.61
+  },
+  {
+   "n": 94,
+   "speaker": "Anna",
+   "en": "Und jetzt sprichst du über Kaffee.",
+   "ar": "والآن تتحدث عن القهوة.",
+   "start": 360.96,
+   "end": 363.76
+  },
+  {
+   "n": 95,
+   "speaker": "Jonas",
+   "en": "Auch das ist ein Thema.",
+   "ar": "هذا موضوع أيضاً.",
+   "start": 364.11,
+   "end": 366.15
+  },
+  {
+   "n": 96,
+   "speaker": "Anna",
+   "en": "Ich habe auch etwas gelernt.",
+   "ar": "تعلمت شيئاً أيضاً.",
+   "start": 366.5,
+   "end": 368.74
+  },
+  {
+   "n": 97,
+   "speaker": "Jonas",
+   "en": "Was denn?",
+   "ar": "وماذا؟",
+   "start": 369.09,
+   "end": 370.25
+  },
+  {
+   "n": 98,
+   "speaker": "Anna",
+   "en": "Ein Brief ist nicht immer schlechte Nachricht.",
+   "ar": "الخطاب ليس دائماً خبراً سيئاً.",
+   "start": 370.6,
+   "end": 373.92
+  },
+  {
+   "n": 99,
+   "speaker": "Jonas",
+   "en": "Das ist eine gute Lektion.",
+   "ar": "هذا درس جيد.",
+   "start": 374.27,
+   "end": 376.63
+  },
+  {
+   "n": 100,
+   "speaker": "Anna",
+   "en": "Und ich habe zu schnell Angst. Ich muss erst fragen, dann denken.",
+   "ar": "وأنا أخاف بسرعة. يجب أن أسأل أولاً، ثم أفكر.",
+   "start": 376.98,
+   "end": 381.78
+  },
+  {
+   "n": 101,
+   "speaker": "Jonas",
+   "en": "Fragen ist besser als Angst.",
+   "ar": "السؤال أفضل من الخوف.",
+   "start": 382.13,
+   "end": 385.05
+  },
+  {
+   "n": 102,
+   "speaker": "Anna",
+   "en": "Viel besser. Und im Gespräch war ich ruhig.",
+   "ar": "أفضل بكثير. وكنت هادئة في المقابلة.",
+   "start": 385.4,
+   "end": 389.12
+  },
+  {
+   "n": 103,
+   "speaker": "Jonas",
+   "en": "Wirklich? Kein «Wie bitte?»?",
+   "ar": "حقاً؟ ولا مرة «عذراً، ماذا؟»",
+   "start": 389.47,
+   "end": 392.35
+  },
+  {
+   "n": 104,
+   "speaker": "Anna",
+   "en": "Zweimal. Aber sie hat es langsam wiederholt.",
+   "ar": "مرتين. لكنها أعادت ببطء.",
+   "start": 392.7,
+   "end": 396.74
+  },
+  {
+   "n": 105,
+   "speaker": "Jonas",
+   "en": "Zweimal ist gut.",
+   "ar": "مرتان جيد.",
+   "start": 397.09,
+   "end": 399.25
+  },
+  {
+   "n": 106,
+   "speaker": "Anna",
+   "en": "Beim nächsten Gespräch vielleicht einmal.",
+   "ar": "في المقابلة القادمة ربما مرة واحدة.",
+   "start": 399.6,
+   "end": 402.32
+  },
+  {
+   "n": 107,
+   "speaker": "Jonas",
+   "en": "Oder null.",
+   "ar": "أو صفر.",
+   "start": 402.67,
+   "end": 404.35
+  },
+  {
+   "n": 108,
+   "speaker": "Anna",
+   "en": "Null ist ein Traum.",
+   "ar": "الصفر حلم.",
+   "start": 404.7,
+   "end": 406.78
+  },
+  {
+   "n": 109,
+   "speaker": "Jonas",
+   "en": "Träume werden wahr. Du hast heute einen Brief verstanden.",
+   "ar": "الأحلام تتحقق. لقد فهمتِ خطاباً اليوم.",
+   "start": 407.13,
+   "end": 411.57
+  },
+  {
+   "n": 110,
+   "speaker": "Anna",
+   "en": "Den ersten Satz. Der Rest war auch gut.",
+   "ar": "الجملة الأولى. والباقي كان جيداً أيضاً.",
+   "start": 412.57,
+   "end": 415.25
+  },
+  {
+   "n": 111,
+   "speaker": "Anna",
+   "en": "Das war der dritte Teil. Die wichtigen Sätze noch einmal.",
+   "ar": "كان هذا الجزء الثالث. الجمل المهمة مرة أخرى.",
+   "start": 415.6,
+   "end": 420.32
+  },
+  {
+   "n": 112,
+   "speaker": "Anna",
+   "en": "Er geht zweimal pro Woche zum Kunstkurs.",
+   "ar": "يذهب مرتين في الأسبوع إلى دورة الفنون.",
+   "start": 420.67,
+   "end": 423.99
+  },
+  {
+   "n": 113,
+   "speaker": "Anna",
+   "en": "Er ist glücklich.",
+   "ar": "إنه سعيد.",
+   "start": 424.34,
+   "end": 426.06
+  },
+  {
+   "n": 114,
+   "speaker": "Anna",
+   "en": "Er spricht mehr als zu Hause.",
+   "ar": "يتحدث أكثر من البيت.",
+   "start": 426.41,
+   "end": 429.01
+  },
+  {
+   "n": 115,
+   "speaker": "Anna",
+   "en": "Kinder sprechen über das, was sie gern machen.",
+   "ar": "الأطفال يتحدثون عما يحبون فعله.",
+   "start": 429.36,
+   "end": 433.16
+  },
+  {
+   "n": 116,
+   "speaker": "Anna",
+   "en": "Ein Brief ist nicht immer schlechte Nachricht.",
+   "ar": "الخطاب ليس دائماً خبراً سيئاً.",
+   "start": 433.51,
+   "end": 436.83
+  },
+  {
+   "n": 117,
+   "speaker": "Anna",
+   "en": "«Zweimal pro Woche» heißt: an zwei Tagen in der Woche.",
+   "ar": "«مرتين في الأسبوع» تعني: في يومين من الأسبوع.",
+   "start": 437.18,
+   "end": 441.98
+  },
+  {
+   "n": 118,
+   "speaker": "Anna",
+   "en": "«Glücklich» ist stärker als «zufrieden».",
+   "ar": "«سعيد» أقوى من «راضٍ».",
+   "start": 442.33,
+   "end": 445.77
+  },
+  {
+   "n": 119,
+   "speaker": "Anna",
+   "en": "Fragen ist besser als Angst.",
+   "ar": "السؤال أفضل من الخوف.",
+   "start": 446.12,
+   "end": 448.96
+  },
+  {
+   "n": 120,
+   "speaker": "Anna",
+   "en": "Träume werden wahr.",
+   "ar": "الأحلام تتحقق.",
+   "start": 449.96,
+   "end": 452.16
+  },
+  {
+   "n": 121,
+   "speaker": "Anna",
+   "en": "Jetzt eine kurze Übung zum Hören. Zuerst langsam.",
+   "ar": "الآن تمرين قصير على الاستماع. أولاً ببطء.",
+   "start": 452.51,
+   "end": 457.55
+  },
+  {
+   "n": 122,
+   "speaker": "Jonas",
+   "en": "Warum hat die Schule geschrieben?",
+   "ar": "لماذا كتبت المدرسة؟",
+   "start": 457.9,
+   "end": 460.1
+  },
+  {
+   "n": 123,
+   "speaker": "Anna",
+   "en": "Sie wollte über meinen Sohn sprechen.",
+   "ar": "أرادت أن تتحدث عن ابني.",
+   "start": 460.45,
+   "end": 463.01
+  },
+  {
+   "n": 124,
+   "speaker": "Jonas",
+   "en": "Gab es ein Problem?",
+   "ar": "هل كانت هناك مشكلة؟",
+   "start": 463.36,
+   "end": 465.24
+  },
+  {
+   "n": 125,
+   "speaker": "Anna",
+   "en": "Nein. Er rechnet gut und zeichnet gut.",
+   "ar": "لا. يحسب جيداً ويرسم جيداً.",
+   "start": 465.59,
+   "end": 469.51
+  },
+  {
+   "n": 126,
+   "speaker": "Jonas",
+   "en": "Und jetzt?",
+   "ar": "والآن؟",
+   "start": 469.86,
+   "end": 471.1
+  },
+  {
+   "n": 127,
+   "speaker": "Anna",
+   "en": "Er geht zum Kunstkurs. Zweimal pro Woche.",
+   "ar": "يذهب إلى دورة الفنون. مرتين في الأسبوع.",
+   "start": 472.1,
+   "end": 476.22
+  },
+  {
+   "n": 128,
+   "speaker": "Anna",
+   "en": "Und jetzt noch einmal, etwas schneller.",
+   "ar": "والآن مرة أخرى، أسرع قليلاً.",
+   "start": 476.57,
+   "end": 479.41
+  },
+  {
+   "n": 129,
+   "speaker": "Jonas",
+   "en": "Warum hat die Schule geschrieben?",
+   "ar": "لماذا كتبت المدرسة؟",
+   "start": 479.76,
+   "end": 482.2
+  },
+  {
+   "n": 130,
+   "speaker": "Anna",
+   "en": "Sie wollte über meinen Sohn sprechen.",
+   "ar": "أرادت أن تتحدث عن ابني.",
+   "start": 482.55,
+   "end": 484.95
+  },
+  {
+   "n": 131,
+   "speaker": "Jonas",
+   "en": "Gab es ein Problem?",
+   "ar": "هل كانت هناك مشكلة؟",
+   "start": 485.3,
+   "end": 487.18
+  },
+  {
+   "n": 132,
+   "speaker": "Anna",
+   "en": "Nein. Er rechnet gut und zeichnet gut.",
+   "ar": "لا. يحسب جيداً ويرسم جيداً.",
+   "start": 487.53,
+   "end": 491.25
+  },
+  {
+   "n": 133,
+   "speaker": "Jonas",
+   "en": "Und jetzt?",
+   "ar": "والآن؟",
+   "start": 491.6,
+   "end": 492.92
+  },
+  {
+   "n": 134,
+   "speaker": "Anna",
+   "en": "Er geht zum Kunstkurs. Zweimal pro Woche.",
+   "ar": "يذهب إلى دورة الفنون. مرتين في الأسبوع.",
+   "start": 493.92,
+   "end": 497.92
+  },
+  {
+   "n": 135,
+   "speaker": "Anna",
+   "en": "Schnelle Wiederholung. Vier Fragen zur Geschichte, und ihr antwortet laut.",
+   "ar": "تكرار سريع. أربعة أسئلة عن القصة، وأنتم تجيبون بصوت عالٍ.",
+   "start": 498.27,
+   "end": 503.87
+  },
+  {
+   "n": 136,
+   "speaker": "Anna",
+   "en": "Wer schreibt den Brief? Ihre Runde.",
+   "ar": "من كتب الخطاب؟ دوركم.",
+   "start": 504.22,
+   "end": 507.46
+  },
+  {
+   "n": 137,
+   "speaker": "Anna",
+   "en": "Die Klassenlehrerin, Frau Wolf.",
+   "ar": "مدرّسة الصف، السيدة فولف.",
+   "start": 513.14,
+   "end": 515.78
+  },
+  {
+   "n": 138,
+   "speaker": "Anna",
+   "en": "Was macht der Sohn gut? Ihre Runde.",
+   "ar": "ما الذي يفعله الابن جيداً؟ دوركم.",
+   "start": 516.13,
+   "end": 519.61
+  },
+  {
+   "n": 139,
+   "speaker": "Anna",
+   "en": "Er rechnet und zeichnet gut.",
+   "ar": "يحسب ويرسم جيداً.",
+   "start": 525.29,
+   "end": 528.17
+  },
+  {
+   "n": 140,
+   "speaker": "Anna",
+   "en": "Was schlägt die Lehrerin vor? Ihre Runde.",
+   "ar": "وماذا تقترح المدرّسة؟ دوركم.",
+   "start": 528.52,
+   "end": 532.24
+  },
+  {
+   "n": 141,
+   "speaker": "Anna",
+   "en": "Einen Kunstkurs.",
+   "ar": "دورة فنون.",
+   "start": 537.92,
+   "end": 539.72
+  },
+  {
+   "n": 142,
+   "speaker": "Anna",
+   "en": "Wie oft geht er zum Kurs? Ihre Runde.",
+   "ar": "كم مرة يذهب إلى الدورة؟ دوركم.",
+   "start": 540.07,
+   "end": 544.07
+  },
+  {
+   "n": 143,
+   "speaker": "Anna",
+   "en": "Zweimal pro Woche.",
+   "ar": "مرتين في الأسبوع.",
+   "start": 545.07,
+   "end": 547.03
+  },
+  {
+   "n": 144,
+   "speaker": "Anna",
+   "en": "Ein letzter Punkt: «sich Sorgen machen» und «vorschlagen». Hört die Beispiele.",
+   "ar": "نقطة أخيرة: «يقلق» و«يقترح». استمعوا إلى الأمثلة.",
+   "start": 547.38,
+   "end": 553.5
+  },
+  {
+   "n": 145,
+   "speaker": "Anna",
+   "en": "Ich mache mir Sorgen um meinen Sohn.",
+   "ar": "أنا قلقة على ابني.",
+   "start": 553.85,
+   "end": 556.45
+  },
+  {
+   "n": 146,
+   "speaker": "Anna",
+   "en": "Mach dir keine Sorgen.",
+   "ar": "لا تقلق.",
+   "start": 556.8,
+   "end": 558.92
+  },
+  {
+   "n": 147,
+   "speaker": "Anna",
+   "en": "Sie hat einen Kunstkurs vorgeschlagen.",
+   "ar": "اقترحت دورة فنون.",
+   "start": 559.27,
+   "end": 562.07
+  },
+  {
+   "n": 148,
+   "speaker": "Anna",
+   "en": "Ich schlage vor, dass er mitgeht.",
+   "ar": "أقترح أن يذهب معهم.",
+   "start": 562.42,
+   "end": 564.86
+  },
+  {
+   "n": 149,
+   "speaker": "Anna",
+   "en": "«Sich Sorgen machen» braucht «um» mit dem Akkusativ.",
+   "ar": "«يقلق على» تحتاج حرف الجر «um» مع حالة النصب.",
+   "start": 565.21,
+   "end": 569.49
+  },
+  {
+   "n": 150,
+   "speaker": "Anna",
+   "en": "Achtung: «vorschlagen» ist trennbar und stark: ich schlage vor, ich habe vorgeschlagen.",
+   "ar": "انتبهوا: «vorschlagen» فعل منفصل وشاذ: أقترح، وقد اقترحت.",
+   "start": 570.49,
+   "end": 578.01
+  },
+  {
+   "n": 151,
+   "speaker": "Anna",
+   "en": "Acht Sätze zum Schluss. Sprecht nach, ohne zu lesen.",
+   "ar": "ثماني جمل في الختام. كرّروا دون أن تقرؤوا.",
+   "start": 578.36,
+   "end": 582.84
+  },
+  {
+   "n": 152,
+   "speaker": "Anna",
+   "en": "Ich bekomme einen Brief von der Schule.",
+   "ar": "أتلقى خطاباً من المدرسة.",
+   "start": 583.19,
+   "end": 586.19
+  },
+  {
+   "n": 153,
+   "speaker": "Anna",
+   "en": "Die Lehrerin möchte mit mir sprechen.",
+   "ar": "المدرّسة تريد أن تتحدث معي.",
+   "start": 586.54,
+   "end": 589.34
+  },
+  {
+   "n": 154,
+   "speaker": "Anna",
+   "en": "Ich mache mir Sorgen um meinen Sohn.",
+   "ar": "أنا قلقة على ابني.",
+   "start": 589.69,
+   "end": 592.09
+  },
+  {
+   "n": 155,
+   "speaker": "Anna",
+   "en": "Wie können wir ihm helfen?",
+   "ar": "كيف نستطيع مساعدته؟",
+   "start": 592.44,
+   "end": 594.88
+  },
+  {
+   "n": 156,
+   "speaker": "Anna",
+   "en": "Er rechnet gut und zeichnet gut.",
+   "ar": "يحسب جيداً ويرسم جيداً.",
+   "start": 595.23,
+   "end": 598.31
+  },
+  {
+   "n": 157,
+   "speaker": "Anna",
+   "en": "Sie hat einen Kunstkurs vorgeschlagen.",
+   "ar": "اقترحت دورة فنون.",
+   "start": 598.66,
+   "end": 601.5
+  },
+  {
+   "n": 158,
+   "speaker": "Anna",
+   "en": "Er ist glücklich.",
+   "ar": "إنه سعيد.",
+   "start": 601.85,
+   "end": 603.65
+  },
+  {
+   "n": 159,
+   "speaker": "Anna",
+   "en": "Ein Brief ist nicht immer schlechte Nachricht.",
+   "ar": "الخطاب ليس دائماً خبراً سيئاً.",
+   "start": 604.65,
+   "end": 607.89
+  },
+  {
+   "n": 160,
+   "speaker": "Anna",
+   "en": "Letzte Übung: sechs Sätze über Kinder und Schule.",
+   "ar": "التمرين الأخير: ست جمل عن الأطفال والمدرسة.",
+   "start": 608.24,
+   "end": 612.8
+  },
+  {
+   "n": 161,
+   "speaker": "Anna",
+   "en": "Mein Kind geht gern in die Schule.",
+   "ar": "طفلي يحب الذهاب إلى المدرسة.",
+   "start": 613.15,
+   "end": 616.07
+  },
+  {
+   "n": 162,
+   "speaker": "Anna",
+   "en": "Es spricht wenig, aber es versteht viel.",
+   "ar": "يتحدث قليلاً، لكنه يفهم كثيراً.",
+   "start": 616.42,
+   "end": 619.98
+  },
+  {
+   "n": 163,
+   "speaker": "Anna",
+   "en": "Die Lehrerin ist freundlich zu ihm.",
+   "ar": "المدرّسة لطيفة معه.",
+   "start": 620.33,
+   "end": 622.81
+  },
+  {
+   "n": 164,
+   "speaker": "Anna",
+   "en": "Es macht einen Kurs am Nachmittag.",
+   "ar": "يحضر دورة بعد الظهر.",
+   "start": 623.16,
+   "end": 626.08
+  },
+  {
+   "n": 165,
+   "speaker": "Anna",
+   "en": "Dort spricht es mehr als zu Hause.",
+   "ar": "هناك يتحدث أكثر من البيت.",
+   "start": 626.43,
+   "end": 629.27
+  },
+  {
+   "n": 166,
+   "speaker": "Anna",
+   "en": "Ich mache mir weniger Sorgen.",
+   "ar": "أقلق أقل الآن.",
+   "start": 630.27,
+   "end": 632.79
+  },
+  {
+   "n": 167,
+   "speaker": "Anna",
+   "en": "Jetzt ist Zeit für die Wiederholung. Zehn wichtige Sätze.",
+   "ar": "الآن وقت التكرار. عشر جمل مهمة.",
+   "start": 633.14,
+   "end": 637.82
+  },
+  {
+   "n": 168,
+   "speaker": "Anna",
+   "en": "Ich sage jeden Satz zweimal. Beim zweiten Mal sprecht ihr mit.",
+   "ar": "أقول كل جملة مرتين. في المرة الثانية تكرّرون معي.",
+   "start": 638.17,
+   "end": 643.25
+  },
+  {
+   "n": 169,
+   "speaker": "Anna",
+   "en": "Nummer eins. Ich bekomme einen Brief von der Schule.",
+   "ar": "الجملة الأولى: أتلقى خطاباً من المدرسة.",
+   "start": 643.6,
+   "end": 647.76
+  },
+  {
+   "n": 170,
+   "speaker": "Anna",
+   "en": "Noch einmal: Ich bekomme einen Brief von der Schule. Ihre Runde.",
+   "ar": "ومرة أخرى: أتلقى خطاباً من المدرسة. دوركم.",
+   "start": 648.11,
+   "end": 653.83
+  },
+  {
+   "n": 171,
+   "speaker": "Anna",
+   "en": "Nummer zwei. Die Lehrerin möchte mit mir sprechen.",
+   "ar": "الجملة الثانية: المدرّسة تريد أن تتحدث معي.",
+   "start": 659.51,
+   "end": 663.79
+  },
+  {
+   "n": 172,
+   "speaker": "Anna",
+   "en": "Noch einmal: Die Lehrerin möchte mit mir sprechen. Ihre Runde.",
+   "ar": "ومرة أخرى: المدرّسة تريد أن تتحدث معي. دوركم.",
+   "start": 664.14,
+   "end": 670.06
+  },
+  {
+   "n": 173,
+   "speaker": "Anna",
+   "en": "Nummer drei. Ich mache mir Sorgen um meinen Sohn.",
+   "ar": "الجملة الثالثة: أنا قلقة على ابني.",
+   "start": 675.74,
+   "end": 679.74
+  },
+  {
+   "n": 174,
+   "speaker": "Anna",
+   "en": "Noch einmal: Ich mache mir Sorgen um meinen Sohn. Ihre Runde.",
+   "ar": "ومرة أخرى: أنا قلقة على ابني. دوركم.",
+   "start": 680.09,
+   "end": 685.25
+  },
+  {
+   "n": 175,
+   "speaker": "Anna",
+   "en": "Nummer vier. Wie können wir ihm helfen?",
+   "ar": "الجملة الرابعة: كيف نستطيع مساعدته؟",
+   "start": 690.93,
+   "end": 694.73
+  },
+  {
+   "n": 176,
+   "speaker": "Anna",
+   "en": "Noch einmal: Wie können wir ihm helfen? Ihre Runde.",
+   "ar": "ومرة أخرى: كيف نستطيع مساعدته؟ دوركم.",
+   "start": 695.08,
+   "end": 700.44
+  },
+  {
+   "n": 177,
+   "speaker": "Anna",
+   "en": "Nummer fünf. Er rechnet gut und zeichnet gut.",
+   "ar": "الجملة الخامسة: يحسب جيداً ويرسم جيداً.",
+   "start": 706.12,
+   "end": 710.76
+  },
+  {
+   "n": 178,
+   "speaker": "Anna",
+   "en": "Noch einmal: Er rechnet gut und zeichnet gut. Ihre Runde.",
+   "ar": "ومرة أخرى: يحسب جيداً ويرسم جيداً. دوركم.",
+   "start": 711.11,
+   "end": 716.55
+  },
+  {
+   "n": 179,
+   "speaker": "Anna",
+   "en": "Nummer sechs. Sie hat einen Kunstkurs vorgeschlagen.",
+   "ar": "الجملة السادسة: اقترحت دورة فنون.",
+   "start": 722.23,
+   "end": 726.47
+  },
+  {
+   "n": 180,
+   "speaker": "Anna",
+   "en": "Noch einmal: Sie hat einen Kunstkurs vorgeschlagen. Ihre Runde.",
+   "ar": "ومرة أخرى: اقترحت دورة فنون. دوركم.",
+   "start": 726.82,
+   "end": 733.38
+  },
+  {
+   "n": 181,
+   "speaker": "Anna",
+   "en": "Nummer sieben. Er geht zweimal pro Woche dorthin.",
+   "ar": "الجملة السابعة: يذهب إلى هناك مرتين في الأسبوع.",
+   "start": 739.06,
+   "end": 743.38
+  },
+  {
+   "n": 182,
+   "speaker": "Anna",
+   "en": "Noch einmal: Er geht zweimal pro Woche dorthin. Ihre Runde.",
+   "ar": "ومرة أخرى: يذهب إلى هناك مرتين في الأسبوع. دوركم.",
+   "start": 743.73,
+   "end": 749.69
+  },
+  {
+   "n": 183,
+   "speaker": "Anna",
+   "en": "Nummer acht. Er ist glücklich.",
+   "ar": "الجملة الثامنة: إنه سعيد.",
+   "start": 755.37,
+   "end": 758.53
+  },
+  {
+   "n": 184,
+   "speaker": "Anna",
+   "en": "Noch einmal: Er ist glücklich. Ihre Runde.",
+   "ar": "ومرة أخرى: إنه سعيد. دوركم.",
+   "start": 758.88,
+   "end": 764.4
+  },
+  {
+   "n": 185,
+   "speaker": "Anna",
+   "en": "Nummer neun. Ein Brief ist keine schlechte Nachricht.",
+   "ar": "الجملة التاسعة: الخطاب ليس خبراً سيئاً.",
+   "start": 770.08,
+   "end": 774.64
+  },
+  {
+   "n": 186,
+   "speaker": "Anna",
+   "en": "Noch einmal: Ein Brief ist keine schlechte Nachricht. Ihre Runde.",
+   "ar": "ومرة أخرى: الخطاب ليس خبراً سيئاً. دوركم.",
+   "start": 774.99,
+   "end": 780.51
+  },
+  {
+   "n": 187,
+   "speaker": "Anna",
+   "en": "Nummer zehn. Fragen ist besser als Angst.",
+   "ar": "الجملة العاشرة: السؤال أفضل من الخوف.",
+   "start": 786.19,
+   "end": 790.43
+  },
+  {
+   "n": 188,
+   "speaker": "Anna",
+   "en": "Noch einmal: Fragen ist besser als Angst. Ihre Runde.",
+   "ar": "ومرة أخرى: السؤال أفضل من الخوف. دوركم.",
+   "start": 791.43,
+   "end": 796.83
+  },
+  {
+   "n": 189,
+   "speaker": "Anna",
+   "en": "Das sind eure Hausaufgaben für heute.",
+   "ar": "هذه واجباتكم لليوم.",
+   "start": 802.51,
+   "end": 805.51
+  },
+  {
+   "n": 190,
+   "speaker": "Anna",
+   "en": "Aufgabe eins: schreibt fünf Sätze über euer Kind oder über ein Kind, das ihr kennt.",
+   "ar": "المهمة الأولى: اكتبوا خمس جمل عن طفلكم أو عن طفل تعرفونه.",
+   "start": 805.86,
+   "end": 813.18
+  },
+  {
+   "n": 191,
+   "speaker": "Anna",
+   "en": "Aufgabe zwei: schreibt drei Sätze mit «sich Sorgen machen».",
+   "ar": "المهمة الثانية: اكتبوا ثلاث جمل باستخدام «يقلق على».",
+   "start": 813.53,
+   "end": 819.21
+  },
+  {
+   "n": 192,
+   "speaker": "Anna",
+   "en": "Aufgabe drei: übt den Satz «Wie können wir ihm helfen?» laut.",
+   "ar": "المهمة الثالثة: تدرّبوا على جملة «كيف نستطيع مساعدته؟» بصوت عالٍ.",
+   "start": 819.56,
+   "end": 826.0
+  },
+  {
+   "n": 193,
+   "speaker": "Anna",
+   "en": "Aufgabe vier: hört diese Folge noch einmal, ohne den Text zu lesen.",
+   "ar": "المهمة الرابعة: استمعوا إلى هذه الحلقة مرة أخرى دون أن تقرؤوا النص.",
+   "start": 826.35,
+   "end": 832.15
+  },
+  {
+   "n": 194,
+   "speaker": "Anna",
+   "en": "Sprecht eure Sätze heute dreimal laut. Laut ist wichtig.",
+   "ar": "قولوا جملكم بصوت عالٍ ثلاث مرات اليوم. الصوت العالي مهم.",
+   "start": 832.5,
+   "end": 837.38
+  },
+  {
+   "n": 195,
+   "speaker": "Anna",
+   "en": "Wenn einige Teile schwierig waren, hört die Folge morgen noch einmal.",
+   "ar": "إذا كانت بعض الأجزاء صعبة، فاستمعوا إلى الحلقة غداً مرة أخرى.",
+   "start": 837.73,
+   "end": 842.65
+  },
+  {
+   "n": 196,
+   "speaker": "Anna",
+   "en": "In der nächsten Folge fährt Anna zum ersten Mal mit dem Fahrrad durch die Stadt, und sie verfährt sich.",
+   "ar": "في الحلقة القادمة تركَب آنا الدراجة في المدينة لأول مرة، وتضلّ الطريق.",
+   "start": 843.0,
+   "end": 849.96
+  },
+  {
+   "n": 197,
+   "speaker": "Anna",
+   "en": "Dieser Podcast ist Teil eurer Reise mit euren täglichen Videos.",
+   "ar": "هذا البودكاست جزء من رحلتكم مع فيديوهاتكم اليومية.",
+   "start": 850.31,
+   "end": 855.35
+  },
+  {
+   "n": 198,
+   "speaker": "Anna",
+   "en": "Seht euer Video jeden Tag, lernt eure Sätze und sprecht laut.",
+   "ar": "شاهدوا فيديوهاتكم كل يوم، وتعلّموا جملكم، وتحدثوا بصوت عالٍ.",
+   "start": 855.7,
+   "end": 862.06
+  },
+  {
+   "n": 199,
+   "speaker": "Anna",
+   "en": "Stück für Stück, Tag für Tag werdet ihr Deutsch sprechen.",
+   "ar": "قطعة بعد قطعة، ويوماً بعد يوم، ستتحدثون الألمانية.",
+   "start": 862.41,
+   "end": 867.37
+  },
+  {
+   "n": 200,
+   "speaker": "Anna",
+   "en": "Danke, dass ihr «Deutsch Einfach» gehört habt, Niveau A2.",
+   "ar": "شكراً لاستماعكم إلى «دويتش أينفاخ»، المستوى المبتدئ الثاني.",
+   "start": 867.72,
+   "end": 872.44
+  },
+  {
+   "n": 201,
+   "speaker": "Anna",
+   "en": "Weiter üben, weiter lächeln, bis bald.",
+   "ar": "واصلوا التمرين، وواصلوا الابتسام، إلى اللقاء قريباً.",
+   "start": 872.79,
+   "end": 877.03
+  },
+  {
+   "n": 202,
+   "speaker": "Anna",
+   "en": "Ein letztes Mal unser Motto: hören, wiederholen, behalten.",
+   "ar": "وللمرة الأخيرة شعارنا: استمعوا، وكرّروا، واحفظوا.",
+   "start": 877.38,
+   "end": 883.34
+  },
+  {
+   "n": 203,
+   "speaker": "Anna",
+   "en": "Hören. Wiederholen. Behalten.",
+   "ar": "استمعوا. كرّروا. احفظوا.",
+   "start": 883.69,
+   "end": 887.65
+  },
+  {
+   "n": 204,
+   "speaker": "Anna",
+   "en": "Bis zur nächsten Folge bei «Deutsch Einfach».",
+   "ar": "إلى الحلقة القادمة في «دويتش أينفاخ».",
+   "start": 888.0,
+   "end": 891.24
+  }
+ ],
+ "lineAudio": {
+  "base": "https://raw.githubusercontent.com/ahmedelzeaky85/german-podcasts-a2/main/ep14/lines/",
+  "ext": "mp3",
+  "count": 204,
+  "ver": "800438b0",
+  "prefix": "de-a2-ep14"
+ }
+}

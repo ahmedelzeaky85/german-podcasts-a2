@@ -1,0 +1,41 @@
+{
+ "id": "de-a2-ep14",
+ "order": 14,
+ "level": "A2",
+ "language": "de",
+ "titleEn": "Ein Gespräch in der Schule",
+ "titleAr": "مقابلة في المدرسة",
+ "durationSeconds": 891.24,
+ "renditions": {
+  "720p": {
+   "file": "720.mp4",
+   "bytes": 20719189,
+   "sha256": "f57321b3612200b2acb22d98911aaeada2c6e1ad563ea7c4a196cce323ed9b04"
+  },
+  "480p": {
+   "file": "480.mp4",
+   "bytes": 14210623,
+   "sha256": "b7d0287106e9658e0d17444b4a9d4d6d2e998b3a156cf3c24d6d5af387937af6"
+  },
+  "240p": {
+   "file": "240.mp4",
+   "bytes": 11366190,
+   "sha256": "8b06349d168e21894cfcce1ce54ecd10c03a2f31f220d1a19e0dded42e2dd003"
+  }
+ },
+ "width": 720,
+ "height": 1280,
+ "fps": 15,
+ "lines": 204,
+ "lineAudio": {
+  "base": "https://raw.githubusercontent.com/ahmedelzeaky85/german-podcasts-a2/main/ep14/lines/",
+  "ext": "mp3",
+  "count": 204,
+  "ver": "800438b0",
+  "prefix": "de-a2-ep14"
+ },
+ "arVtt": "ep14.ar.vtt",
+ "arVttBytes": 18661,
+ "arVttSha256": "c32551a91257e1a477e9d51e75d95db4899065782bc427f152157fc76678396f",
+ "arabicLatinLines": []
+}
