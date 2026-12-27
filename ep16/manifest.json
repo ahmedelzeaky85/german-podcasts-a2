@@ -1,0 +1,41 @@
+{
+ "id": "de-a2-ep16",
+ "order": 16,
+ "level": "A2",
+ "language": "de",
+ "titleEn": "Der Schlüssel ist weg",
+ "titleAr": "المفتاح ضاع",
+ "durationSeconds": 855.81,
+ "renditions": {
+  "720p": {
+   "file": "720.mp4",
+   "bytes": 19775939,
+   "sha256": "abf6e86aa7325cb07427ee8ab4fad45e4f49a363468646af3c59c291e0902cb7"
+  },
+  "480p": {
+   "file": "480.mp4",
+   "bytes": 13559854,
+   "sha256": "3d21e21b0621428b1a2ecbc049d0ccb7905bd0c08eb201d100a91d4bff2b891a"
+  },
+  "240p": {
+   "file": "240.mp4",
+   "bytes": 10886268,
+   "sha256": "86435c76f7c6227b96c48f1cd24c8adba1bae175b48924ad22178f0861b0d662"
+  }
+ },
+ "width": 720,
+ "height": 1280,
+ "fps": 15,
+ "lines": 191,
+ "lineAudio": {
+  "base": "https://raw.githubusercontent.com/ahmedelzeaky85/german-podcasts-a2/main/ep16/lines/",
+  "ext": "mp3",
+  "count": 191,
+  "ver": "64fc45d6",
+  "prefix": "de-a2-ep16"
+ },
+ "arVtt": "ep16.ar.vtt",
+ "arVttBytes": 17918,
+ "arVttSha256": "bc7c8df341022032ec4dbe186214fda0ef0e9dd71bd3d57e569f10291192089f",
+ "arabicLatinLines": []
+}
