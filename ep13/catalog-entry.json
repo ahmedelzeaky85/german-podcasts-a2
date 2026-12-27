@@ -1,0 +1,1704 @@
+{
+ "id": "de-a2-ep13",
+ "kind": "podcast",
+ "level": "A2",
+ "order": 13,
+ "titleEn": "Das Straßenfest",
+ "titleAr": "حفلة الشارع",
+ "productionStatus": "ready",
+ "voiceRevision": "de-aoede-charon-1",
+ "producerReleaseHold": false,
+ "releaseStatus": "preview_ready",
+ "holdReasons": [],
+ "durationSeconds": 889.5,
+ "renditions": [
+  {
+   "quality": "720p",
+   "url": "https://raw.githubusercontent.com/ahmedelzeaky85/german-podcasts-a2/main/ep13/720.mp4",
+   "bytes": 21078946,
+   "producerVerified": false,
+   "sha256": "ada0a165d71221481eb16ccbcc6d56aa268fb91ae82404dea78cd24e68034321"
+  },
+  {
+   "quality": "480p",
+   "url": "https://raw.githubusercontent.com/ahmedelzeaky85/german-podcasts-a2/main/ep13/480.mp4",
+   "bytes": 14573896,
+   "producerVerified": false,
+   "sha256": "686a4d90b2b2176d6b0dd7ddfae2b91c26737dcc3c4dbc1d9fa96f9b745263e4"
+  },
+  {
+   "quality": "240p",
+   "url": "https://raw.githubusercontent.com/ahmedelzeaky85/german-podcasts-a2/main/ep13/240.mp4",
+   "bytes": 11800353,
+   "producerVerified": false,
+   "sha256": "48e003bfcb091a1af4f4aa59fa9e478a1f36e14a1d751463dba52e4c48f21932"
+  }
+ ],
+ "missing": [
+  "quizzes"
+ ],
+ "sentences": [],
+ "quiz": [],
+ "quizAvailable": false,
+ "arVtt": "https://raw.githubusercontent.com/ahmedelzeaky85/german-podcasts-a2/main/ep13/ep13.ar.vtt",
+ "mediaNeedsReverify": false,
+ "contentMissing": false,
+ "format": "dialogue",
+ "transcript": [
+  {
+   "n": 1,
+   "speaker": "Anna",
+   "en": "Hallo und willkommen zurück bei «Deutsch Einfach», dem Podcast, der euch Deutsch Schritt für Schritt beibringt.",
+   "ar": "أهلاً بعودتكم إلى «دويتش أينفاخ»، البودكاست الذي يعلّمكم الألمانية خطوة بخطوة.",
+   "start": 0.0,
+   "end": 7.48
+  },
+  {
+   "n": 2,
+   "speaker": "Anna",
+   "en": "Das ist Niveau A2, Folge dreizehn.",
+   "ar": "هذا المستوى المبتدئ الثاني، الحلقة الثالثة عشرة.",
+   "start": 7.83,
+   "end": 12.11
+  },
+  {
+   "n": 3,
+   "speaker": "Anna",
+   "en": "In Annas Straße gibt es ein Fest. Alle Nachbarn machen mit.",
+   "ar": "في شارع آنا هناك حفلة. كل الجيران يشاركون.",
+   "start": 12.46,
+   "end": 17.5
+  },
+  {
+   "n": 4,
+   "speaker": "Anna",
+   "en": "Jeder kocht etwas, und Anna hat eine kleine Aufgabe.",
+   "ar": "كل واحد يطبخ شيئاً، ولآنا مهمة صغيرة.",
+   "start": 17.85,
+   "end": 22.41
+  },
+  {
+   "n": 5,
+   "speaker": "Anna",
+   "en": "Die Geschichte heißt «Das Straßenfest».",
+   "ar": "القصة عنوانها «حفلة الشارع».",
+   "start": 22.76,
+   "end": 26.12
+  },
+  {
+   "n": 6,
+   "speaker": "Anna",
+   "en": "Jonas hilft beim Aufbau, und am Abend sprechen alle miteinander.",
+   "ar": "يساعد يوناس في التجهيز، وفي المساء يتحدث الجميع مع بعضهم.",
+   "start": 26.47,
+   "end": 31.63
+  },
+  {
+   "n": 7,
+   "speaker": "Anna",
+   "en": "Hört das Gespräch, dann hört es noch einmal und sprecht laut nach.",
+   "ar": "استمعوا إلى المحادثة، ثم استمعوا إليها مرة أخرى وكرّروا بصوت عالٍ.",
+   "start": 31.98,
+   "end": 37.62
+  },
+  {
+   "n": 8,
+   "speaker": "Anna",
+   "en": "Die Geschichte hat drei Teile. Nach jedem Teil wiederhole ich die wichtigen Sätze.",
+   "ar": "القصة من ثلاثة أجزاء. بعد كل جزء أكرّر الجمل المهمة.",
+   "start": 37.97,
+   "end": 43.77
+  },
+  {
+   "n": 9,
+   "speaker": "Anna",
+   "en": "Am Ende wiederholen wir zusammen zehn Sätze, und ihr antwortet laut.",
+   "ar": "في النهاية نكرّر معاً عشر جمل، وأنتم تجيبون بصوت عالٍ.",
+   "start": 44.12,
+   "end": 49.84
+  },
+  {
+   "n": 10,
+   "speaker": "Anna",
+   "en": "Seid ihr bereit? Fangen wir an.",
+   "ar": "هل أنتم مستعدون؟ لنبدأ.",
+   "start": 50.84,
+   "end": 53.32
+  },
+  {
+   "n": 11,
+   "speaker": "Jonas",
+   "en": "Am Samstag ist das Straßenfest, oder?",
+   "ar": "يوم السبت حفلة الشارع، أليس كذلك؟",
+   "start": 53.67,
+   "end": 56.91
+  },
+  {
+   "n": 12,
+   "speaker": "Anna",
+   "en": "Ja. Die Straße ist von zwei bis zehn Uhr zu.",
+   "ar": "نعم. الشارع مغلق من الثانية إلى العاشرة.",
+   "start": 57.26,
+   "end": 61.42
+  },
+  {
+   "n": 13,
+   "speaker": "Jonas",
+   "en": "Und wer organisiert das?",
+   "ar": "ومن ينظم ذلك؟",
+   "start": 61.77,
+   "end": 63.97
+  },
+  {
+   "n": 14,
+   "speaker": "Anna",
+   "en": "Frau Berger und Herr Kaya. Sie machen das jedes Jahr.",
+   "ar": "السيدة بيرغر والسيد كايا. يفعلان ذلك كل سنة.",
+   "start": 64.32,
+   "end": 68.88
+  },
+  {
+   "n": 15,
+   "speaker": "Jonas",
+   "en": "Und was machst du?",
+   "ar": "وماذا تفعلين أنت؟",
+   "start": 69.23,
+   "end": 71.31
+  },
+  {
+   "n": 16,
+   "speaker": "Anna",
+   "en": "Ich mache einen Kuchen. Wie beim Schulfest.",
+   "ar": "سأصنع كعكة. كما في حفلة المدرسة.",
+   "start": 71.66,
+   "end": 75.26
+  },
+  {
+   "n": 17,
+   "speaker": "Jonas",
+   "en": "Nur einen Kuchen?",
+   "ar": "كعكة واحدة فقط؟",
+   "start": 75.61,
+   "end": 77.65
+  },
+  {
+   "n": 18,
+   "speaker": "Anna",
+   "en": "Nein. Ich habe noch eine Aufgabe. Ich stehe am Kuchenstand.",
+   "ar": "لا. لديّ مهمة أخرى. سأقف عند كشك الكعك.",
+   "start": 78.0,
+   "end": 83.04
+  },
+  {
+   "n": 19,
+   "speaker": "Jonas",
+   "en": "Von wann bis wann?",
+   "ar": "من متى إلى متى؟",
+   "start": 83.39,
+   "end": 85.59
+  },
+  {
+   "n": 20,
+   "speaker": "Anna",
+   "en": "Von vier bis sechs. Zwei Stunden.",
+   "ar": "من الرابعة إلى السادسة. ساعتان.",
+   "start": 85.94,
+   "end": 88.98
+  },
+  {
+   "n": 21,
+   "speaker": "Jonas",
+   "en": "Und danach?",
+   "ar": "وبعد ذلك؟",
+   "start": 89.33,
+   "end": 90.61
+  },
+  {
+   "n": 22,
+   "speaker": "Anna",
+   "en": "Danach bin ich frei. Und ich kann mit allen sprechen.",
+   "ar": "بعد ذلك أكون حرة. وأستطيع التحدث مع الجميع.",
+   "start": 90.96,
+   "end": 94.96
+  },
+  {
+   "n": 23,
+   "speaker": "Jonas",
+   "en": "Wie viele Nachbarn kommen?",
+   "ar": "كم جاراً سيأتي؟",
+   "start": 95.31,
+   "end": 97.51
+  },
+  {
+   "n": 24,
+   "speaker": "Anna",
+   "en": "Alle. Etwa fünfzig Personen.",
+   "ar": "الجميع. نحو خمسين شخصاً.",
+   "start": 97.86,
+   "end": 100.62
+  },
+  {
+   "n": 25,
+   "speaker": "Jonas",
+   "en": "Fünfzig? Das ist viel.",
+   "ar": "خمسون؟ هذا كثير.",
+   "start": 100.97,
+   "end": 103.49
+  },
+  {
+   "n": 26,
+   "speaker": "Anna",
+   "en": "Es gibt lange Tische auf der Straße. Jeder bringt einen Stuhl mit.",
+   "ar": "هناك طاولات طويلة في الشارع. كل واحد يحضر كرسياً معه.",
+   "start": 103.84,
+   "end": 108.88
+  },
+  {
+   "n": 27,
+   "speaker": "Jonas",
+   "en": "Und was bringst du mit?",
+   "ar": "وماذا تحضرين أنت؟",
+   "start": 109.23,
+   "end": 111.23
+  },
+  {
+   "n": 28,
+   "speaker": "Anna",
+   "en": "Den Kuchen, einen Stuhl und ein Getränk.",
+   "ar": "الكعكة، وكرسياً، ومشروباً.",
+   "start": 111.58,
+   "end": 115.54
+  },
+  {
+   "n": 29,
+   "speaker": "Jonas",
+   "en": "Und ich?",
+   "ar": "وأنا؟",
+   "start": 115.89,
+   "end": 117.09
+  },
+  {
+   "n": 30,
+   "speaker": "Anna",
+   "en": "Du kommst mit und hilfst beim Aufbau. Um zwölf.",
+   "ar": "تأتي وتساعد في التجهيز. في الثانية عشرة.",
+   "start": 117.44,
+   "end": 121.36
+  },
+  {
+   "n": 31,
+   "speaker": "Jonas",
+   "en": "Um zwölf? So früh?",
+   "ar": "في الثانية عشرة؟ مبكراً جداً؟",
+   "start": 121.71,
+   "end": 124.35
+  },
+  {
+   "n": 32,
+   "speaker": "Anna",
+   "en": "Die Tische sind schwer. Wir brauchen viele Hände.",
+   "ar": "الطاولات ثقيلة. نحتاج أيدي كثيرة.",
+   "start": 124.7,
+   "end": 128.98
+  },
+  {
+   "n": 33,
+   "speaker": "Jonas",
+   "en": "Gut. Um zwölf bin ich da.",
+   "ar": "جيد. في الثانية عشرة سأكون هناك.",
+   "start": 129.33,
+   "end": 131.61
+  },
+  {
+   "n": 34,
+   "speaker": "Anna",
+   "en": "Danke. Ohne dich schaffe ich das nicht.",
+   "ar": "شكراً. بدونك لن أستطيع.",
+   "start": 131.96,
+   "end": 135.08
+  },
+  {
+   "n": 35,
+   "speaker": "Jonas",
+   "en": "Du schaffst das auch allein. Aber zu zweit ist es besser.",
+   "ar": "تستطيعين وحدك أيضاً. لكن معاً أفضل.",
+   "start": 135.43,
+   "end": 139.59
+  },
+  {
+   "n": 36,
+   "speaker": "Anna",
+   "en": "Viel besser.",
+   "ar": "أفضل بكثير.",
+   "start": 139.94,
+   "end": 141.58
+  },
+  {
+   "n": 37,
+   "speaker": "Jonas",
+   "en": "Und wer macht die Musik?",
+   "ar": "ومن يقوم بالموسيقى؟",
+   "start": 141.93,
+   "end": 143.93
+  },
+  {
+   "n": 38,
+   "speaker": "Anna",
+   "en": "Zwei Nachbarn mit Gitarren. Sie spielen am Abend.",
+   "ar": "جاران بالغيتار. يعزفان في المساء.",
+   "start": 144.28,
+   "end": 148.84
+  },
+  {
+   "n": 39,
+   "speaker": "Jonas",
+   "en": "Das klingt nach einem guten Fest.",
+   "ar": "هذا يبدو حفلة جيدة.",
+   "start": 149.19,
+   "end": 151.87
+  },
+  {
+   "n": 40,
+   "speaker": "Anna",
+   "en": "Ich hoffe es. Es ist mein erstes Straßenfest.",
+   "ar": "آمل ذلك. إنها أول حفلة شارع لي.",
+   "start": 152.87,
+   "end": 156.27
+  },
+  {
+   "n": 41,
+   "speaker": "Anna",
+   "en": "Das war der erste Teil. Hören wir die wichtigen Sätze noch einmal.",
+   "ar": "كان هذا الجزء الأول. لنسمع الجمل المهمة مرة أخرى.",
+   "start": 156.62,
+   "end": 161.1
+  },
+  {
+   "n": 42,
+   "speaker": "Anna",
+   "en": "Am Samstag ist das Straßenfest.",
+   "ar": "يوم السبت حفلة الشارع.",
+   "start": 161.45,
+   "end": 164.41
+  },
+  {
+   "n": 43,
+   "speaker": "Anna",
+   "en": "Die Straße ist von zwei bis zehn Uhr zu.",
+   "ar": "الشارع مغلق من الثانية إلى العاشرة.",
+   "start": 164.76,
+   "end": 168.32
+  },
+  {
+   "n": 44,
+   "speaker": "Anna",
+   "en": "Ich stehe am Kuchenstand.",
+   "ar": "سأقف عند كشك الكعك.",
+   "start": 168.67,
+   "end": 170.91
+  },
+  {
+   "n": 45,
+   "speaker": "Anna",
+   "en": "Jeder bringt einen Stuhl mit.",
+   "ar": "كل واحد يحضر كرسياً معه.",
+   "start": 171.26,
+   "end": 173.98
+  },
+  {
+   "n": 46,
+   "speaker": "Anna",
+   "en": "Wir brauchen viele Hände.",
+   "ar": "نحتاج أيدي كثيرة.",
+   "start": 174.33,
+   "end": 176.49
+  },
+  {
+   "n": 47,
+   "speaker": "Anna",
+   "en": "«Zu» heißt hier: geschlossen. Die Straße ist zu.",
+   "ar": "«zu» هنا تعني: مغلق. الشارع مغلق.",
+   "start": 176.84,
+   "end": 181.52
+  },
+  {
+   "n": 48,
+   "speaker": "Anna",
+   "en": "Präpositionen mit Dativ: mit dem Stuhl, bei der Nachbarin, nach dem Fest, zu dem Stand.",
+   "ar": "حروف الجر مع حالة الجر: مع الكرسي، عند الجارة، بعد الحفلة، إلى الكشك.",
+   "start": 181.87,
+   "end": 191.67
+  },
+  {
+   "n": 49,
+   "speaker": "Anna",
+   "en": "«Zum» ist «zu dem» und «zur» ist «zu der».",
+   "ar": "«zum» هي «إلى الـ» للمذكر، و«zur» هي «إلى الـ» للمؤنث.",
+   "start": 192.02,
+   "end": 197.66
+  },
+  {
+   "n": 50,
+   "speaker": "Anna",
+   "en": "Es ist mein erstes Straßenfest.",
+   "ar": "إنها أول حفلة شارع لي.",
+   "start": 198.66,
+   "end": 201.3
+  },
+  {
+   "n": 51,
+   "speaker": "Jonas",
+   "en": "Ich bin da. Wo sind die Tische?",
+   "ar": "أنا هنا. أين الطاولات؟",
+   "start": 201.65,
+   "end": 204.17
+  },
+  {
+   "n": 52,
+   "speaker": "Anna",
+   "en": "Im Hof. Herr Kaya wartet schon.",
+   "ar": "في الساحة. السيد كايا ينتظر بالفعل.",
+   "start": 204.52,
+   "end": 207.48
+  },
+  {
+   "n": 53,
+   "speaker": "Jonas",
+   "en": "Wie viele Tische?",
+   "ar": "كم طاولة؟",
+   "start": 207.83,
+   "end": 209.39
+  },
+  {
+   "n": 54,
+   "speaker": "Anna",
+   "en": "Sechs lange Tische und zwanzig Stühle.",
+   "ar": "ست طاولات طويلة وعشرون كرسياً.",
+   "start": 209.74,
+   "end": 213.74
+  },
+  {
+   "n": 55,
+   "speaker": "Jonas",
+   "en": "Und die Stühle?",
+   "ar": "والكراسي؟",
+   "start": 214.09,
+   "end": 215.77
+  },
+  {
+   "n": 56,
+   "speaker": "Anna",
+   "en": "Die Stühle kommen von den Nachbarn. Jeder bringt einen mit.",
+   "ar": "الكراسي تأتي من الجيران. كل واحد يحضر كرسياً معه.",
+   "start": 216.12,
+   "end": 220.44
+  },
+  {
+   "n": 57,
+   "speaker": "Jonas",
+   "en": "Gut. Ich nehme den ersten Tisch.",
+   "ar": "جيد. سآخذ الطاولة الأولى.",
+   "start": 220.79,
+   "end": 223.35
+  },
+  {
+   "n": 58,
+   "speaker": "Anna",
+   "en": "Ich helfe dir. Zusammen ist es leichter.",
+   "ar": "سأساعدك. معاً يكون أسهل.",
+   "start": 223.7,
+   "end": 226.82
+  },
+  {
+   "n": 59,
+   "speaker": "Jonas",
+   "en": "Vorsicht, der Tisch ist schwer.",
+   "ar": "انتبهي، الطاولة ثقيلة.",
+   "start": 227.17,
+   "end": 230.09
+  },
+  {
+   "n": 60,
+   "speaker": "Anna",
+   "en": "Ich weiß. Ich halte die andere Seite.",
+   "ar": "أعرف. سأحمل الجهة الأخرى.",
+   "start": 230.44,
+   "end": 233.32
+  },
+  {
+   "n": 61,
+   "speaker": "Jonas",
+   "en": "So. Jetzt der zweite Tisch.",
+   "ar": "هكذا. الآن الطاولة الثانية.",
+   "start": 233.67,
+   "end": 236.59
+  },
+  {
+   "n": 62,
+   "speaker": "Anna",
+   "en": "Wo kommt der zweite Tisch hin?",
+   "ar": "أين توضع الطاولة الثانية؟",
+   "start": 236.94,
+   "end": 239.1
+  },
+  {
+   "n": 63,
+   "speaker": "Jonas",
+   "en": "Neben den ersten. Aber lass einen Meter Platz.",
+   "ar": "بجانب الأولى. لكن اتركي متراً مساحة.",
+   "start": 239.45,
+   "end": 243.37
+  },
+  {
+   "n": 64,
+   "speaker": "Anna",
+   "en": "Warum?",
+   "ar": "لماذا؟",
+   "start": 243.72,
+   "end": 244.88
+  },
+  {
+   "n": 65,
+   "speaker": "Jonas",
+   "en": "Damit die Leute durchgehen können.",
+   "ar": "ليتمكن الناس من المرور.",
+   "start": 245.23,
+   "end": 247.55
+  },
+  {
+   "n": 66,
+   "speaker": "Anna",
+   "en": "Ah, verstehe. Ein Meter.",
+   "ar": "آه، فهمت. متر واحد.",
+   "start": 247.9,
+   "end": 251.02
+  },
+  {
+   "n": 67,
+   "speaker": "Jonas",
+   "en": "Frau Berger hat gesagt, dass es eine Bühne gibt.",
+   "ar": "قالت السيدة بيرغر إن هناك منصة.",
+   "start": 251.37,
+   "end": 254.93
+  },
+  {
+   "n": 68,
+   "speaker": "Anna",
+   "en": "Eine Bühne? Für die Gitarren?",
+   "ar": "منصة؟ للغيتارات؟",
+   "start": 255.28,
+   "end": 258.0
+  },
+  {
+   "n": 69,
+   "speaker": "Jonas",
+   "en": "Ja. Und für eine kleine Rede.",
+   "ar": "نعم. ولكلمة قصيرة.",
+   "start": 258.35,
+   "end": 261.07
+  },
+  {
+   "n": 70,
+   "speaker": "Anna",
+   "en": "Eine Rede? Wer spricht?",
+   "ar": "كلمة؟ ومن يتحدث؟",
+   "start": 261.42,
+   "end": 263.78
+  },
+  {
+   "n": 71,
+   "speaker": "Jonas",
+   "en": "Herr Kaya. Er sagt ein paar Worte. Fünf Minuten.",
+   "ar": "السيد كايا. سيقول بضع كلمات. خمس دقائق.",
+   "start": 264.13,
+   "end": 268.65
+  },
+  {
+   "n": 72,
+   "speaker": "Anna",
+   "en": "Fünf Minuten auf Deutsch vor fünfzig Menschen. Ich könnte das nicht.",
+   "ar": "خمس دقائق بالألمانية أمام خمسين شخصاً. لا أستطيع ذلك.",
+   "start": 269.0,
+   "end": 274.36
+  },
+  {
+   "n": 73,
+   "speaker": "Jonas",
+   "en": "Du sprichst jeden Tag mit Menschen. Im Laden.",
+   "ar": "أنت تتحدثين مع الناس كل يوم. في المتجر.",
+   "start": 274.71,
+   "end": 278.31
+  },
+  {
+   "n": 74,
+   "speaker": "Anna",
+   "en": "Das ist anders. Da bin ich eine Mitarbeiterin, nicht eine Nachbarin.",
+   "ar": "الأمر مختلف. هناك أنا موظفة، لا جارة.",
+   "start": 278.66,
+   "end": 282.82
+  },
+  {
+   "n": 75,
+   "speaker": "Jonas",
+   "en": "Du bist beides. Und die Leute kennen dich schon.",
+   "ar": "أنت الاثنتان. والناس يعرفونك بالفعل.",
+   "start": 283.17,
+   "end": 286.45
+  },
+  {
+   "n": 76,
+   "speaker": "Anna",
+   "en": "Vielleicht. Aber heute rede ich nicht auf der Bühne.",
+   "ar": "ربما. لكن اليوم لن أتحدث على المنصة.",
+   "start": 286.8,
+   "end": 290.32
+  },
+  {
+   "n": 77,
+   "speaker": "Jonas",
+   "en": "Heute nicht. Vielleicht nächstes Jahr.",
+   "ar": "ليس اليوم. ربما العام القادم.",
+   "start": 291.32,
+   "end": 294.08
+  },
+  {
+   "n": 78,
+   "speaker": "Anna",
+   "en": "Das war der zweite Teil. Die wichtigen Sätze noch einmal.",
+   "ar": "كان هذا الجزء الثاني. الجمل المهمة مرة أخرى.",
+   "start": 294.43,
+   "end": 298.31
+  },
+  {
+   "n": 79,
+   "speaker": "Anna",
+   "en": "Ich nehme den ersten Tisch.",
+   "ar": "سآخذ الطاولة الأولى.",
+   "start": 298.66,
+   "end": 301.3
+  },
+  {
+   "n": 80,
+   "speaker": "Anna",
+   "en": "Vorsicht, der Tisch ist schwer.",
+   "ar": "انتبهي، الطاولة ثقيلة.",
+   "start": 301.65,
+   "end": 304.49
+  },
+  {
+   "n": 81,
+   "speaker": "Anna",
+   "en": "Lass einen Meter Platz.",
+   "ar": "اتركي متراً مساحة.",
+   "start": 304.84,
+   "end": 307.28
+  },
+  {
+   "n": 82,
+   "speaker": "Anna",
+   "en": "Es gibt eine kleine Bühne.",
+   "ar": "هناك منصة صغيرة.",
+   "start": 307.63,
+   "end": 309.99
+  },
+  {
+   "n": 83,
+   "speaker": "Anna",
+   "en": "Er sagt ein paar Worte.",
+   "ar": "سيقول بضع كلمات.",
+   "start": 310.34,
+   "end": 312.78
+  },
+  {
+   "n": 84,
+   "speaker": "Anna",
+   "en": "«Damit» erklärt den Zweck: Damit die Leute durchgehen können.",
+   "ar": "أداة «damit» تشرح الغرض: ليتمكن الناس من المرور.",
+   "start": 313.13,
+   "end": 317.93
+  },
+  {
+   "n": 85,
+   "speaker": "Anna",
+   "en": "«Lass» ist der Imperativ mit «du»: Lass Platz!",
+   "ar": "«Lass» هي صيغة الأمر مع «du»: اترك مساحة!",
+   "start": 318.28,
+   "end": 322.28
+  },
+  {
+   "n": 86,
+   "speaker": "Anna",
+   "en": "Ich könnte das nicht.",
+   "ar": "لا أستطيع ذلك.",
+   "start": 322.63,
+   "end": 324.35
+  },
+  {
+   "n": 87,
+   "speaker": "Anna",
+   "en": "Vielleicht nächstes Jahr.",
+   "ar": "ربما العام القادم.",
+   "start": 325.35,
+   "end": 327.43
+  },
+  {
+   "n": 88,
+   "speaker": "Jonas",
+   "en": "Und? Wie war das Fest?",
+   "ar": "وماذا؟ كيف كانت الحفلة؟",
+   "start": 327.78,
+   "end": 329.86
+  },
+  {
+   "n": 89,
+   "speaker": "Anna",
+   "en": "Es war wunderbar. Die ganze Straße war voll.",
+   "ar": "كانت رائعة. الشارع كله كان ممتلئاً.",
+   "start": 330.21,
+   "end": 334.21
+  },
+  {
+   "n": 90,
+   "speaker": "Jonas",
+   "en": "Und dein Kuchen?",
+   "ar": "وكعكتك؟",
+   "start": 334.56,
+   "end": 336.12
+  },
+  {
+   "n": 91,
+   "speaker": "Anna",
+   "en": "Um sechs war er weg. Alle haben ihn gegessen.",
+   "ar": "في السادسة كانت قد انتهت. الجميع أكلها.",
+   "start": 336.47,
+   "end": 340.23
+  },
+  {
+   "n": 92,
+   "speaker": "Jonas",
+   "en": "Wirklich? Alle?",
+   "ar": "حقاً؟ الجميع؟",
+   "start": 340.58,
+   "end": 342.58
+  },
+  {
+   "n": 93,
+   "speaker": "Anna",
+   "en": "Ein Kind ist dreimal gekommen. Das war das beste Kompliment.",
+   "ar": "جاء طفل ثلاث مرات. كانت هذه أفضل مجاملة.",
+   "start": 342.93,
+   "end": 347.77
+  },
+  {
+   "n": 94,
+   "speaker": "Jonas",
+   "en": "Und der Kuchenstand?",
+   "ar": "وكشك الكعك؟",
+   "start": 348.12,
+   "end": 349.96
+  },
+  {
+   "n": 95,
+   "speaker": "Anna",
+   "en": "Ich habe zwei Stunden dort gestanden. Mit Frau Albrecht.",
+   "ar": "وقفت هناك ساعتين. مع السيدة ألبرشت.",
+   "start": 350.31,
+   "end": 354.83
+  },
+  {
+   "n": 96,
+   "speaker": "Jonas",
+   "en": "Ihr habt zusammen gearbeitet?",
+   "ar": "عملتما معاً؟",
+   "start": 355.18,
+   "end": 357.34
+  },
+  {
+   "n": 97,
+   "speaker": "Anna",
+   "en": "Ja. Sie arbeitet in der Bäckerei. Sie kennt alle Leute.",
+   "ar": "نعم. تعمل في المخبز. تعرف كل الناس.",
+   "start": 357.69,
+   "end": 362.41
+  },
+  {
+   "n": 98,
+   "speaker": "Jonas",
+   "en": "Und du?",
+   "ar": "وأنت؟",
+   "start": 362.76,
+   "end": 363.92
+  },
+  {
+   "n": 99,
+   "speaker": "Anna",
+   "en": "Ich kenne jetzt auch viele. Drei Namen habe ich behalten.",
+   "ar": "أعرف الآن كثيرين أيضاً. حفظت ثلاثة أسماء.",
+   "start": 364.27,
+   "end": 368.75
+  },
+  {
+   "n": 100,
+   "speaker": "Jonas",
+   "en": "Welche?",
+   "ar": "أيها؟",
+   "start": 369.1,
+   "end": 370.3
+  },
+  {
+   "n": 101,
+   "speaker": "Anna",
+   "en": "Herr Kaya, Frau Albrecht und eine Frau, die immer lacht. Sie heißt Gisela.",
+   "ar": "السيد كايا، والسيدة ألبرشت، وسيدة تضحك دائماً. اسمها جيزيلا.",
+   "start": 370.65,
+   "end": 377.05
+  },
+  {
+   "n": 102,
+   "speaker": "Jonas",
+   "en": "Und die Rede von Herrn Kaya?",
+   "ar": "وكلمة السيد كايا؟",
+   "start": 377.4,
+   "end": 380.0
+  },
+  {
+   "n": 103,
+   "speaker": "Anna",
+   "en": "Sie war kurz und lustig. Alle haben gelacht.",
+   "ar": "كانت قصيرة ومضحكة. ضحك الجميع.",
+   "start": 380.35,
+   "end": 384.51
+  },
+  {
+   "n": 104,
+   "speaker": "Jonas",
+   "en": "Und die Musik?",
+   "ar": "والموسيقى؟",
+   "start": 384.86,
+   "end": 386.54
+  },
+  {
+   "n": 105,
+   "speaker": "Anna",
+   "en": "Die zwei Gitarren waren sehr schön. Die Kinder haben getanzt.",
+   "ar": "كانت الغيتاران جميلتين جداً. رقص الأطفال.",
+   "start": 386.89,
+   "end": 391.93
+  },
+  {
+   "n": 106,
+   "speaker": "Jonas",
+   "en": "Und du?",
+   "ar": "وأنت؟",
+   "start": 392.28,
+   "end": 393.48
+  },
+  {
+   "n": 107,
+   "speaker": "Anna",
+   "en": "Ich habe auch getanzt. Nur ein bisschen.",
+   "ar": "رقصت أنا أيضاً. قليلاً فقط.",
+   "start": 393.83,
+   "end": 396.79
+  },
+  {
+   "n": 108,
+   "speaker": "Jonas",
+   "en": "Wirklich? Das glaube ich nicht.",
+   "ar": "حقاً؟ لا أصدق ذلك.",
+   "start": 397.14,
+   "end": 400.1
+  },
+  {
+   "n": 109,
+   "speaker": "Anna",
+   "en": "Doch. Mit Gisela und zwei Kindern.",
+   "ar": "بلى. مع جيزيلا وطفلين.",
+   "start": 400.45,
+   "end": 403.37
+  },
+  {
+   "n": 110,
+   "speaker": "Jonas",
+   "en": "Schade, dass ich früh gehen musste.",
+   "ar": "يا للأسف أنني اضطررت للمغادرة مبكراً.",
+   "start": 403.72,
+   "end": 406.4
+  },
+  {
+   "n": 111,
+   "speaker": "Anna",
+   "en": "Beim nächsten Fest bleibst du länger.",
+   "ar": "في الحفلة القادمة ستبقى أطول.",
+   "start": 406.75,
+   "end": 409.39
+  },
+  {
+   "n": 112,
+   "speaker": "Jonas",
+   "en": "Versprochen.",
+   "ar": "أوعدك.",
+   "start": 410.39,
+   "end": 411.67
+  },
+  {
+   "n": 113,
+   "speaker": "Anna",
+   "en": "Das war der dritte Teil. Die wichtigen Sätze noch einmal.",
+   "ar": "كان هذا الجزء الثالث. الجمل المهمة مرة أخرى.",
+   "start": 412.02,
+   "end": 416.22
+  },
+  {
+   "n": 114,
+   "speaker": "Anna",
+   "en": "Die ganze Straße war voll.",
+   "ar": "الشارع كله كان ممتلئاً.",
+   "start": 416.57,
+   "end": 418.93
+  },
+  {
+   "n": 115,
+   "speaker": "Anna",
+   "en": "Um sechs war der Kuchen weg.",
+   "ar": "في السادسة كانت الكعكة قد انتهت.",
+   "start": 419.28,
+   "end": 421.72
+  },
+  {
+   "n": 116,
+   "speaker": "Anna",
+   "en": "Ein Kind ist dreimal gekommen.",
+   "ar": "جاء طفل ثلاث مرات.",
+   "start": 422.07,
+   "end": 424.95
+  },
+  {
+   "n": 117,
+   "speaker": "Anna",
+   "en": "Das war das beste Kompliment.",
+   "ar": "كانت هذه أفضل مجاملة.",
+   "start": 425.3,
+   "end": 427.98
+  },
+  {
+   "n": 118,
+   "speaker": "Anna",
+   "en": "Sie kennt alle Leute.",
+   "ar": "إنها تعرف كل الناس.",
+   "start": 428.33,
+   "end": 430.65
+  },
+  {
+   "n": 119,
+   "speaker": "Anna",
+   "en": "«Weg» heißt hier: nicht mehr da. Der Kuchen ist weg.",
+   "ar": "«weg» هنا تعني: لم يبق منه شيء. الكعكة انتهت.",
+   "start": 431.0,
+   "end": 435.68
+  },
+  {
+   "n": 120,
+   "speaker": "Anna",
+   "en": "«Kompliment» ist ein gutes Wort über jemanden.",
+   "ar": "«المجاملة» كلمة طيبة يقولها الإنسان عن أحد.",
+   "start": 436.03,
+   "end": 439.91
+  },
+  {
+   "n": 121,
+   "speaker": "Anna",
+   "en": "Die Kinder haben getanzt.",
+   "ar": "رقص الأطفال.",
+   "start": 440.26,
+   "end": 442.5
+  },
+  {
+   "n": 122,
+   "speaker": "Anna",
+   "en": "Beim nächsten Fest bleibst du länger.",
+   "ar": "في الحفلة القادمة ستبقى أطول.",
+   "start": 443.5,
+   "end": 445.98
+  },
+  {
+   "n": 123,
+   "speaker": "Anna",
+   "en": "Jetzt eine kurze Übung zum Hören. Zuerst langsam.",
+   "ar": "الآن تمرين قصير على الاستماع. أولاً ببطء.",
+   "start": 446.33,
+   "end": 451.41
+  },
+  {
+   "n": 124,
+   "speaker": "Jonas",
+   "en": "Wie war das Straßenfest?",
+   "ar": "كيف كانت حفلة الشارع؟",
+   "start": 451.76,
+   "end": 454.24
+  },
+  {
+   "n": 125,
+   "speaker": "Anna",
+   "en": "Sehr schön. Die ganze Straße war voll.",
+   "ar": "جميلة جداً. الشارع كله كان ممتلئاً.",
+   "start": 454.59,
+   "end": 458.35
+  },
+  {
+   "n": 126,
+   "speaker": "Jonas",
+   "en": "Und dein Kuchen?",
+   "ar": "وكعكتك؟",
+   "start": 458.7,
+   "end": 460.34
+  },
+  {
+   "n": 127,
+   "speaker": "Anna",
+   "en": "Um sechs war er weg. Ein Kind ist dreimal gekommen.",
+   "ar": "في السادسة كانت قد انتهت. جاء طفل ثلاث مرات.",
+   "start": 460.69,
+   "end": 465.25
+  },
+  {
+   "n": 128,
+   "speaker": "Jonas",
+   "en": "Hast du getanzt?",
+   "ar": "هل رقصتِ؟",
+   "start": 465.6,
+   "end": 467.12
+  },
+  {
+   "n": 129,
+   "speaker": "Anna",
+   "en": "Ein bisschen. Mit Gisela und zwei Kindern.",
+   "ar": "قليلاً. مع جيزيلا وطفلين.",
+   "start": 468.12,
+   "end": 471.72
+  },
+  {
+   "n": 130,
+   "speaker": "Anna",
+   "en": "Und jetzt noch einmal, etwas schneller.",
+   "ar": "والآن مرة أخرى، أسرع قليلاً.",
+   "start": 472.07,
+   "end": 474.79
+  },
+  {
+   "n": 131,
+   "speaker": "Jonas",
+   "en": "Wie war das Straßenfest?",
+   "ar": "كيف كانت حفلة الشارع؟",
+   "start": 475.14,
+   "end": 477.46
+  },
+  {
+   "n": 132,
+   "speaker": "Anna",
+   "en": "Sehr schön. Die ganze Straße war voll.",
+   "ar": "جميلة جداً. الشارع كله كان ممتلئاً.",
+   "start": 477.81,
+   "end": 481.57
+  },
+  {
+   "n": 133,
+   "speaker": "Jonas",
+   "en": "Und dein Kuchen?",
+   "ar": "وكعكتك؟",
+   "start": 481.92,
+   "end": 483.32
+  },
+  {
+   "n": 134,
+   "speaker": "Anna",
+   "en": "Um sechs war er weg. Ein Kind ist dreimal gekommen.",
+   "ar": "في السادسة كانت قد انتهت. جاء طفل ثلاث مرات.",
+   "start": 483.67,
+   "end": 488.07
+  },
+  {
+   "n": 135,
+   "speaker": "Jonas",
+   "en": "Hast du getanzt?",
+   "ar": "هل رقصتِ؟",
+   "start": 488.42,
+   "end": 489.9
+  },
+  {
+   "n": 136,
+   "speaker": "Anna",
+   "en": "Ein bisschen. Mit Gisela und zwei Kindern.",
+   "ar": "قليلاً. مع جيزيلا وطفلين.",
+   "start": 490.9,
+   "end": 494.62
+  },
+  {
+   "n": 137,
+   "speaker": "Anna",
+   "en": "Schnelle Wiederholung. Vier Fragen zur Geschichte, und ihr antwortet laut.",
+   "ar": "تكرار سريع. أربعة أسئلة عن القصة، وأنتم تجيبون بصوت عالٍ.",
+   "start": 494.97,
+   "end": 500.57
+  },
+  {
+   "n": 138,
+   "speaker": "Anna",
+   "en": "Von wann bis wann ist die Straße zu? Ihre Runde.",
+   "ar": "من متى إلى متى الشارع مغلق؟ دوركم.",
+   "start": 500.92,
+   "end": 504.76
+  },
+  {
+   "n": 139,
+   "speaker": "Anna",
+   "en": "Von zwei bis zehn Uhr.",
+   "ar": "من الثانية إلى العاشرة.",
+   "start": 510.44,
+   "end": 513.28
+  },
+  {
+   "n": 140,
+   "speaker": "Anna",
+   "en": "Wo steht Anna zwei Stunden? Ihre Runde.",
+   "ar": "أين تقف آنا ساعتين؟ دوركم.",
+   "start": 513.63,
+   "end": 517.15
+  },
+  {
+   "n": 141,
+   "speaker": "Anna",
+   "en": "Am Kuchenstand.",
+   "ar": "عند كشك الكعك.",
+   "start": 522.83,
+   "end": 524.63
+  },
+  {
+   "n": 142,
+   "speaker": "Anna",
+   "en": "Wer spricht auf der Bühne? Ihre Runde.",
+   "ar": "من يتحدث على المنصة؟ دوركم.",
+   "start": 524.98,
+   "end": 528.3
+  },
+  {
+   "n": 143,
+   "speaker": "Anna",
+   "en": "Herr Kaya.",
+   "ar": "السيد كايا.",
+   "start": 533.98,
+   "end": 535.18
+  },
+  {
+   "n": 144,
+   "speaker": "Anna",
+   "en": "Wer hat getanzt? Ihre Runde.",
+   "ar": "من رقص؟ دوركم.",
+   "start": 535.53,
+   "end": 538.33
+  },
+  {
+   "n": 145,
+   "speaker": "Anna",
+   "en": "Die Kinder, Gisela und Anna.",
+   "ar": "الأطفال وجيزيلا وآنا.",
+   "start": 539.33,
+   "end": 542.25
+  },
+  {
+   "n": 146,
+   "speaker": "Anna",
+   "en": "Ein letzter Punkt: Präpositionen mit Dativ. Hört die Beispiele.",
+   "ar": "نقطة أخيرة: حروف الجر مع حالة الجر. استمعوا إلى الأمثلة.",
+   "start": 542.6,
+   "end": 549.28
+  },
+  {
+   "n": 147,
+   "speaker": "Anna",
+   "en": "mit dem Stuhl, mit der Nachbarin, mit den Kindern.",
+   "ar": "مع الكرسي، مع الجارة، مع الأطفال.",
+   "start": 549.63,
+   "end": 555.15
+  },
+  {
+   "n": 148,
+   "speaker": "Anna",
+   "en": "bei der Nachbarin, bei dem Fest, beim Kuchenstand.",
+   "ar": "عند الجارة، في الحفلة، عند كشك الكعك.",
+   "start": 555.5,
+   "end": 560.42
+  },
+  {
+   "n": 149,
+   "speaker": "Anna",
+   "en": "nach dem Fest, nach der Arbeit, nach Hause.",
+   "ar": "بعد الحفلة، بعد العمل، إلى البيت.",
+   "start": 560.77,
+   "end": 566.01
+  },
+  {
+   "n": 150,
+   "speaker": "Anna",
+   "en": "zu dem Stand, zu der Bühne, zu den Tischen.",
+   "ar": "إلى الكشك، إلى المنصة، إلى الطاولات.",
+   "start": 566.36,
+   "end": 570.72
+  },
+  {
+   "n": 151,
+   "speaker": "Anna",
+   "en": "seit einem Jahr, seit dem Sommer.",
+   "ar": "منذ سنة، منذ الصيف.",
+   "start": 571.07,
+   "end": 573.87
+  },
+  {
+   "n": 152,
+   "speaker": "Anna",
+   "en": "«Zum» und «zur» sind kurz für «zu dem» und «zu der».",
+   "ar": "«zum» و«zur» اختصار لـ«إلى الـ» مع المذكر والمؤنث.",
+   "start": 574.87,
+   "end": 580.39
+  },
+  {
+   "n": 153,
+   "speaker": "Anna",
+   "en": "Acht Sätze zum Schluss. Sprecht nach, ohne zu lesen.",
+   "ar": "ثماني جمل في الختام. كرّروا دون أن تقرؤوا.",
+   "start": 580.74,
+   "end": 585.1
+  },
+  {
+   "n": 154,
+   "speaker": "Anna",
+   "en": "Am Samstag ist das Straßenfest.",
+   "ar": "يوم السبت حفلة الشارع.",
+   "start": 585.45,
+   "end": 588.41
+  },
+  {
+   "n": 155,
+   "speaker": "Anna",
+   "en": "Die Straße ist von zwei bis zehn Uhr zu.",
+   "ar": "الشارع مغلق من الثانية إلى العاشرة.",
+   "start": 588.76,
+   "end": 592.48
+  },
+  {
+   "n": 156,
+   "speaker": "Anna",
+   "en": "Ich stehe am Kuchenstand.",
+   "ar": "سأقف عند كشك الكعك.",
+   "start": 592.83,
+   "end": 595.39
+  },
+  {
+   "n": 157,
+   "speaker": "Anna",
+   "en": "Jeder bringt einen Stuhl mit.",
+   "ar": "كل واحد يحضر كرسياً معه.",
+   "start": 595.74,
+   "end": 598.14
+  },
+  {
+   "n": 158,
+   "speaker": "Anna",
+   "en": "Wir brauchen viele Hände.",
+   "ar": "نحتاج أيدي كثيرة.",
+   "start": 598.49,
+   "end": 600.49
+  },
+  {
+   "n": 159,
+   "speaker": "Anna",
+   "en": "Um sechs war der Kuchen weg.",
+   "ar": "في السادسة كانت الكعكة قد انتهت.",
+   "start": 600.84,
+   "end": 603.16
+  },
+  {
+   "n": 160,
+   "speaker": "Anna",
+   "en": "Ein Kind ist dreimal gekommen.",
+   "ar": "جاء طفل ثلاث مرات.",
+   "start": 603.51,
+   "end": 606.39
+  },
+  {
+   "n": 161,
+   "speaker": "Anna",
+   "en": "Beim nächsten Fest bleibst du länger.",
+   "ar": "في الحفلة القادمة ستبقى أطول.",
+   "start": 607.39,
+   "end": 610.03
+  },
+  {
+   "n": 162,
+   "speaker": "Anna",
+   "en": "Letzte Übung: sechs Sätze über Feste.",
+   "ar": "التمرين الأخير: ست جمل عن الحفلات.",
+   "start": 610.38,
+   "end": 614.06
+  },
+  {
+   "n": 163,
+   "speaker": "Anna",
+   "en": "In meiner Straße gibt es jedes Jahr ein Fest.",
+   "ar": "في شارعي هناك حفلة كل سنة.",
+   "start": 614.41,
+   "end": 617.85
+  },
+  {
+   "n": 164,
+   "speaker": "Anna",
+   "en": "Alle Nachbarn kommen mit ihren Familien.",
+   "ar": "يأتي كل الجيران مع عائلاتهم.",
+   "start": 618.2,
+   "end": 621.32
+  },
+  {
+   "n": 165,
+   "speaker": "Anna",
+   "en": "Jeder bringt Essen und einen Stuhl mit.",
+   "ar": "كل واحد يحضر طعاماً وكرسياً.",
+   "start": 621.67,
+   "end": 625.55
+  },
+  {
+   "n": 166,
+   "speaker": "Anna",
+   "en": "Die Kinder spielen auf der Straße.",
+   "ar": "يلعب الأطفال في الشارع.",
+   "start": 625.9,
+   "end": 628.82
+  },
+  {
+   "n": 167,
+   "speaker": "Anna",
+   "en": "Am Abend gibt es Musik.",
+   "ar": "في المساء هناك موسيقى.",
+   "start": 629.17,
+   "end": 631.65
+  },
+  {
+   "n": 168,
+   "speaker": "Anna",
+   "en": "Ich spreche mit vielen Menschen.",
+   "ar": "أتحدث مع كثير من الناس.",
+   "start": 632.65,
+   "end": 635.41
+  },
+  {
+   "n": 169,
+   "speaker": "Anna",
+   "en": "Jetzt ist Zeit für die Wiederholung. Zehn wichtige Sätze.",
+   "ar": "الآن وقت التكرار. عشر جمل مهمة.",
+   "start": 635.76,
+   "end": 639.92
+  },
+  {
+   "n": 170,
+   "speaker": "Anna",
+   "en": "Ich sage jeden Satz zweimal. Beim zweiten Mal sprecht ihr mit.",
+   "ar": "أقول كل جملة مرتين. في المرة الثانية تكرّرون معي.",
+   "start": 640.27,
+   "end": 645.63
+  },
+  {
+   "n": 171,
+   "speaker": "Anna",
+   "en": "Nummer eins. Am Samstag ist das Straßenfest.",
+   "ar": "الجملة الأولى: يوم السبت حفلة الشارع.",
+   "start": 645.98,
+   "end": 650.22
+  },
+  {
+   "n": 172,
+   "speaker": "Anna",
+   "en": "Noch einmal: Am Samstag ist das Straßenfest. Ihre Runde.",
+   "ar": "ومرة أخرى: يوم السبت حفلة الشارع. دوركم.",
+   "start": 650.57,
+   "end": 656.53
+  },
+  {
+   "n": 173,
+   "speaker": "Anna",
+   "en": "Nummer zwei. Die Straße ist von zwei bis zehn Uhr zu.",
+   "ar": "الجملة الثانية: الشارع مغلق من الثانية إلى العاشرة.",
+   "start": 662.21,
+   "end": 666.97
+  },
+  {
+   "n": 174,
+   "speaker": "Anna",
+   "en": "Noch einmal: Die Straße ist von zwei bis zehn Uhr zu. Ihre Runde.",
+   "ar": "ومرة أخرى: الشارع مغلق من الثانية إلى العاشرة. دوركم.",
+   "start": 667.32,
+   "end": 674.16
+  },
+  {
+   "n": 175,
+   "speaker": "Anna",
+   "en": "Nummer drei. Ich stehe am Kuchenstand.",
+   "ar": "الجملة الثالثة: سأقف عند كشك الكعك.",
+   "start": 679.84,
+   "end": 683.76
+  },
+  {
+   "n": 176,
+   "speaker": "Anna",
+   "en": "Noch einmal: Ich stehe am Kuchenstand. Ihre Runde.",
+   "ar": "ومرة أخرى: سأقف عند كشك الكعك. دوركم.",
+   "start": 684.11,
+   "end": 689.27
+  },
+  {
+   "n": 177,
+   "speaker": "Anna",
+   "en": "Nummer vier. Jeder bringt einen Stuhl mit.",
+   "ar": "الجملة الرابعة: كل واحد يحضر كرسياً معه.",
+   "start": 694.95,
+   "end": 698.87
+  },
+  {
+   "n": 178,
+   "speaker": "Anna",
+   "en": "Noch einmal: Jeder bringt einen Stuhl mit. Ihre Runde.",
+   "ar": "ومرة أخرى: كل واحد يحضر كرسياً معه. دوركم.",
+   "start": 699.22,
+   "end": 704.42
+  },
+  {
+   "n": 179,
+   "speaker": "Anna",
+   "en": "Nummer fünf. Wir brauchen viele Hände.",
+   "ar": "الجملة الخامسة: نحتاج أيدي كثيرة.",
+   "start": 710.1,
+   "end": 713.62
+  },
+  {
+   "n": 180,
+   "speaker": "Anna",
+   "en": "Noch einmal: Wir brauchen viele Hände. Ihre Runde.",
+   "ar": "ومرة أخرى: نحتاج أيدي كثيرة. دوركم.",
+   "start": 713.97,
+   "end": 718.53
+  },
+  {
+   "n": 181,
+   "speaker": "Anna",
+   "en": "Nummer sechs. Um sechs war der Kuchen weg.",
+   "ar": "الجملة السادسة: في السادسة كانت الكعكة قد انتهت.",
+   "start": 724.21,
+   "end": 728.37
+  },
+  {
+   "n": 182,
+   "speaker": "Anna",
+   "en": "Noch einmal: Um sechs war der Kuchen weg. Ihre Runde.",
+   "ar": "ومرة أخرى: في السادسة كانت الكعكة قد انتهت. دوركم.",
+   "start": 728.72,
+   "end": 734.12
+  },
+  {
+   "n": 183,
+   "speaker": "Anna",
+   "en": "Nummer sieben. Ein Kind ist dreimal gekommen.",
+   "ar": "الجملة السابعة: جاء طفل ثلاث مرات.",
+   "start": 739.8,
+   "end": 743.88
+  },
+  {
+   "n": 184,
+   "speaker": "Anna",
+   "en": "Noch einmal: Ein Kind ist dreimal gekommen. Ihre Runde.",
+   "ar": "ومرة أخرى: جاء طفل ثلاث مرات. دوركم.",
+   "start": 744.23,
+   "end": 749.95
+  },
+  {
+   "n": 185,
+   "speaker": "Anna",
+   "en": "Nummer acht. Die ganze Straße war voll.",
+   "ar": "الجملة الثامنة: الشارع كله كان ممتلئاً.",
+   "start": 755.63,
+   "end": 759.47
+  },
+  {
+   "n": 186,
+   "speaker": "Anna",
+   "en": "Noch einmal: Die ganze Straße war voll. Ihre Runde.",
+   "ar": "ومرة أخرى: الشارع كله كان ممتلئاً. دوركم.",
+   "start": 759.82,
+   "end": 765.66
+  },
+  {
+   "n": 187,
+   "speaker": "Anna",
+   "en": "Nummer neun. Die Kinder haben getanzt.",
+   "ar": "الجملة التاسعة: رقص الأطفال.",
+   "start": 771.34,
+   "end": 775.26
+  },
+  {
+   "n": 188,
+   "speaker": "Anna",
+   "en": "Noch einmal: Die Kinder haben getanzt. Ihre Runde.",
+   "ar": "ومرة أخرى: رقص الأطفال. دوركم.",
+   "start": 775.61,
+   "end": 780.37
+  },
+  {
+   "n": 189,
+   "speaker": "Anna",
+   "en": "Nummer zehn. Beim nächsten Fest bleibst du länger.",
+   "ar": "الجملة العاشرة: في الحفلة القادمة ستبقى أطول.",
+   "start": 786.05,
+   "end": 790.13
+  },
+  {
+   "n": 190,
+   "speaker": "Anna",
+   "en": "Noch einmal: Beim nächsten Fest bleibst du länger. Ihre Runde.",
+   "ar": "ومرة أخرى: في الحفلة القادمة ستبقى أطول. دوركم.",
+   "start": 791.13,
+   "end": 797.01
+  },
+  {
+   "n": 191,
+   "speaker": "Anna",
+   "en": "Das sind eure Hausaufgaben für heute.",
+   "ar": "هذه واجباتكم لليوم.",
+   "start": 802.69,
+   "end": 805.33
+  },
+  {
+   "n": 192,
+   "speaker": "Anna",
+   "en": "Aufgabe eins: schreibt fünf Sätze über ein Fest in eurer Straße.",
+   "ar": "المهمة الأولى: اكتبوا خمس جمل عن حفلة في شارعكم.",
+   "start": 805.68,
+   "end": 811.88
+  },
+  {
+   "n": 193,
+   "speaker": "Anna",
+   "en": "Aufgabe zwei: schreibt drei Sätze mit «mit», «bei» und «zu».",
+   "ar": "المهمة الثانية: اكتبوا ثلاث جمل باستخدام «مع» و«عند» و«إلى».",
+   "start": 812.23,
+   "end": 819.35
+  },
+  {
+   "n": 194,
+   "speaker": "Anna",
+   "en": "Aufgabe drei: übt «Wir brauchen viele Hände» und «Lass einen Meter Platz».",
+   "ar": "المهمة الثالثة: تدرّبوا على «نحتاج أيدي كثيرة» و«اترك متراً مساحة».",
+   "start": 819.7,
+   "end": 826.42
+  },
+  {
+   "n": 195,
+   "speaker": "Anna",
+   "en": "Aufgabe vier: hört diese Folge noch einmal, ohne den Text zu lesen.",
+   "ar": "المهمة الرابعة: استمعوا إلى هذه الحلقة مرة أخرى دون أن تقرؤوا النص.",
+   "start": 826.77,
+   "end": 832.45
+  },
+  {
+   "n": 196,
+   "speaker": "Anna",
+   "en": "Sprecht eure Sätze heute dreimal laut. Laut ist wichtig.",
+   "ar": "قولوا جملكم بصوت عالٍ ثلاث مرات اليوم. الصوت العالي مهم.",
+   "start": 832.8,
+   "end": 837.64
+  },
+  {
+   "n": 197,
+   "speaker": "Anna",
+   "en": "Wenn einige Teile schwierig waren, hört die Folge morgen noch einmal.",
+   "ar": "إذا كانت بعض الأجزاء صعبة، فاستمعوا إلى الحلقة غداً مرة أخرى.",
+   "start": 837.99,
+   "end": 842.55
+  },
+  {
+   "n": 198,
+   "speaker": "Anna",
+   "en": "In der nächsten Folge bekommt Anna einen Brief von der Schule, und sie muss zu einem Gespräch.",
+   "ar": "في الحلقة القادمة تتلقى آنا خطاباً من المدرسة، وعليها أن تحضر مقابلة.",
+   "start": 842.9,
+   "end": 849.06
+  },
+  {
+   "n": 199,
+   "speaker": "Anna",
+   "en": "Dieser Podcast ist Teil eurer Reise mit euren täglichen Videos.",
+   "ar": "هذا البودكاست جزء من رحلتكم مع فيديوهاتكم اليومية.",
+   "start": 849.41,
+   "end": 854.21
+  },
+  {
+   "n": 200,
+   "speaker": "Anna",
+   "en": "Seht euer Video jeden Tag, lernt eure Sätze und sprecht laut.",
+   "ar": "شاهدوا فيديوهاتكم كل يوم، وتعلّموا جملكم، وتحدثوا بصوت عالٍ.",
+   "start": 854.56,
+   "end": 860.84
+  },
+  {
+   "n": 201,
+   "speaker": "Anna",
+   "en": "Stück für Stück, Tag für Tag werdet ihr Deutsch sprechen.",
+   "ar": "قطعة بعد قطعة، ويوماً بعد يوم، ستتحدثون الألمانية.",
+   "start": 861.19,
+   "end": 866.51
+  },
+  {
+   "n": 202,
+   "speaker": "Anna",
+   "en": "Danke, dass ihr «Deutsch Einfach» gehört habt, Niveau A2.",
+   "ar": "شكراً لاستماعكم إلى «دويتش أينفاخ»، المستوى المبتدئ الثاني.",
+   "start": 866.86,
+   "end": 871.86
+  },
+  {
+   "n": 203,
+   "speaker": "Anna",
+   "en": "Weiter üben, weiter lächeln, bis bald.",
+   "ar": "واصلوا التمرين، وواصلوا الابتسام، إلى اللقاء قريباً.",
+   "start": 872.21,
+   "end": 875.97
+  },
+  {
+   "n": 204,
+   "speaker": "Anna",
+   "en": "Ein letztes Mal unser Motto: hören, wiederholen, behalten.",
+   "ar": "وللمرة الأخيرة شعارنا: استمعوا، وكرّروا، واحفظوا.",
+   "start": 876.32,
+   "end": 881.64
+  },
+  {
+   "n": 205,
+   "speaker": "Anna",
+   "en": "Hören. Wiederholen. Behalten.",
+   "ar": "استمعوا. كرّروا. احفظوا.",
+   "start": 881.99,
+   "end": 885.91
+  },
+  {
+   "n": 206,
+   "speaker": "Anna",
+   "en": "Bis zur nächsten Folge bei «Deutsch Einfach».",
+   "ar": "إلى الحلقة القادمة في «دويتش أينفاخ».",
+   "start": 886.26,
+   "end": 889.5
+  }
+ ],
+ "lineAudio": {
+  "base": "https://raw.githubusercontent.com/ahmedelzeaky85/german-podcasts-a2/main/ep13/lines/",
+  "ext": "mp3",
+  "count": 206,
+  "ver": "d79824fe",
+  "prefix": "de-a2-ep13"
+ }
+}

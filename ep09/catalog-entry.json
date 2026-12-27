@@ -1,0 +1,1712 @@
+{
+ "id": "de-a2-ep09",
+ "kind": "podcast",
+ "level": "A2",
+ "order": 9,
+ "titleEn": "Essen für die Nachbarn",
+ "titleAr": "طعام للجيران",
+ "productionStatus": "ready",
+ "voiceRevision": "de-aoede-charon-1",
+ "producerReleaseHold": false,
+ "releaseStatus": "preview_ready",
+ "holdReasons": [],
+ "durationSeconds": 898.61,
+ "renditions": [
+  {
+   "quality": "720p",
+   "url": "https://raw.githubusercontent.com/ahmedelzeaky85/german-podcasts-a2/main/ep09/720.mp4",
+   "bytes": 21314360,
+   "producerVerified": false,
+   "sha256": "72a64972800c1006294783d2d4a59278e97fa1a2f1604bf8ec63743b81f50466"
+  },
+  {
+   "quality": "480p",
+   "url": "https://raw.githubusercontent.com/ahmedelzeaky85/german-podcasts-a2/main/ep09/480.mp4",
+   "bytes": 14839725,
+   "producerVerified": false,
+   "sha256": "b2d2fdae920af018d733beaa5a5fac4246cc1cbe4deb84ccf80efcb46e956c85"
+  },
+  {
+   "quality": "240p",
+   "url": "https://raw.githubusercontent.com/ahmedelzeaky85/german-podcasts-a2/main/ep09/240.mp4",
+   "bytes": 11937999,
+   "producerVerified": false,
+   "sha256": "e27642e8a87346ef479df575f8eb584320dabe1354542a6d92a876065bbad0b4"
+  }
+ ],
+ "missing": [
+  "quizzes"
+ ],
+ "sentences": [],
+ "quiz": [],
+ "quizAvailable": false,
+ "arVtt": "https://raw.githubusercontent.com/ahmedelzeaky85/german-podcasts-a2/main/ep09/ep09.ar.vtt",
+ "mediaNeedsReverify": false,
+ "contentMissing": false,
+ "format": "dialogue",
+ "transcript": [
+  {
+   "n": 1,
+   "speaker": "Anna",
+   "en": "Hallo und willkommen zurück bei «Deutsch Einfach», dem Podcast, der euch Deutsch Schritt für Schritt beibringt.",
+   "ar": "أهلاً بعودتكم إلى «دويتش أينفاخ»، البودكاست الذي يعلّمكم الألمانية خطوة بخطوة.",
+   "start": 0.0,
+   "end": 7.44
+  },
+  {
+   "n": 2,
+   "speaker": "Anna",
+   "en": "Das ist Niveau A2, Folge neun.",
+   "ar": "هذا المستوى المبتدئ الثاني، الحلقة التاسعة.",
+   "start": 7.79,
+   "end": 11.31
+  },
+  {
+   "n": 3,
+   "speaker": "Anna",
+   "en": "Anna will ihre Nachbarn einladen. Sie kocht zum ersten Mal für viele Menschen.",
+   "ar": "تريد آنا أن تدعو جيرانها. وهي تطبخ لأول مرة لعدد كبير من الناس.",
+   "start": 11.66,
+   "end": 17.78
+  },
+  {
+   "n": 4,
+   "speaker": "Anna",
+   "en": "Und jeder Gast bringt etwas mit: Brot, Salat, Kuchen.",
+   "ar": "وكل ضيف يحضر شيئاً: خبزاً وسلطة وكعكة.",
+   "start": 18.13,
+   "end": 23.09
+  },
+  {
+   "n": 5,
+   "speaker": "Anna",
+   "en": "Die Geschichte heißt «Essen für die Nachbarn».",
+   "ar": "القصة عنوانها «طعام للجيران».",
+   "start": 23.44,
+   "end": 26.96
+  },
+  {
+   "n": 6,
+   "speaker": "Anna",
+   "en": "Jonas hilft beim Einkaufen und beim Kochen, und am Abend kommen die Gäste.",
+   "ar": "يساعد يوناس في التسوق والطبخ، وفي المساء يأتي الضيوف.",
+   "start": 27.31,
+   "end": 33.71
+  },
+  {
+   "n": 7,
+   "speaker": "Anna",
+   "en": "Hört das Gespräch, dann hört es noch einmal und sprecht laut nach.",
+   "ar": "استمعوا إلى المحادثة، ثم استمعوا إليها مرة أخرى وكرّروا بصوت عالٍ.",
+   "start": 34.06,
+   "end": 39.1
+  },
+  {
+   "n": 8,
+   "speaker": "Anna",
+   "en": "Die Geschichte hat drei Teile. Nach jedem Teil wiederhole ich die wichtigen Sätze.",
+   "ar": "القصة من ثلاثة أجزاء. بعد كل جزء أكرّر الجمل المهمة.",
+   "start": 39.45,
+   "end": 45.41
+  },
+  {
+   "n": 9,
+   "speaker": "Anna",
+   "en": "Am Ende wiederholen wir zusammen zehn Sätze, und ihr antwortet laut.",
+   "ar": "في النهاية نكرّر معاً عشر جمل، وأنتم تجيبون بصوت عالٍ.",
+   "start": 45.76,
+   "end": 51.52
+  },
+  {
+   "n": 10,
+   "speaker": "Anna",
+   "en": "Seid ihr bereit? Fangen wir an.",
+   "ar": "هل أنتم مستعدون؟ لنبدأ.",
+   "start": 52.52,
+   "end": 55.08
+  },
+  {
+   "n": 11,
+   "speaker": "Anna",
+   "en": "Jonas, ich habe eine Idee. Ich will meine Nachbarn zum Essen einladen.",
+   "ar": "يوناس، لديّ فكرة. أريد أن أدعو جيراني إلى الطعام.",
+   "start": 55.43,
+   "end": 60.87
+  },
+  {
+   "n": 12,
+   "speaker": "Jonas",
+   "en": "Alle Nachbarn? Wie viele sind das?",
+   "ar": "كل الجيران؟ كم عددهم؟",
+   "start": 61.22,
+   "end": 64.42
+  },
+  {
+   "n": 13,
+   "speaker": "Anna",
+   "en": "Sechs Erwachsene und vier Kinder.",
+   "ar": "ستة بالغين وأربعة أطفال.",
+   "start": 64.77,
+   "end": 67.97
+  },
+  {
+   "n": 14,
+   "speaker": "Jonas",
+   "en": "Zehn Personen. Das ist viel für eine kleine Wohnung.",
+   "ar": "عشرة أشخاص. هذا كثير لشقة صغيرة.",
+   "start": 68.32,
+   "end": 72.48
+  },
+  {
+   "n": 15,
+   "speaker": "Anna",
+   "en": "Ich weiß. Aber die Wohnung ist jetzt warm, und ich habe einen großen Tisch.",
+   "ar": "أعرف. لكن الشقة الآن دافئة، ولديّ طاولة كبيرة.",
+   "start": 72.83,
+   "end": 77.63
+  },
+  {
+   "n": 16,
+   "speaker": "Jonas",
+   "en": "Und was willst du kochen?",
+   "ar": "وماذا تريدين أن تطبخي؟",
+   "start": 77.98,
+   "end": 80.14
+  },
+  {
+   "n": 17,
+   "speaker": "Anna",
+   "en": "Reis mit Hähnchen. Und eine Suppe. Und Salat.",
+   "ar": "أرز مع دجاج. وشوربة. وسلطة.",
+   "start": 80.49,
+   "end": 85.45
+  },
+  {
+   "n": 18,
+   "speaker": "Jonas",
+   "en": "Das ist gut. Aber zehn Personen essen viel.",
+   "ar": "هذا جيد. لكن عشرة أشخاص يأكلون كثيراً.",
+   "start": 85.8,
+   "end": 89.8
+  },
+  {
+   "n": 19,
+   "speaker": "Anna",
+   "en": "Wie viel Reis brauche ich?",
+   "ar": "كم أحتاج من الأرز؟",
+   "start": 90.15,
+   "end": 92.39
+  },
+  {
+   "n": 20,
+   "speaker": "Jonas",
+   "en": "Für zehn Personen: ein Kilo Reis. Vielleicht ein halbes Kilo mehr.",
+   "ar": "لعشرة أشخاص: كيلو أرز. وربما نصف كيلو أكثر.",
+   "start": 92.74,
+   "end": 97.94
+  },
+  {
+   "n": 21,
+   "speaker": "Anna",
+   "en": "Ein Kilo und ein halbes. Und Hähnchen?",
+   "ar": "كيلو ونصف. والدجاج؟",
+   "start": 98.29,
+   "end": 101.97
+  },
+  {
+   "n": 22,
+   "speaker": "Jonas",
+   "en": "Zwei Kilo Hähnchen. Oder drei, wenn die Kinder viel essen.",
+   "ar": "كيلوغرامان من الدجاج. أو ثلاثة إذا كان الأطفال يأكلون كثيراً.",
+   "start": 102.32,
+   "end": 107.12
+  },
+  {
+   "n": 23,
+   "speaker": "Anna",
+   "en": "Drei Kilo. Und Gemüse?",
+   "ar": "ثلاثة كيلوغرامات. والخضار؟",
+   "start": 107.47,
+   "end": 110.39
+  },
+  {
+   "n": 24,
+   "speaker": "Jonas",
+   "en": "Tomaten, Gurken, Zwiebeln. Ein Kilo Tomaten und zwei Gurken.",
+   "ar": "طماطم وخيار وبصل. كيلو طماطم وخيارتان.",
+   "start": 110.74,
+   "end": 118.82
+  },
+  {
+   "n": 25,
+   "speaker": "Anna",
+   "en": "Ich schreibe eine Liste.",
+   "ar": "سأكتب قائمة.",
+   "start": 119.17,
+   "end": 121.21
+  },
+  {
+   "n": 26,
+   "speaker": "Jonas",
+   "en": "Schreib auch Brot auf. Die Kinder essen gern Brot.",
+   "ar": "اكتبي الخبز أيضاً. الأطفال يحبون الخبز.",
+   "start": 121.56,
+   "end": 125.52
+  },
+  {
+   "n": 27,
+   "speaker": "Anna",
+   "en": "Und etwas zu trinken?",
+   "ar": "وشيئاً للشرب؟",
+   "start": 125.87,
+   "end": 127.87
+  },
+  {
+   "n": 28,
+   "speaker": "Jonas",
+   "en": "Wasser und Saft. Für die Erwachsenen vielleicht Tee.",
+   "ar": "ماء وعصير. وللبالغين ربما شاي.",
+   "start": 128.22,
+   "end": 133.02
+  },
+  {
+   "n": 29,
+   "speaker": "Anna",
+   "en": "Ich lade alle am Samstag um sechs ein.",
+   "ar": "سأدعو الجميع يوم السبت في السادسة.",
+   "start": 133.37,
+   "end": 136.61
+  },
+  {
+   "n": 30,
+   "speaker": "Jonas",
+   "en": "Hast du genug Teller und Gläser?",
+   "ar": "هل لديك أطباق وكؤوس كافية؟",
+   "start": 136.96,
+   "end": 139.76
+  },
+  {
+   "n": 31,
+   "speaker": "Anna",
+   "en": "Nein. Ich habe nur sechs Teller.",
+   "ar": "لا. لديّ ستة أطباق فقط.",
+   "start": 140.11,
+   "end": 142.95
+  },
+  {
+   "n": 32,
+   "speaker": "Jonas",
+   "en": "Dann frag die Nachbarn. Jeder bringt einen Teller mit.",
+   "ar": "إذاً اسألي الجيران. كل واحد يحضر طبقاً معه.",
+   "start": 143.3,
+   "end": 147.38
+  },
+  {
+   "n": 33,
+   "speaker": "Anna",
+   "en": "Das ist eine gute Idee. Jeder bringt etwas mit.",
+   "ar": "هذه فكرة جيدة. كل واحد يحضر شيئاً معه.",
+   "start": 147.73,
+   "end": 151.45
+  },
+  {
+   "n": 34,
+   "speaker": "Jonas",
+   "en": "So macht man das hier. Eine Person kocht, die anderen bringen etwas.",
+   "ar": "هكذا يُفعل ذلك هنا. شخص يطبخ، والآخرون يحضرون شيئاً.",
+   "start": 151.8,
+   "end": 156.76
+  },
+  {
+   "n": 35,
+   "speaker": "Anna",
+   "en": "In meiner Familie war das auch so.",
+   "ar": "في عائلتي كان الأمر كذلك أيضاً.",
+   "start": 157.11,
+   "end": 159.59
+  },
+  {
+   "n": 36,
+   "speaker": "Jonas",
+   "en": "Dann ist es wie zu Hause.",
+   "ar": "إذاً هو مثل البيت.",
+   "start": 159.94,
+   "end": 161.94
+  },
+  {
+   "n": 37,
+   "speaker": "Anna",
+   "en": "Fast. Aber hier spreche ich Deutsch.",
+   "ar": "تقريباً. لكنني هنا أتحدث الألمانية.",
+   "start": 162.94,
+   "end": 166.3
+  },
+  {
+   "n": 38,
+   "speaker": "Anna",
+   "en": "Das war der erste Teil. Hören wir die wichtigen Sätze noch einmal.",
+   "ar": "كان هذا الجزء الأول. لنسمع الجمل المهمة مرة أخرى.",
+   "start": 166.65,
+   "end": 171.37
+  },
+  {
+   "n": 39,
+   "speaker": "Anna",
+   "en": "Ich will meine Nachbarn zum Essen einladen.",
+   "ar": "أريد أن أدعو جيراني إلى الطعام.",
+   "start": 171.72,
+   "end": 174.96
+  },
+  {
+   "n": 40,
+   "speaker": "Anna",
+   "en": "Zehn Personen essen viel.",
+   "ar": "عشرة أشخاص يأكلون كثيراً.",
+   "start": 175.31,
+   "end": 178.03
+  },
+  {
+   "n": 41,
+   "speaker": "Anna",
+   "en": "Für zehn Personen brauche ich ein Kilo Reis.",
+   "ar": "لعشرة أشخاص أحتاج كيلو أرز.",
+   "start": 178.38,
+   "end": 182.06
+  },
+  {
+   "n": 42,
+   "speaker": "Anna",
+   "en": "Ich schreibe eine Liste.",
+   "ar": "سأكتب قائمة.",
+   "start": 182.41,
+   "end": 184.65
+  },
+  {
+   "n": 43,
+   "speaker": "Anna",
+   "en": "Jeder bringt etwas mit.",
+   "ar": "كل واحد يحضر شيئاً معه.",
+   "start": 185.0,
+   "end": 187.2
+  },
+  {
+   "n": 44,
+   "speaker": "Anna",
+   "en": "«Einladen» ist trennbar: ich lade ein, ich habe eingeladen.",
+   "ar": "«einladen» فعل منفصل: أدعو، ودعوت في الماضي.",
+   "start": 187.55,
+   "end": 194.23
+  },
+  {
+   "n": 45,
+   "speaker": "Anna",
+   "en": "«Mitbringen» ist trennbar: ich bringe mit, ich habe mitgebracht.",
+   "ar": "«mitbringen» فعل منفصل: أحضر، وأحضرت في الماضي.",
+   "start": 194.58,
+   "end": 199.86
+  },
+  {
+   "n": 46,
+   "speaker": "Anna",
+   "en": "Mengen: ein Kilo, ein halbes Kilo, ein Liter, ein Glas.",
+   "ar": "الكميات: كيلو، نصف كيلو، لتر، كأس.",
+   "start": 200.21,
+   "end": 209.17
+  },
+  {
+   "n": 47,
+   "speaker": "Anna",
+   "en": "So macht man das hier.",
+   "ar": "هكذا يُفعل ذلك هنا.",
+   "start": 210.17,
+   "end": 212.17
+  },
+  {
+   "n": 48,
+   "speaker": "Jonas",
+   "en": "Und? Hast du alles gekauft?",
+   "ar": "وماذا؟ هل اشتريتِ كل شيء؟",
+   "start": 212.52,
+   "end": 214.84
+  },
+  {
+   "n": 49,
+   "speaker": "Anna",
+   "en": "Ja. Aber es war teuer. Dreiundvierzig Euro.",
+   "ar": "نعم. لكنه كان غالياً. ثلاثة وأربعون يورو.",
+   "start": 215.19,
+   "end": 218.87
+  },
+  {
+   "n": 50,
+   "speaker": "Jonas",
+   "en": "Für zehn Personen ist das nicht teuer.",
+   "ar": "لعشرة أشخاص هذا ليس غالياً.",
+   "start": 219.22,
+   "end": 222.5
+  },
+  {
+   "n": 51,
+   "speaker": "Anna",
+   "en": "Ich habe auch zwei Kuchen gekauft.",
+   "ar": "اشتريت أيضاً كعكتين.",
+   "start": 222.85,
+   "end": 225.53
+  },
+  {
+   "n": 52,
+   "speaker": "Jonas",
+   "en": "Zwei Kuchen? Du wolltest doch backen.",
+   "ar": "كعكتين؟ ألم تكوني تريدين الخبز؟",
+   "start": 225.88,
+   "end": 228.84
+  },
+  {
+   "n": 53,
+   "speaker": "Anna",
+   "en": "Ich habe keine Zeit. Die Arbeit war lang.",
+   "ar": "ليس لديّ وقت. كان العمل طويلاً.",
+   "start": 229.19,
+   "end": 232.43
+  },
+  {
+   "n": 54,
+   "speaker": "Jonas",
+   "en": "Das ist kein Problem. Gekaufter Kuchen ist auch gut.",
+   "ar": "لا مشكلة. الكعكة المشتراة جيدة أيضاً.",
+   "start": 232.78,
+   "end": 236.66
+  },
+  {
+   "n": 55,
+   "speaker": "Anna",
+   "en": "Jetzt koche ich. Kannst du helfen?",
+   "ar": "الآن سأطبخ. هل تستطيع المساعدة؟",
+   "start": 237.01,
+   "end": 239.93
+  },
+  {
+   "n": 56,
+   "speaker": "Jonas",
+   "en": "Natürlich. Was soll ich machen?",
+   "ar": "بالطبع. ماذا أفعل؟",
+   "start": 240.28,
+   "end": 242.88
+  },
+  {
+   "n": 57,
+   "speaker": "Anna",
+   "en": "Du schneidest die Zwiebeln. Ich mache das Hähnchen.",
+   "ar": "تقطّع البصل. وأنا أعدّ الدجاج.",
+   "start": 243.23,
+   "end": 247.11
+  },
+  {
+   "n": 58,
+   "speaker": "Jonas",
+   "en": "Zwiebeln schneiden. Das kann ich.",
+   "ar": "تقطيع البصل. أستطيع ذلك.",
+   "start": 247.46,
+   "end": 250.22
+  },
+  {
+   "n": 59,
+   "speaker": "Anna",
+   "en": "Aber weine nicht.",
+   "ar": "لكن لا تبكِ.",
+   "start": 250.57,
+   "end": 252.33
+  },
+  {
+   "n": 60,
+   "speaker": "Jonas",
+   "en": "Ich weine nie.",
+   "ar": "أنا لا أبكي أبداً.",
+   "start": 252.68,
+   "end": 254.4
+  },
+  {
+   "n": 61,
+   "speaker": "Anna",
+   "en": "Wir werden sehen.",
+   "ar": "سنرى.",
+   "start": 254.75,
+   "end": 256.11
+  },
+  {
+   "n": 62,
+   "speaker": "Jonas",
+   "en": "Wie lange muss das Hähnchen kochen?",
+   "ar": "كم يجب أن يُطهى الدجاج؟",
+   "start": 256.46,
+   "end": 259.06
+  },
+  {
+   "n": 63,
+   "speaker": "Anna",
+   "en": "Vierzig Minuten. Dann kommt der Reis dazu.",
+   "ar": "أربعين دقيقة. ثم يُضاف الأرز.",
+   "start": 259.41,
+   "end": 263.25
+  },
+  {
+   "n": 64,
+   "speaker": "Jonas",
+   "en": "Und die Suppe?",
+   "ar": "والشوربة؟",
+   "start": 263.6,
+   "end": 265.12
+  },
+  {
+   "n": 65,
+   "speaker": "Anna",
+   "en": "Die Suppe ist schon fertig. Sie muss nur warm bleiben.",
+   "ar": "الشوربة جاهزة بالفعل. عليها فقط أن تبقى دافئة.",
+   "start": 265.47,
+   "end": 269.23
+  },
+  {
+   "n": 66,
+   "speaker": "Jonas",
+   "en": "Es riecht sehr gut.",
+   "ar": "الرائحة طيبة جداً.",
+   "start": 269.58,
+   "end": 271.5
+  },
+  {
+   "n": 67,
+   "speaker": "Anna",
+   "en": "Wirklich? Ich bin nervös.",
+   "ar": "حقاً؟ أنا متوترة.",
+   "start": 271.85,
+   "end": 274.41
+  },
+  {
+   "n": 68,
+   "speaker": "Jonas",
+   "en": "Warum?",
+   "ar": "لماذا؟",
+   "start": 274.76,
+   "end": 275.96
+  },
+  {
+   "n": 69,
+   "speaker": "Anna",
+   "en": "Wenn das Essen nicht schmeckt, ist es peinlich.",
+   "ar": "إذا لم يكن الطعام لذيذاً، سيكون الأمر محرجاً.",
+   "start": 276.31,
+   "end": 279.43
+  },
+  {
+   "n": 70,
+   "speaker": "Jonas",
+   "en": "Es schmeckt. Ich kenne dein Essen.",
+   "ar": "إنه لذيذ. أنا أعرف طعامك.",
+   "start": 279.78,
+   "end": 282.54
+  },
+  {
+   "n": 71,
+   "speaker": "Anna",
+   "en": "Du hast nur einmal gegessen.",
+   "ar": "لقد أكلت مرة واحدة فقط.",
+   "start": 282.89,
+   "end": 285.13
+  },
+  {
+   "n": 72,
+   "speaker": "Jonas",
+   "en": "Einmal ist genug.",
+   "ar": "مرة واحدة تكفي.",
+   "start": 285.48,
+   "end": 287.56
+  },
+  {
+   "n": 73,
+   "speaker": "Anna",
+   "en": "Der Tisch ist zu klein für zehn Personen.",
+   "ar": "الطاولة صغيرة جداً لعشرة أشخاص.",
+   "start": 287.91,
+   "end": 291.47
+  },
+  {
+   "n": 74,
+   "speaker": "Jonas",
+   "en": "Wir stellen zwei Tische zusammen.",
+   "ar": "سنضع طاولتين معاً.",
+   "start": 291.82,
+   "end": 294.46
+  },
+  {
+   "n": 75,
+   "speaker": "Anna",
+   "en": "Und die Kinder?",
+   "ar": "والأطفال؟",
+   "start": 294.81,
+   "end": 296.49
+  },
+  {
+   "n": 76,
+   "speaker": "Jonas",
+   "en": "Die Kinder sitzen auf dem Boden. Das finden sie lustig.",
+   "ar": "الأطفال يجلسون على الأرض. سيجدون ذلك ممتعاً.",
+   "start": 296.84,
+   "end": 300.68
+  },
+  {
+   "n": 77,
+   "speaker": "Anna",
+   "en": "Gut. Dann ist alles fertig.",
+   "ar": "جيد. إذاً كل شيء جاهز.",
+   "start": 301.68,
+   "end": 304.08
+  },
+  {
+   "n": 78,
+   "speaker": "Anna",
+   "en": "Das war der zweite Teil. Die wichtigen Sätze noch einmal.",
+   "ar": "كان هذا الجزء الثاني. الجمل المهمة مرة أخرى.",
+   "start": 304.43,
+   "end": 308.99
+  },
+  {
+   "n": 79,
+   "speaker": "Anna",
+   "en": "Ich habe alles gekauft.",
+   "ar": "اشتريت كل شيء.",
+   "start": 309.34,
+   "end": 311.74
+  },
+  {
+   "n": 80,
+   "speaker": "Anna",
+   "en": "Für zehn Personen ist das nicht teuer.",
+   "ar": "لعشرة أشخاص هذا ليس غالياً.",
+   "start": 312.09,
+   "end": 315.05
+  },
+  {
+   "n": 81,
+   "speaker": "Anna",
+   "en": "Du schneidest die Zwiebeln.",
+   "ar": "أنت تقطّع البصل.",
+   "start": 315.4,
+   "end": 317.76
+  },
+  {
+   "n": 82,
+   "speaker": "Anna",
+   "en": "Wie lange muss das Hähnchen kochen?",
+   "ar": "كم يجب أن يُطهى الدجاج؟",
+   "start": 318.11,
+   "end": 320.75
+  },
+  {
+   "n": 83,
+   "speaker": "Anna",
+   "en": "Es riecht sehr gut.",
+   "ar": "الرائحة طيبة جداً.",
+   "start": 321.1,
+   "end": 323.14
+  },
+  {
+   "n": 84,
+   "speaker": "Anna",
+   "en": "«Schmecken» mit dem Dativ: Das Essen schmeckt mir.",
+   "ar": "الفعل «يكون لذيذاً» مع حالة الجر: الطعام لذيذ بالنسبة لي.",
+   "start": 323.49,
+   "end": 328.29
+  },
+  {
+   "n": 85,
+   "speaker": "Anna",
+   "en": "«Es schmeckt» heißt: Es ist gut. «Es schmeckt nicht» heißt: Es ist nicht gut.",
+   "ar": "«إنه لذيذ» تعني أنه جيد، و«ليس لذيذاً» تعني أنه ليس جيداً.",
+   "start": 328.64,
+   "end": 335.2
+  },
+  {
+   "n": 86,
+   "speaker": "Anna",
+   "en": "«Riechen» heißt: mit der Nase fühlen. Es riecht gut.",
+   "ar": "الفعل «يشمّ» يعني الإحساس بالأنف: الرائحة طيبة.",
+   "start": 335.55,
+   "end": 340.67
+  },
+  {
+   "n": 87,
+   "speaker": "Anna",
+   "en": "Wir stellen zwei Tische zusammen.",
+   "ar": "سنضع طاولتين معاً.",
+   "start": 341.67,
+   "end": 344.31
+  },
+  {
+   "n": 88,
+   "speaker": "Jonas",
+   "en": "Und? Wie war der Abend?",
+   "ar": "وماذا؟ كيف كانت الأمسية؟",
+   "start": 344.66,
+   "end": 346.66
+  },
+  {
+   "n": 89,
+   "speaker": "Anna",
+   "en": "Es war schön. Alle sind gekommen. Sogar die alte Frau von oben.",
+   "ar": "كانت جميلة. جاء الجميع. حتى السيدة العجوز من الطابق العلوي.",
+   "start": 347.01,
+   "end": 351.97
+  },
+  {
+   "n": 90,
+   "speaker": "Jonas",
+   "en": "Und das Essen?",
+   "ar": "والطعام؟",
+   "start": 352.32,
+   "end": 353.88
+  },
+  {
+   "n": 91,
+   "speaker": "Anna",
+   "en": "Alle haben gesagt, dass es gut schmeckt.",
+   "ar": "قال الجميع إنه لذيذ.",
+   "start": 354.23,
+   "end": 357.03
+  },
+  {
+   "n": 92,
+   "speaker": "Jonas",
+   "en": "Siehst du. Ich habe es gesagt.",
+   "ar": "أرأيت؟ لقد قلت ذلك.",
+   "start": 357.38,
+   "end": 359.82
+  },
+  {
+   "n": 93,
+   "speaker": "Anna",
+   "en": "Herr Kaya hat Brot mitgebracht. Frau Berger einen Salat.",
+   "ar": "أحضر السيد كايا خبزاً. والسيدة بيرغر سلطة.",
+   "start": 360.17,
+   "end": 365.05
+  },
+  {
+   "n": 94,
+   "speaker": "Jonas",
+   "en": "Und die Kinder?",
+   "ar": "والأطفال؟",
+   "start": 365.4,
+   "end": 367.16
+  },
+  {
+   "n": 95,
+   "speaker": "Anna",
+   "en": "Die Kinder haben auf dem Boden gegessen. Sie waren sehr lustig.",
+   "ar": "أكل الأطفال على الأرض. كانوا مضحكين جداً.",
+   "start": 367.51,
+   "end": 372.79
+  },
+  {
+   "n": 96,
+   "speaker": "Jonas",
+   "en": "Haben sie Deutsch mit dir gesprochen?",
+   "ar": "هل تحدثوا معك بالألمانية؟",
+   "start": 373.14,
+   "end": 375.46
+  },
+  {
+   "n": 97,
+   "speaker": "Anna",
+   "en": "Ja! Ein Junge hat gefragt: Wie heißt du? Und ich habe gesagt: Ich heiße Anna.",
+   "ar": "نعم! سألني ولد: ما اسمك؟ فقلت: اسمي آنا.",
+   "start": 375.81,
+   "end": 382.09
+  },
+  {
+   "n": 98,
+   "speaker": "Jonas",
+   "en": "Das ist ein gutes Gespräch.",
+   "ar": "هذا حوار جيد.",
+   "start": 382.44,
+   "end": 384.64
+  },
+  {
+   "n": 99,
+   "speaker": "Anna",
+   "en": "Dann hat er gefragt: Magst du Kuchen? Und ich habe gesagt: Ja, sehr.",
+   "ar": "ثم سأل: هل تحبين الكعكة؟ فقلت: نعم، كثيراً.",
+   "start": 384.99,
+   "end": 390.87
+  },
+  {
+   "n": 100,
+   "speaker": "Jonas",
+   "en": "Und dann?",
+   "ar": "ثم ماذا؟",
+   "start": 391.22,
+   "end": 392.3
+  },
+  {
+   "n": 101,
+   "speaker": "Anna",
+   "en": "Dann hat er mir ein Stück gegeben. Es war der beste Moment des Abends.",
+   "ar": "ثم أعطاني قطعة. كانت أفضل لحظة في الأمسية.",
+   "start": 392.65,
+   "end": 397.89
+  },
+  {
+   "n": 102,
+   "speaker": "Jonas",
+   "en": "Kinder sind gute Lehrer.",
+   "ar": "الأطفال معلمون جيدون.",
+   "start": 398.24,
+   "end": 400.72
+  },
+  {
+   "n": 103,
+   "speaker": "Anna",
+   "en": "Frau Berger hat mich gefragt, ob ich wieder koche.",
+   "ar": "سألتني السيدة بيرغر إن كنت سأطبخ مرة أخرى.",
+   "start": 401.07,
+   "end": 404.43
+  },
+  {
+   "n": 104,
+   "speaker": "Jonas",
+   "en": "Und?",
+   "ar": "وماذا قلتِ؟",
+   "start": 404.78,
+   "end": 405.74
+  },
+  {
+   "n": 105,
+   "speaker": "Anna",
+   "en": "Ich habe ja gesagt. Im Januar.",
+   "ar": "قلت نعم. في يناير.",
+   "start": 406.09,
+   "end": 409.01
+  },
+  {
+   "n": 106,
+   "speaker": "Jonas",
+   "en": "Dann hast du jetzt eine Tradition.",
+   "ar": "إذاً لديك الآن تقليد.",
+   "start": 409.36,
+   "end": 411.76
+  },
+  {
+   "n": 107,
+   "speaker": "Anna",
+   "en": "Es war nicht leicht. Ich habe den ganzen Tag gearbeitet.",
+   "ar": "لم يكن سهلاً. عملت طوال اليوم.",
+   "start": 412.11,
+   "end": 416.63
+  },
+  {
+   "n": 108,
+   "speaker": "Jonas",
+   "en": "Aber es hat sich gelohnt.",
+   "ar": "لكنه كان يستحق.",
+   "start": 416.98,
+   "end": 418.98
+  },
+  {
+   "n": 109,
+   "speaker": "Anna",
+   "en": "Ja. Alle waren zufrieden. Und ich auch.",
+   "ar": "نعم. كان الجميع راضين. وأنا أيضاً.",
+   "start": 419.33,
+   "end": 423.85
+  },
+  {
+   "n": 110,
+   "speaker": "Jonas",
+   "en": "Hast du noch Essen?",
+   "ar": "هل ما زال عندك طعام؟",
+   "start": 424.2,
+   "end": 425.8
+  },
+  {
+   "n": 111,
+   "speaker": "Anna",
+   "en": "Ja, viel. Ich bringe dir morgen etwas mit.",
+   "ar": "نعم، كثير. سأحضر لك شيئاً غداً.",
+   "start": 426.15,
+   "end": 430.43
+  },
+  {
+   "n": 112,
+   "speaker": "Jonas",
+   "en": "Danke. Ich freue mich darauf.",
+   "ar": "شكراً. أنا أتطلع إلى ذلك.",
+   "start": 430.78,
+   "end": 433.62
+  },
+  {
+   "n": 113,
+   "speaker": "Anna",
+   "en": "Danke, dass du geholfen hast.",
+   "ar": "شكراً لأنك ساعدت.",
+   "start": 434.62,
+   "end": 436.9
+  },
+  {
+   "n": 114,
+   "speaker": "Anna",
+   "en": "Das war der dritte Teil. Die wichtigen Sätze noch einmal.",
+   "ar": "كان هذا الجزء الثالث. الجمل المهمة مرة أخرى.",
+   "start": 437.25,
+   "end": 441.21
+  },
+  {
+   "n": 115,
+   "speaker": "Anna",
+   "en": "Alle sind gekommen.",
+   "ar": "جاء الجميع.",
+   "start": 441.56,
+   "end": 443.32
+  },
+  {
+   "n": 116,
+   "speaker": "Anna",
+   "en": "Alle haben gesagt, dass es gut schmeckt.",
+   "ar": "قال الجميع إنه لذيذ.",
+   "start": 443.67,
+   "end": 446.59
+  },
+  {
+   "n": 117,
+   "speaker": "Anna",
+   "en": "Herr Kaya hat Brot mitgebracht.",
+   "ar": "أحضر السيد كايا خبزاً.",
+   "start": 446.94,
+   "end": 450.1
+  },
+  {
+   "n": 118,
+   "speaker": "Anna",
+   "en": "Die Kinder haben auf dem Boden gegessen.",
+   "ar": "أكل الأطفال على الأرض.",
+   "start": 450.45,
+   "end": 453.69
+  },
+  {
+   "n": 119,
+   "speaker": "Anna",
+   "en": "Magst du Kuchen?",
+   "ar": "هل تحب الكعكة؟",
+   "start": 454.04,
+   "end": 455.88
+  },
+  {
+   "n": 120,
+   "speaker": "Anna",
+   "en": "«Mögen» heißt: etwas gern haben. Ich mag Kuchen.",
+   "ar": "الفعل «mögen» يعني أن يحب شيئاً: أنا أحب الكعكة.",
+   "start": 456.23,
+   "end": 461.15
+  },
+  {
+   "n": 121,
+   "speaker": "Anna",
+   "en": "«Möchtest du?» ist die höfliche Frage: Möchtest du Tee?",
+   "ar": "«هل تريد؟» صيغة سؤال مهذبة: هل تريد شاياً؟",
+   "start": 461.5,
+   "end": 466.34
+  },
+  {
+   "n": 122,
+   "speaker": "Anna",
+   "en": "Es hat sich gelohnt.",
+   "ar": "كان يستحق.",
+   "start": 466.69,
+   "end": 468.53
+  },
+  {
+   "n": 123,
+   "speaker": "Anna",
+   "en": "Ich bringe dir morgen etwas mit.",
+   "ar": "سأحضر لك شيئاً غداً.",
+   "start": 469.53,
+   "end": 471.81
+  },
+  {
+   "n": 124,
+   "speaker": "Anna",
+   "en": "Jetzt eine kurze Übung zum Hören. Zuerst langsam.",
+   "ar": "الآن تمرين قصير على الاستماع. أولاً ببطء.",
+   "start": 472.16,
+   "end": 477.4
+  },
+  {
+   "n": 125,
+   "speaker": "Jonas",
+   "en": "Wie war das Essen mit den Nachbarn?",
+   "ar": "كيف كان الطعام مع الجيران؟",
+   "start": 477.75,
+   "end": 480.27
+  },
+  {
+   "n": 126,
+   "speaker": "Anna",
+   "en": "Sehr schön. Zehn Personen, und alle haben etwas mitgebracht.",
+   "ar": "جميل جداً. عشرة أشخاص، والجميع أحضر شيئاً.",
+   "start": 480.62,
+   "end": 485.54
+  },
+  {
+   "n": 127,
+   "speaker": "Jonas",
+   "en": "Und dein Hähnchen?",
+   "ar": "ودجاجك؟",
+   "start": 485.89,
+   "end": 487.53
+  },
+  {
+   "n": 128,
+   "speaker": "Anna",
+   "en": "Alle haben gesagt, dass es gut schmeckt.",
+   "ar": "قال الجميع إنه لذيذ.",
+   "start": 487.88,
+   "end": 490.84
+  },
+  {
+   "n": 129,
+   "speaker": "Jonas",
+   "en": "Kochst du wieder?",
+   "ar": "هل ستطبخين مرة أخرى؟",
+   "start": 491.19,
+   "end": 492.71
+  },
+  {
+   "n": 130,
+   "speaker": "Anna",
+   "en": "Ja, im Januar. Es ist jetzt eine Tradition.",
+   "ar": "نعم، في يناير. أصبح تقليداً الآن.",
+   "start": 493.71,
+   "end": 497.83
+  },
+  {
+   "n": 131,
+   "speaker": "Anna",
+   "en": "Und jetzt noch einmal, etwas schneller.",
+   "ar": "والآن مرة أخرى، أسرع قليلاً.",
+   "start": 498.18,
+   "end": 500.74
+  },
+  {
+   "n": 132,
+   "speaker": "Jonas",
+   "en": "Wie war das Essen mit den Nachbarn?",
+   "ar": "كيف كان الطعام مع الجيران؟",
+   "start": 501.09,
+   "end": 503.57
+  },
+  {
+   "n": 133,
+   "speaker": "Anna",
+   "en": "Sehr schön. Zehn Personen, und alle haben etwas mitgebracht.",
+   "ar": "جميل جداً. عشرة أشخاص، والجميع أحضر شيئاً.",
+   "start": 503.92,
+   "end": 509.08
+  },
+  {
+   "n": 134,
+   "speaker": "Jonas",
+   "en": "Und dein Hähnchen?",
+   "ar": "ودجاجك؟",
+   "start": 509.43,
+   "end": 511.03
+  },
+  {
+   "n": 135,
+   "speaker": "Anna",
+   "en": "Alle haben gesagt, dass es gut schmeckt.",
+   "ar": "قال الجميع إنه لذيذ.",
+   "start": 511.38,
+   "end": 514.5
+  },
+  {
+   "n": 136,
+   "speaker": "Jonas",
+   "en": "Kochst du wieder?",
+   "ar": "هل ستطبخين مرة أخرى؟",
+   "start": 514.85,
+   "end": 516.37
+  },
+  {
+   "n": 137,
+   "speaker": "Anna",
+   "en": "Ja, im Januar. Es ist jetzt eine Tradition.",
+   "ar": "نعم، في يناير. أصبح تقليداً الآن.",
+   "start": 517.37,
+   "end": 521.53
+  },
+  {
+   "n": 138,
+   "speaker": "Anna",
+   "en": "Schnelle Wiederholung. Vier Fragen zur Geschichte, und ihr antwortet laut.",
+   "ar": "تكرار سريع. أربعة أسئلة عن القصة، وأنتم تجيبون بصوت عالٍ.",
+   "start": 521.88,
+   "end": 527.44
+  },
+  {
+   "n": 139,
+   "speaker": "Anna",
+   "en": "Wie viele Personen kommen zum Essen? Ihre Runde.",
+   "ar": "كم شخصاً يأتي إلى الطعام؟ دوركم.",
+   "start": 527.79,
+   "end": 531.71
+  },
+  {
+   "n": 140,
+   "speaker": "Anna",
+   "en": "Zehn: sechs Erwachsene und vier Kinder.",
+   "ar": "عشرة: ستة بالغين وأربعة أطفال.",
+   "start": 537.39,
+   "end": 541.55
+  },
+  {
+   "n": 141,
+   "speaker": "Anna",
+   "en": "Was kocht Anna? Ihre Runde.",
+   "ar": "ماذا تطبخ آنا؟ دوركم.",
+   "start": 541.9,
+   "end": 544.78
+  },
+  {
+   "n": 142,
+   "speaker": "Anna",
+   "en": "Reis mit Hähnchen, eine Suppe und Salat.",
+   "ar": "أرز مع دجاج وشوربة وسلطة.",
+   "start": 550.46,
+   "end": 554.54
+  },
+  {
+   "n": 143,
+   "speaker": "Anna",
+   "en": "Was bringt Herr Kaya mit? Ihre Runde.",
+   "ar": "ماذا يحضر السيد كايا؟ دوركم.",
+   "start": 554.89,
+   "end": 558.25
+  },
+  {
+   "n": 144,
+   "speaker": "Anna",
+   "en": "Brot.",
+   "ar": "خبزاً.",
+   "start": 563.93,
+   "end": 565.13
+  },
+  {
+   "n": 145,
+   "speaker": "Anna",
+   "en": "Was fragt der Junge? Ihre Runde.",
+   "ar": "وماذا يسأل الولد؟ دوركم.",
+   "start": 565.48,
+   "end": 568.8
+  },
+  {
+   "n": 146,
+   "speaker": "Anna",
+   "en": "Magst du Kuchen?",
+   "ar": "هل تحبين الكعكة؟",
+   "start": 569.8,
+   "end": 571.32
+  },
+  {
+   "n": 147,
+   "speaker": "Anna",
+   "en": "Ein letzter Punkt: «schmecken» und «mögen». Hört die Beispiele.",
+   "ar": "نقطة أخيرة: الفعلان «يكون لذيذاً» و«يحب». استمعوا إلى الأمثلة.",
+   "start": 571.67,
+   "end": 577.47
+  },
+  {
+   "n": 148,
+   "speaker": "Anna",
+   "en": "Das Essen schmeckt mir.",
+   "ar": "الطعام لذيذ بالنسبة لي.",
+   "start": 577.82,
+   "end": 580.14
+  },
+  {
+   "n": 149,
+   "speaker": "Anna",
+   "en": "Die Suppe schmeckt mir auch.",
+   "ar": "الشوربة لذيذة بالنسبة لي أيضاً.",
+   "start": 580.49,
+   "end": 582.73
+  },
+  {
+   "n": 150,
+   "speaker": "Anna",
+   "en": "Schmeckt dir das Hähnchen?",
+   "ar": "هل الدجاج لذيذ بالنسبة لك؟",
+   "start": 583.08,
+   "end": 584.8
+  },
+  {
+   "n": 151,
+   "speaker": "Anna",
+   "en": "Ich mag Kuchen. Ich mag keinen Kaffee.",
+   "ar": "أحب الكعكة. لا أحب القهوة.",
+   "start": 585.15,
+   "end": 589.15
+  },
+  {
+   "n": 152,
+   "speaker": "Anna",
+   "en": "«Möchtest du etwas trinken?» ist höflich.",
+   "ar": "«هل تريد أن تشرب شيئاً؟» صيغة مهذبة.",
+   "start": 589.5,
+   "end": 592.78
+  },
+  {
+   "n": 153,
+   "speaker": "Anna",
+   "en": "Achtung: «schmecken» braucht den Dativ. «Ich schmecke das Essen» ist falsch.",
+   "ar": "انتبهوا: الفعل «schmecken» يحتاج حالة الجر، ولا يُستخدم مع الفاعل الشخصي.",
+   "start": 593.78,
+   "end": 600.5
+  },
+  {
+   "n": 154,
+   "speaker": "Anna",
+   "en": "Acht Sätze zum Schluss. Sprecht nach, ohne zu lesen.",
+   "ar": "ثماني جمل في الختام. كرّروا دون أن تقرؤوا.",
+   "start": 600.85,
+   "end": 605.77
+  },
+  {
+   "n": 155,
+   "speaker": "Anna",
+   "en": "Ich lade meine Nachbarn zum Essen ein.",
+   "ar": "أدعو جيراني إلى الطعام.",
+   "start": 606.12,
+   "end": 609.28
+  },
+  {
+   "n": 156,
+   "speaker": "Anna",
+   "en": "Jeder bringt etwas mit.",
+   "ar": "كل واحد يحضر شيئاً معه.",
+   "start": 609.63,
+   "end": 611.95
+  },
+  {
+   "n": 157,
+   "speaker": "Anna",
+   "en": "Für zehn Personen brauche ich viel Reis.",
+   "ar": "لعشرة أشخاص أحتاج أرزاً كثيراً.",
+   "start": 612.3,
+   "end": 616.22
+  },
+  {
+   "n": 158,
+   "speaker": "Anna",
+   "en": "Ich schreibe eine Liste.",
+   "ar": "سأكتب قائمة.",
+   "start": 616.57,
+   "end": 618.53
+  },
+  {
+   "n": 159,
+   "speaker": "Anna",
+   "en": "Das Essen schmeckt sehr gut.",
+   "ar": "الطعام لذيذ جداً.",
+   "start": 618.88,
+   "end": 621.44
+  },
+  {
+   "n": 160,
+   "speaker": "Anna",
+   "en": "Magst du Kuchen?",
+   "ar": "هل تحب الكعكة؟",
+   "start": 621.79,
+   "end": 623.75
+  },
+  {
+   "n": 161,
+   "speaker": "Anna",
+   "en": "Die Kinder essen auf dem Boden.",
+   "ar": "الأطفال يأكلون على الأرض.",
+   "start": 624.1,
+   "end": 626.98
+  },
+  {
+   "n": 162,
+   "speaker": "Anna",
+   "en": "Es hat sich gelohnt.",
+   "ar": "كان يستحق.",
+   "start": 627.98,
+   "end": 629.74
+  },
+  {
+   "n": 163,
+   "speaker": "Anna",
+   "en": "Letzte Übung: sechs Sätze über Essen.",
+   "ar": "التمرين الأخير: ست جمل عن الطعام.",
+   "start": 630.09,
+   "end": 634.25
+  },
+  {
+   "n": 164,
+   "speaker": "Anna",
+   "en": "Ich koche gern für meine Familie.",
+   "ar": "أحب الطبخ لعائلتي.",
+   "start": 634.6,
+   "end": 637.48
+  },
+  {
+   "n": 165,
+   "speaker": "Anna",
+   "en": "Reis mit Hähnchen schmeckt mir sehr gut.",
+   "ar": "الأرز مع الدجاج لذيذ جداً بالنسبة لي.",
+   "start": 637.83,
+   "end": 641.15
+  },
+  {
+   "n": 166,
+   "speaker": "Anna",
+   "en": "Ich mag keinen Zucker im Tee.",
+   "ar": "لا أحب السكر في الشاي.",
+   "start": 641.5,
+   "end": 643.82
+  },
+  {
+   "n": 167,
+   "speaker": "Anna",
+   "en": "Am Samstag koche ich für meine Nachbarn.",
+   "ar": "يوم السبت أطبخ لجيراني.",
+   "start": 644.17,
+   "end": 647.25
+  },
+  {
+   "n": 168,
+   "speaker": "Anna",
+   "en": "Jeder bringt etwas mit.",
+   "ar": "كل واحد يحضر شيئاً معه.",
+   "start": 647.6,
+   "end": 650.0
+  },
+  {
+   "n": 169,
+   "speaker": "Anna",
+   "en": "Zusammen essen ist schöner als allein.",
+   "ar": "الأكل معاً أجمل من الأكل وحدك.",
+   "start": 651.0,
+   "end": 654.16
+  },
+  {
+   "n": 170,
+   "speaker": "Anna",
+   "en": "Jetzt ist Zeit für die Wiederholung. Zehn wichtige Sätze.",
+   "ar": "الآن وقت التكرار. عشر جمل مهمة.",
+   "start": 654.51,
+   "end": 659.07
+  },
+  {
+   "n": 171,
+   "speaker": "Anna",
+   "en": "Ich sage jeden Satz zweimal. Beim zweiten Mal sprecht ihr mit.",
+   "ar": "أقول كل جملة مرتين. في المرة الثانية تكرّرون معي.",
+   "start": 659.42,
+   "end": 664.3
+  },
+  {
+   "n": 172,
+   "speaker": "Anna",
+   "en": "Nummer eins. Ich lade meine Nachbarn ein.",
+   "ar": "الجملة الأولى: أدعو جيراني.",
+   "start": 664.65,
+   "end": 668.21
+  },
+  {
+   "n": 173,
+   "speaker": "Anna",
+   "en": "Noch einmal: Ich lade meine Nachbarn ein. Ihre Runde.",
+   "ar": "ومرة أخرى: أدعو جيراني. دوركم.",
+   "start": 668.56,
+   "end": 674.2
+  },
+  {
+   "n": 174,
+   "speaker": "Anna",
+   "en": "Nummer zwei. Zehn Personen essen viel.",
+   "ar": "الجملة الثانية: عشرة أشخاص يأكلون كثيراً.",
+   "start": 679.88,
+   "end": 684.08
+  },
+  {
+   "n": 175,
+   "speaker": "Anna",
+   "en": "Noch einmal: Zehn Personen essen viel. Ihre Runde.",
+   "ar": "ومرة أخرى: عشرة أشخاص يأكلون كثيراً. دوركم.",
+   "start": 684.43,
+   "end": 690.23
+  },
+  {
+   "n": 176,
+   "speaker": "Anna",
+   "en": "Nummer drei. Ich schreibe eine Liste.",
+   "ar": "الجملة الثالثة: سأكتب قائمة.",
+   "start": 695.91,
+   "end": 699.31
+  },
+  {
+   "n": 177,
+   "speaker": "Anna",
+   "en": "Noch einmal: Ich schreibe eine Liste. Ihre Runde.",
+   "ar": "ومرة أخرى: سأكتب قائمة. دوركم.",
+   "start": 699.66,
+   "end": 704.7
+  },
+  {
+   "n": 178,
+   "speaker": "Anna",
+   "en": "Nummer vier. Jeder bringt etwas mit.",
+   "ar": "الجملة الرابعة: كل واحد يحضر شيئاً معه.",
+   "start": 710.38,
+   "end": 713.9
+  },
+  {
+   "n": 179,
+   "speaker": "Anna",
+   "en": "Noch einmal: Jeder bringt etwas mit. Ihre Runde.",
+   "ar": "ومرة أخرى: كل واحد يحضر شيئاً معه. دوركم.",
+   "start": 714.25,
+   "end": 718.77
+  },
+  {
+   "n": 180,
+   "speaker": "Anna",
+   "en": "Nummer fünf. Das Essen schmeckt sehr gut.",
+   "ar": "الجملة الخامسة: الطعام لذيذ جداً.",
+   "start": 724.45,
+   "end": 728.65
+  },
+  {
+   "n": 181,
+   "speaker": "Anna",
+   "en": "Noch einmal: Das Essen schmeckt sehr gut. Ihre Runde.",
+   "ar": "ومرة أخرى: الطعام لذيذ جداً. دوركم.",
+   "start": 729.0,
+   "end": 734.36
+  },
+  {
+   "n": 182,
+   "speaker": "Anna",
+   "en": "Nummer sechs. Magst du Kuchen?",
+   "ar": "الجملة السادسة: هل تحب الكعكة؟",
+   "start": 740.04,
+   "end": 743.0
+  },
+  {
+   "n": 183,
+   "speaker": "Anna",
+   "en": "Noch einmal: Magst du Kuchen? Ihre Runde.",
+   "ar": "ومرة أخرى: هل تحب الكعكة؟ دوركم.",
+   "start": 743.35,
+   "end": 747.59
+  },
+  {
+   "n": 184,
+   "speaker": "Anna",
+   "en": "Nummer sieben. Alle sind gekommen.",
+   "ar": "الجملة السابعة: جاء الجميع.",
+   "start": 753.27,
+   "end": 756.27
+  },
+  {
+   "n": 185,
+   "speaker": "Anna",
+   "en": "Noch einmal: Alle sind gekommen. Ihre Runde.",
+   "ar": "ومرة أخرى: جاء الجميع. دوركم.",
+   "start": 756.62,
+   "end": 761.02
+  },
+  {
+   "n": 186,
+   "speaker": "Anna",
+   "en": "Nummer acht. Herr Kaya hat Brot mitgebracht.",
+   "ar": "الجملة الثامنة: أحضر السيد كايا خبزاً.",
+   "start": 766.7,
+   "end": 771.1
+  },
+  {
+   "n": 187,
+   "speaker": "Anna",
+   "en": "Noch einmal: Herr Kaya hat Brot mitgebracht. Ihre Runde.",
+   "ar": "ومرة أخرى: أحضر السيد كايا خبزاً. دوركم.",
+   "start": 771.45,
+   "end": 777.17
+  },
+  {
+   "n": 188,
+   "speaker": "Anna",
+   "en": "Nummer neun. Die Kinder essen auf dem Boden.",
+   "ar": "الجملة التاسعة: الأطفال يأكلون على الأرض.",
+   "start": 782.85,
+   "end": 787.05
+  },
+  {
+   "n": 189,
+   "speaker": "Anna",
+   "en": "Noch einmal: Die Kinder essen auf dem Boden. Ihre Runde.",
+   "ar": "ومرة أخرى: الأطفال يأكلون على الأرض. دوركم.",
+   "start": 787.4,
+   "end": 792.88
+  },
+  {
+   "n": 190,
+   "speaker": "Anna",
+   "en": "Nummer zehn. Es hat sich gelohnt.",
+   "ar": "الجملة العاشرة: كان يستحق.",
+   "start": 798.56,
+   "end": 801.76
+  },
+  {
+   "n": 191,
+   "speaker": "Anna",
+   "en": "Noch einmal: Es hat sich gelohnt. Ihre Runde.",
+   "ar": "ومرة أخرى: كان يستحق. دوركم.",
+   "start": 802.76,
+   "end": 807.44
+  },
+  {
+   "n": 192,
+   "speaker": "Anna",
+   "en": "Das sind eure Hausaufgaben für heute.",
+   "ar": "هذه واجباتكم لليوم.",
+   "start": 813.12,
+   "end": 816.2
+  },
+  {
+   "n": 193,
+   "speaker": "Anna",
+   "en": "Aufgabe eins: schreibt fünf Sätze über ein Essen mit Freunden.",
+   "ar": "المهمة الأولى: اكتبوا خمس جمل عن طعام مع أصدقاء.",
+   "start": 816.55,
+   "end": 822.67
+  },
+  {
+   "n": 194,
+   "speaker": "Anna",
+   "en": "Aufgabe zwei: schreibt eine Einkaufsliste für vier Personen.",
+   "ar": "المهمة الثانية: اكتبوا قائمة تسوق لأربعة أشخاص.",
+   "start": 823.02,
+   "end": 827.9
+  },
+  {
+   "n": 195,
+   "speaker": "Anna",
+   "en": "Aufgabe drei: übt «schmeckt mir» und «magst du».",
+   "ar": "المهمة الثالثة: تدرّبوا على «يعجبني طعمه» و«هل تحب».",
+   "start": 828.25,
+   "end": 834.13
+  },
+  {
+   "n": 196,
+   "speaker": "Anna",
+   "en": "Aufgabe vier: hört diese Folge noch einmal, ohne den Text zu lesen.",
+   "ar": "المهمة الرابعة: استمعوا إلى هذه الحلقة مرة أخرى دون أن تقرؤوا النص.",
+   "start": 834.48,
+   "end": 840.36
+  },
+  {
+   "n": 197,
+   "speaker": "Anna",
+   "en": "Sprecht eure Sätze heute dreimal laut. Laut ist wichtig.",
+   "ar": "قولوا جملكم بصوت عالٍ ثلاث مرات اليوم. الصوت العالي مهم.",
+   "start": 840.71,
+   "end": 845.59
+  },
+  {
+   "n": 198,
+   "speaker": "Anna",
+   "en": "Wenn einige Teile schwierig waren, hört die Folge morgen noch einmal.",
+   "ar": "إذا كانت بعض الأجزاء صعبة، فاستمعوا إلى الحلقة غداً مرة أخرى.",
+   "start": 845.94,
+   "end": 850.9
+  },
+  {
+   "n": 199,
+   "speaker": "Anna",
+   "en": "In der nächsten Folge sucht Anna eine neue Arbeit, und sie schreibt ihre erste Bewerbung.",
+   "ar": "في الحلقة القادمة تبحث آنا عن عمل جديد، وتكتب أول طلب توظيف لها.",
+   "start": 851.25,
+   "end": 858.69
+  },
+  {
+   "n": 200,
+   "speaker": "Anna",
+   "en": "Dieser Podcast ist Teil eurer Reise mit euren täglichen Videos.",
+   "ar": "هذا البودكاست جزء من رحلتكم مع فيديوهاتكم اليومية.",
+   "start": 859.04,
+   "end": 864.2
+  },
+  {
+   "n": 201,
+   "speaker": "Anna",
+   "en": "Seht euer Video jeden Tag, lernt eure Sätze und sprecht laut.",
+   "ar": "شاهدوا فيديوهاتكم كل يوم، وتعلّموا جملكم، وتحدثوا بصوت عالٍ.",
+   "start": 864.55,
+   "end": 870.39
+  },
+  {
+   "n": 202,
+   "speaker": "Anna",
+   "en": "Stück für Stück, Tag für Tag werdet ihr Deutsch sprechen.",
+   "ar": "قطعة بعد قطعة، ويوماً بعد يوم، ستتحدثون الألمانية.",
+   "start": 870.74,
+   "end": 875.7
+  },
+  {
+   "n": 203,
+   "speaker": "Anna",
+   "en": "Danke, dass ihr «Deutsch Einfach» gehört habt, Niveau A2.",
+   "ar": "شكراً لاستماعكم إلى «دويتش أينفاخ»، المستوى المبتدئ الثاني.",
+   "start": 876.05,
+   "end": 880.49
+  },
+  {
+   "n": 204,
+   "speaker": "Anna",
+   "en": "Weiter üben, weiter lächeln, bis bald.",
+   "ar": "واصلوا التمرين، وواصلوا الابتسام، إلى اللقاء قريباً.",
+   "start": 880.84,
+   "end": 884.76
+  },
+  {
+   "n": 205,
+   "speaker": "Anna",
+   "en": "Ein letztes Mal unser Motto: hören, wiederholen, behalten.",
+   "ar": "وللمرة الأخيرة شعارنا: استمعوا، وكرّروا، واحفظوا.",
+   "start": 885.11,
+   "end": 890.35
+  },
+  {
+   "n": 206,
+   "speaker": "Anna",
+   "en": "Hören. Wiederholen. Behalten.",
+   "ar": "استمعوا. كرّروا. احفظوا.",
+   "start": 890.7,
+   "end": 894.86
+  },
+  {
+   "n": 207,
+   "speaker": "Anna",
+   "en": "Bis zur nächsten Folge bei «Deutsch Einfach».",
+   "ar": "إلى الحلقة القادمة في «دويتش أينفاخ».",
+   "start": 895.21,
+   "end": 898.61
+  }
+ ],
+ "lineAudio": {
+  "base": "https://raw.githubusercontent.com/ahmedelzeaky85/german-podcasts-a2/main/ep09/lines/",
+  "ext": "mp3",
+  "count": 207,
+  "ver": "cf0e25ff",
+  "prefix": "de-a2-ep09"
+ }
+}

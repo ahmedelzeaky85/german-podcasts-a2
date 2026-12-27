@@ -1,0 +1,41 @@
+{
+ "id": "de-a2-ep12",
+ "order": 12,
+ "level": "A2",
+ "language": "de",
+ "titleEn": "Ein Fehler am ersten Tag",
+ "titleAr": "خطأ في اليوم الأول",
+ "durationSeconds": 898.91,
+ "renditions": {
+  "720p": {
+   "file": "720.mp4",
+   "bytes": 21524285,
+   "sha256": "5a7a62e165f87f17ad2705cd422206bd7ce503754a6dc3b881739010f321c125"
+  },
+  "480p": {
+   "file": "480.mp4",
+   "bytes": 14920326,
+   "sha256": "c78040b98cf366fe2d369ebf3c5a1b6dd15c5c7fefdd66cf2875131779b6f5dc"
+  },
+  "240p": {
+   "file": "240.mp4",
+   "bytes": 12043735,
+   "sha256": "71424644024afb52a6c325e75a7e44704059e6f0f40ed3994177444948053ab2"
+  }
+ },
+ "width": 720,
+ "height": 1280,
+ "fps": 15,
+ "lines": 209,
+ "lineAudio": {
+  "base": "https://raw.githubusercontent.com/ahmedelzeaky85/german-podcasts-a2/main/ep12/lines/",
+  "ext": "mp3",
+  "count": 209,
+  "ver": "d2c05302",
+  "prefix": "de-a2-ep12"
+ },
+ "arVtt": "ep12.ar.vtt",
+ "arVttBytes": 18712,
+ "arVttSha256": "0bba9c4a55a9244a21ad3122b030d33d49b7d8b1b53099cf7142aef3b3e9f961",
+ "arabicLatinLines": []
+}

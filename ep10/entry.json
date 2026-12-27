@@ -1,0 +1,1698 @@
+{
+ "id": "de-a2-ep10",
+ "kind": "podcast",
+ "level": "A2",
+ "order": 10,
+ "titleEn": "Die neue Arbeit",
+ "titleAr": "العمل الجديد",
+ "productionStatus": "ready",
+ "voiceRevision": "de-aoede-charon-1",
+ "producerReleaseHold": false,
+ "releaseStatus": "preview_ready",
+ "holdReasons": [],
+ "durationSeconds": 947.08,
+ "renditions": [],
+ "missing": [
+  "quizzes"
+ ],
+ "sentences": [],
+ "quiz": [],
+ "quizAvailable": false,
+ "arVtt": null,
+ "mediaNeedsReverify": false,
+ "contentMissing": false,
+ "format": "dialogue",
+ "transcript": [
+  {
+   "n": 1,
+   "speaker": "Anna",
+   "en": "Hallo und willkommen zurück bei «Deutsch Einfach», dem Podcast, der euch Deutsch Schritt für Schritt beibringt.",
+   "ar": "أهلاً بعودتكم إلى «دويتش أينفاخ»، البودكاست الذي يعلّمكم الألمانية خطوة بخطوة.",
+   "start": 0.0,
+   "end": 7.4
+  },
+  {
+   "n": 2,
+   "speaker": "Anna",
+   "en": "Das ist Niveau A2, Folge zehn.",
+   "ar": "هذا المستوى المبتدئ الثاني، الحلقة العاشرة.",
+   "start": 7.75,
+   "end": 11.43
+  },
+  {
+   "n": 3,
+   "speaker": "Anna",
+   "en": "Anna arbeitet jetzt seit einem halben Jahr in der Apotheke. Aber sie möchte mehr Stunden.",
+   "ar": "تعمل آنا الآن منذ نصف سنة في الصيدلية. لكنها تريد ساعات أكثر.",
+   "start": 11.78,
+   "end": 18.46
+  },
+  {
+   "n": 4,
+   "speaker": "Anna",
+   "en": "Heute sieht sie eine Anzeige: Eine andere Apotheke sucht eine Mitarbeiterin.",
+   "ar": "اليوم ترى إعلاناً: صيدلية أخرى تبحث عن موظفة.",
+   "start": 18.81,
+   "end": 24.65
+  },
+  {
+   "n": 5,
+   "speaker": "Anna",
+   "en": "Die Geschichte heißt «Die neue Arbeit».",
+   "ar": "القصة عنوانها «العمل الجديد».",
+   "start": 25.0,
+   "end": 28.44
+  },
+  {
+   "n": 6,
+   "speaker": "Anna",
+   "en": "Jonas hilft Anna bei der Bewerbung, und am Ende kommt ein Anruf.",
+   "ar": "يساعد يوناس آنا في طلب التوظيف، وفي النهاية يصل اتصال.",
+   "start": 28.79,
+   "end": 34.27
+  },
+  {
+   "n": 7,
+   "speaker": "Anna",
+   "en": "Hört das Gespräch, dann hört es noch einmal und sprecht laut nach.",
+   "ar": "استمعوا إلى المحادثة، ثم استمعوا إليها مرة أخرى وكرّروا بصوت عالٍ.",
+   "start": 34.62,
+   "end": 39.94
+  },
+  {
+   "n": 8,
+   "speaker": "Anna",
+   "en": "Die Geschichte hat drei Teile. Nach jedem Teil wiederhole ich die wichtigen Sätze.",
+   "ar": "القصة من ثلاثة أجزاء. بعد كل جزء أكرّر الجمل المهمة.",
+   "start": 40.29,
+   "end": 46.05
+  },
+  {
+   "n": 9,
+   "speaker": "Anna",
+   "en": "Am Ende wiederholen wir zusammen zehn Sätze, und ihr antwortet laut.",
+   "ar": "في النهاية نكرّر معاً عشر جمل، وأنتم تجيبون بصوت عالٍ.",
+   "start": 46.4,
+   "end": 52.04
+  },
+  {
+   "n": 10,
+   "speaker": "Anna",
+   "en": "Seid ihr bereit? Fangen wir an.",
+   "ar": "هل أنتم مستعدون؟ لنبدأ.",
+   "start": 53.04,
+   "end": 55.4
+  },
+  {
+   "n": 11,
+   "speaker": "Anna",
+   "en": "Jonas, schau mal. Diese Anzeige ist interessant.",
+   "ar": "يوناس، انظر. هذا الإعلان مثير للاهتمام.",
+   "start": 55.75,
+   "end": 59.51
+  },
+  {
+   "n": 12,
+   "speaker": "Jonas",
+   "en": "Was für eine Anzeige?",
+   "ar": "أي إعلان؟",
+   "start": 59.86,
+   "end": 61.9
+  },
+  {
+   "n": 13,
+   "speaker": "Anna",
+   "en": "Eine Apotheke in der Innenstadt sucht eine Mitarbeiterin. Dreißig Stunden pro Woche.",
+   "ar": "صيدلية في وسط المدينة تبحث عن موظفة. ثلاثون ساعة في الأسبوع.",
+   "start": 62.25,
+   "end": 68.29
+  },
+  {
+   "n": 14,
+   "speaker": "Jonas",
+   "en": "Und wie viele Stunden arbeitest du jetzt?",
+   "ar": "وكم ساعة تعملين الآن؟",
+   "start": 68.64,
+   "end": 71.68
+  },
+  {
+   "n": 15,
+   "speaker": "Anna",
+   "en": "Zwanzig. Und die Arbeit ist weit weg.",
+   "ar": "عشرين. والعمل بعيد.",
+   "start": 72.03,
+   "end": 75.83
+  },
+  {
+   "n": 16,
+   "speaker": "Jonas",
+   "en": "Dreißig Stunden sind mehr Geld.",
+   "ar": "ثلاثون ساعة تعني مالاً أكثر.",
+   "start": 76.18,
+   "end": 78.9
+  },
+  {
+   "n": 17,
+   "speaker": "Anna",
+   "en": "Ja. Aber ich muss auch an die Kinder denken.",
+   "ar": "نعم. لكن يجب أن أفكر في الأطفال أيضاً.",
+   "start": 79.25,
+   "end": 82.37
+  },
+  {
+   "n": 18,
+   "speaker": "Jonas",
+   "en": "Wer ist am Nachmittag bei ihnen?",
+   "ar": "من يكون معهم بعد الظهر؟",
+   "start": 82.72,
+   "end": 85.32
+  },
+  {
+   "n": 19,
+   "speaker": "Anna",
+   "en": "Meine Mutter. Aber sie kann nicht jeden Tag.",
+   "ar": "أمي. لكنها لا تستطيع كل يوم.",
+   "start": 85.67,
+   "end": 89.11
+  },
+  {
+   "n": 20,
+   "speaker": "Jonas",
+   "en": "Und die neue Apotheke? Welche Arbeitszeiten?",
+   "ar": "والصيدلية الجديدة؟ ما ساعات العمل؟",
+   "start": 89.46,
+   "end": 93.06
+  },
+  {
+   "n": 21,
+   "speaker": "Anna",
+   "en": "Von acht bis vier. Kein Abend, kein Samstag.",
+   "ar": "من الثامنة إلى الرابعة. لا مساء ولا سبت.",
+   "start": 93.41,
+   "end": 97.73
+  },
+  {
+   "n": 22,
+   "speaker": "Jonas",
+   "en": "Das ist besser als jetzt, oder?",
+   "ar": "هذا أفضل من الآن، أليس كذلك؟",
+   "start": 98.08,
+   "end": 100.6
+  },
+  {
+   "n": 23,
+   "speaker": "Anna",
+   "en": "Viel besser. Jetzt arbeite ich oft bis sechs.",
+   "ar": "أفضل بكثير. الآن أعمل كثيراً حتى السادسة.",
+   "start": 100.95,
+   "end": 104.99
+  },
+  {
+   "n": 24,
+   "speaker": "Jonas",
+   "en": "Dann bewirb dich.",
+   "ar": "إذاً تقدّمي بطلب.",
+   "start": 105.34,
+   "end": 106.94
+  },
+  {
+   "n": 25,
+   "speaker": "Anna",
+   "en": "Bewerben? Ich habe das noch nie gemacht.",
+   "ar": "أتقدّم بطلب؟ لم أفعل ذلك من قبل.",
+   "start": 107.29,
+   "end": 110.49
+  },
+  {
+   "n": 26,
+   "speaker": "Jonas",
+   "en": "In Deutschland ist das nicht schwer. Ein Brief und ein Lebenslauf.",
+   "ar": "في ألمانيا هذا ليس صعباً. خطاب وسيرة ذاتية.",
+   "start": 110.84,
+   "end": 115.96
+  },
+  {
+   "n": 27,
+   "speaker": "Anna",
+   "en": "Ein Lebenslauf? Auf Deutsch?",
+   "ar": "سيرة ذاتية؟ بالألمانية؟",
+   "start": 116.31,
+   "end": 119.63
+  },
+  {
+   "n": 28,
+   "speaker": "Jonas",
+   "en": "Ja. Aber du hast schon einen. Für das Amt.",
+   "ar": "نعم. لكن لديك واحد بالفعل. للدائرة الرسمية.",
+   "start": 119.98,
+   "end": 123.38
+  },
+  {
+   "n": 29,
+   "speaker": "Anna",
+   "en": "Der war sehr kurz.",
+   "ar": "كان قصيراً جداً.",
+   "start": 123.73,
+   "end": 125.89
+  },
+  {
+   "n": 30,
+   "speaker": "Jonas",
+   "en": "Für eine Bewerbung muss er etwas länger sein.",
+   "ar": "لطلب توظيف يجب أن يكون أطول قليلاً.",
+   "start": 126.24,
+   "end": 129.76
+  },
+  {
+   "n": 31,
+   "speaker": "Anna",
+   "en": "Was gehört in einen Lebenslauf?",
+   "ar": "وماذا يدخل في السيرة الذاتية؟",
+   "start": 130.11,
+   "end": 132.87
+  },
+  {
+   "n": 32,
+   "speaker": "Jonas",
+   "en": "Name, Adresse, Schule, Arbeit, Sprachen.",
+   "ar": "الاسم، والعنوان، والمدرسة، والعمل، واللغات.",
+   "start": 133.22,
+   "end": 138.98
+  },
+  {
+   "n": 33,
+   "speaker": "Anna",
+   "en": "Ich habe in Kairo Pharmazie studiert.",
+   "ar": "درست الصيدلة في القاهرة.",
+   "start": 139.33,
+   "end": 142.21
+  },
+  {
+   "n": 34,
+   "speaker": "Jonas",
+   "en": "Das ist sehr gut. Das schreibst du in den Lebenslauf.",
+   "ar": "هذا ممتاز. تكتبين ذلك في السيرة الذاتية.",
+   "start": 142.56,
+   "end": 146.56
+  },
+  {
+   "n": 35,
+   "speaker": "Anna",
+   "en": "Und mein Deutsch? Es ist noch nicht perfekt.",
+   "ar": "وألمانيتي؟ ليست مثالية بعد.",
+   "start": 146.91,
+   "end": 150.67
+  },
+  {
+   "n": 36,
+   "speaker": "Jonas",
+   "en": "Du schreibst: Deutsch B1, in Lernphase.",
+   "ar": "تكتبين: الألمانية مستوى متوسط، قيد التعلّم.",
+   "start": 151.02,
+   "end": 155.58
+  },
+  {
+   "n": 37,
+   "speaker": "Anna",
+   "en": "Ist das ehrlich?",
+   "ar": "هل هذا صادق؟",
+   "start": 155.93,
+   "end": 157.57
+  },
+  {
+   "n": 38,
+   "speaker": "Jonas",
+   "en": "Es ist ehrlich. Und es ist gut. Niemand erwartet Perfektion.",
+   "ar": "إنه صادق. وهو جيد. لا أحد يتوقع الكمال.",
+   "start": 157.92,
+   "end": 163.16
+  },
+  {
+   "n": 39,
+   "speaker": "Anna",
+   "en": "Okay. Dann mache ich das.",
+   "ar": "حسناً. إذاً سأفعل ذلك.",
+   "start": 163.51,
+   "end": 165.63
+  },
+  {
+   "n": 40,
+   "speaker": "Jonas",
+   "en": "Bis wann muss die Bewerbung da sein?",
+   "ar": "إلى متى يجب أن يصل الطلب؟",
+   "start": 165.98,
+   "end": 168.62
+  },
+  {
+   "n": 41,
+   "speaker": "Anna",
+   "en": "Bis Freitag. Ich habe drei Tage.",
+   "ar": "حتى الجمعة. لديّ ثلاثة أيام.",
+   "start": 169.62,
+   "end": 172.62
+  },
+  {
+   "n": 42,
+   "speaker": "Anna",
+   "en": "Das war der erste Teil. Hören wir die wichtigen Sätze noch einmal.",
+   "ar": "كان هذا الجزء الأول. لنسمع الجمل المهمة مرة أخرى.",
+   "start": 172.97,
+   "end": 177.61
+  },
+  {
+   "n": 43,
+   "speaker": "Anna",
+   "en": "Eine Apotheke sucht eine Mitarbeiterin.",
+   "ar": "صيدلية تبحث عن موظفة.",
+   "start": 177.96,
+   "end": 181.24
+  },
+  {
+   "n": 44,
+   "speaker": "Anna",
+   "en": "Dreißig Stunden pro Woche sind mehr Geld.",
+   "ar": "ثلاثون ساعة في الأسبوع تعني مالاً أكثر.",
+   "start": 181.59,
+   "end": 184.79
+  },
+  {
+   "n": 45,
+   "speaker": "Anna",
+   "en": "Ich muss auch an die Kinder denken.",
+   "ar": "يجب أن أفكر في الأطفال أيضاً.",
+   "start": 185.14,
+   "end": 187.74
+  },
+  {
+   "n": 46,
+   "speaker": "Anna",
+   "en": "Ich arbeite oft bis sechs.",
+   "ar": "أعمل كثيراً حتى السادسة.",
+   "start": 188.09,
+   "end": 190.93
+  },
+  {
+   "n": 47,
+   "speaker": "Anna",
+   "en": "Ich habe das noch nie gemacht.",
+   "ar": "لم أفعل ذلك من قبل.",
+   "start": 191.28,
+   "end": 193.84
+  },
+  {
+   "n": 48,
+   "speaker": "Anna",
+   "en": "Das Präteritum von «sein» und «haben»: ich war, ich hatte.",
+   "ar": "الماضي البسيط للفعلين «يكون» و«يملك»: كنت، وكان لديّ.",
+   "start": 194.19,
+   "end": 199.83
+  },
+  {
+   "n": 49,
+   "speaker": "Anna",
+   "en": "«Ich war in Kairo» und «ich hatte eine Arbeit».",
+   "ar": "«كنت في القاهرة» و«كان لديّ عمل».",
+   "start": 200.18,
+   "end": 203.78
+  },
+  {
+   "n": 50,
+   "speaker": "Anna",
+   "en": "Im Lebenslauf stehen: Name, Adresse, Schule, Arbeit, Sprachen.",
+   "ar": "في السيرة الذاتية: الاسم، والعنوان، والمدرسة، والعمل، واللغات.",
+   "start": 204.13,
+   "end": 212.33
+  },
+  {
+   "n": 51,
+   "speaker": "Anna",
+   "en": "Niemand erwartet Perfektion.",
+   "ar": "لا أحد يتوقع الكمال.",
+   "start": 213.33,
+   "end": 216.01
+  },
+  {
+   "n": 52,
+   "speaker": "Jonas",
+   "en": "Also, der Brief. Er heißt Anschreiben.",
+   "ar": "إذاً، الخطاب. ويسمى خطاب التقديم.",
+   "start": 216.36,
+   "end": 219.64
+  },
+  {
+   "n": 53,
+   "speaker": "Anna",
+   "en": "Anschreiben. Wie fange ich an?",
+   "ar": "خطاب التقديم. كيف أبدأ؟",
+   "start": 219.99,
+   "end": 222.99
+  },
+  {
+   "n": 54,
+   "speaker": "Jonas",
+   "en": "«Sehr geehrte Frau Neumann». Sie ist die Chefin, oder?",
+   "ar": "«السيدة نويمان المحترمة». هي المديرة، أليس كذلك؟",
+   "start": 223.34,
+   "end": 227.74
+  },
+  {
+   "n": 55,
+   "speaker": "Anna",
+   "en": "Ja, Frau Neumann.",
+   "ar": "نعم، السيدة نويمان.",
+   "start": 228.09,
+   "end": 229.73
+  },
+  {
+   "n": 56,
+   "speaker": "Jonas",
+   "en": "Dann: «Ich habe Ihre Anzeige gelesen und bewerbe mich um die Stelle.»",
+   "ar": "ثم: «قرأت إعلانكم وأتقدّم للوظيفة.»",
+   "start": 230.08,
+   "end": 235.76
+  },
+  {
+   "n": 57,
+   "speaker": "Anna",
+   "en": "«Ich habe Ihre Anzeige gelesen und bewerbe mich um die Stelle.»",
+   "ar": "«قرأت إعلانكم وأتقدّم للوظيفة.»",
+   "start": 236.11,
+   "end": 240.63
+  },
+  {
+   "n": 58,
+   "speaker": "Jonas",
+   "en": "Weiter: «Ich bin seit einem halben Jahr in einer Apotheke tätig.»",
+   "ar": "بعد ذلك: «أعمل منذ نصف سنة في صيدلية.»",
+   "start": 240.98,
+   "end": 246.18
+  },
+  {
+   "n": 59,
+   "speaker": "Anna",
+   "en": "Tätig? Das Wort kenne ich nicht.",
+   "ar": "«أعمل»؟ لا أعرف هذه الكلمة.",
+   "start": 246.53,
+   "end": 249.45
+  },
+  {
+   "n": 60,
+   "speaker": "Jonas",
+   "en": "«Tätig sein» heißt arbeiten. Es klingt formeller.",
+   "ar": "«Tätig sein» تعني يعمل، وهي أكثر رسمية.",
+   "start": 249.8,
+   "end": 253.84
+  },
+  {
+   "n": 61,
+   "speaker": "Anna",
+   "en": "«Ich bin seit einem halben Jahr in einer Apotheke tätig.»",
+   "ar": "«أعمل منذ نصف سنة في صيدلية.»",
+   "start": 254.19,
+   "end": 258.43
+  },
+  {
+   "n": 62,
+   "speaker": "Jonas",
+   "en": "Und: «Ich habe in Kairo Pharmazie studiert.»",
+   "ar": "و: «درست الصيدلة في القاهرة.»",
+   "start": 258.78,
+   "end": 262.82
+  },
+  {
+   "n": 63,
+   "speaker": "Anna",
+   "en": "«Ich habe in Kairo Pharmazie studiert.»",
+   "ar": "«درست الصيدلة في القاهرة.»",
+   "start": 263.17,
+   "end": 265.97
+  },
+  {
+   "n": 64,
+   "speaker": "Jonas",
+   "en": "Jetzt der Grund: «Ich möchte gern in Ihrem Team arbeiten, weil ich mehr Verantwortung übernehmen will.»",
+   "ar": "الآن السبب: «أودّ العمل في فريقكم لأنني أريد تحمّل مسؤولية أكبر.»",
+   "start": 266.32,
+   "end": 273.2
+  },
+  {
+   "n": 65,
+   "speaker": "Anna",
+   "en": "Das ist ein langer Satz.",
+   "ar": "هذه جملة طويلة.",
+   "start": 273.55,
+   "end": 275.51
+  },
+  {
+   "n": 66,
+   "speaker": "Jonas",
+   "en": "Er ist lang, aber er ist gut. Lies ihn noch einmal.",
+   "ar": "إنها طويلة، لكنها جيدة. اقرئيها مرة أخرى.",
+   "start": 275.86,
+   "end": 280.3
+  },
+  {
+   "n": 67,
+   "speaker": "Anna",
+   "en": "«Ich möchte gern in Ihrem Team arbeiten, weil ich mehr Verantwortung übernehmen will.»",
+   "ar": "«أودّ العمل في فريقكم لأنني أريد تحمّل مسؤولية أكبر.»",
+   "start": 280.65,
+   "end": 286.45
+  },
+  {
+   "n": 68,
+   "speaker": "Jonas",
+   "en": "Und dann: «Über eine Einladung zum Gespräch freue ich mich sehr.»",
+   "ar": "ثم: «يسعدني جداً دعوتكم لي إلى مقابلة.»",
+   "start": 286.8,
+   "end": 291.4
+  },
+  {
+   "n": 69,
+   "speaker": "Anna",
+   "en": "«Über eine Einladung zum Gespräch freue ich mich sehr.»",
+   "ar": "«يسعدني جداً دعوتكم لي إلى مقابلة.»",
+   "start": 291.75,
+   "end": 296.11
+  },
+  {
+   "n": 70,
+   "speaker": "Jonas",
+   "en": "Zum Schluss: «Mit freundlichen Grüßen, Anna Haddad.»",
+   "ar": "في الختام: «مع أطيب التحيات، آنا هدّاد.»",
+   "start": 296.46,
+   "end": 301.02
+  },
+  {
+   "n": 71,
+   "speaker": "Anna",
+   "en": "Fertig?",
+   "ar": "انتهى؟",
+   "start": 301.37,
+   "end": 302.37
+  },
+  {
+   "n": 72,
+   "speaker": "Jonas",
+   "en": "Fast. Du musst noch den Lebenslauf anhängen.",
+   "ar": "تقريباً. يجب أن ترفقي السيرة الذاتية.",
+   "start": 302.72,
+   "end": 306.0
+  },
+  {
+   "n": 73,
+   "speaker": "Anna",
+   "en": "Wie viele Seiten?",
+   "ar": "كم صفحة؟",
+   "start": 306.35,
+   "end": 308.35
+  },
+  {
+   "n": 74,
+   "speaker": "Jonas",
+   "en": "Eine Seite ist genug.",
+   "ar": "صفحة واحدة تكفي.",
+   "start": 308.7,
+   "end": 310.98
+  },
+  {
+   "n": 75,
+   "speaker": "Anna",
+   "en": "Eine Seite. Das schaffe ich.",
+   "ar": "صفحة واحدة. أستطيع ذلك.",
+   "start": 311.33,
+   "end": 313.89
+  },
+  {
+   "n": 76,
+   "speaker": "Jonas",
+   "en": "Und lies alles zweimal. Fehler im ersten Brief sind nicht gut.",
+   "ar": "واقرئي كل شيء مرتين. الأخطاء في الخطاب الأول ليست جيدة.",
+   "start": 314.24,
+   "end": 319.16
+  },
+  {
+   "n": 77,
+   "speaker": "Anna",
+   "en": "Ich lese dreimal.",
+   "ar": "سأقرأ ثلاث مرات.",
+   "start": 319.51,
+   "end": 321.83
+  },
+  {
+   "n": 78,
+   "speaker": "Jonas",
+   "en": "Dann schick sie heute Abend.",
+   "ar": "إذاً أرسليها هذا المساء.",
+   "start": 322.18,
+   "end": 324.54
+  },
+  {
+   "n": 79,
+   "speaker": "Anna",
+   "en": "Ich schicke sie um acht.",
+   "ar": "سأرسلها في الثامنة.",
+   "start": 325.54,
+   "end": 327.38
+  },
+  {
+   "n": 80,
+   "speaker": "Anna",
+   "en": "Das war der zweite Teil. Die wichtigen Sätze noch einmal.",
+   "ar": "كان هذا الجزء الثاني. الجمل المهمة مرة أخرى.",
+   "start": 327.73,
+   "end": 332.53
+  },
+  {
+   "n": 81,
+   "speaker": "Anna",
+   "en": "Ich habe Ihre Anzeige gelesen.",
+   "ar": "قرأت إعلانكم.",
+   "start": 332.88,
+   "end": 335.36
+  },
+  {
+   "n": 82,
+   "speaker": "Anna",
+   "en": "Ich bewerbe mich um die Stelle.",
+   "ar": "أتقدم للوظيفة.",
+   "start": 335.71,
+   "end": 338.03
+  },
+  {
+   "n": 83,
+   "speaker": "Anna",
+   "en": "Ich bin seit einem halben Jahr in einer Apotheke tätig.",
+   "ar": "أعمل منذ نصف سنة في صيدلية.",
+   "start": 338.38,
+   "end": 342.66
+  },
+  {
+   "n": 84,
+   "speaker": "Anna",
+   "en": "Ich habe in Kairo Pharmazie studiert.",
+   "ar": "درست الصيدلة في القاهرة.",
+   "start": 343.01,
+   "end": 345.97
+  },
+  {
+   "n": 85,
+   "speaker": "Anna",
+   "en": "Ich möchte gern in Ihrem Team arbeiten.",
+   "ar": "أودّ العمل في فريقكم.",
+   "start": 346.32,
+   "end": 349.28
+  },
+  {
+   "n": 86,
+   "speaker": "Anna",
+   "en": "«Sich bewerben um» braucht den Akkusativ: Ich bewerbe mich um die Stelle.",
+   "ar": "الفعل «يتقدم بطلب» يحتاج حالة النصب: أتقدّم للوظيفة.",
+   "start": 349.63,
+   "end": 355.79
+  },
+  {
+   "n": 87,
+   "speaker": "Anna",
+   "en": "«Sehr geehrte Frau» und «Sehr geehrter Herr» sind formell.",
+   "ar": "«السيدة المحترمة» و«السيد المحترم» صيغتان رسميتان.",
+   "start": 356.14,
+   "end": 361.3
+  },
+  {
+   "n": 88,
+   "speaker": "Anna",
+   "en": "Eine Seite ist genug.",
+   "ar": "صفحة واحدة تكفي.",
+   "start": 361.65,
+   "end": 364.01
+  },
+  {
+   "n": 89,
+   "speaker": "Anna",
+   "en": "Fehler im ersten Brief sind nicht gut.",
+   "ar": "الأخطاء في الخطاب الأول ليست جيدة.",
+   "start": 365.01,
+   "end": 368.05
+  },
+  {
+   "n": 90,
+   "speaker": "Jonas",
+   "en": "Und? Hast du eine Antwort?",
+   "ar": "وماذا؟ هل وصلك رد؟",
+   "start": 368.4,
+   "end": 370.6
+  },
+  {
+   "n": 91,
+   "speaker": "Anna",
+   "en": "Ja! Sie haben angerufen. Am Mittwoch.",
+   "ar": "نعم! لقد اتصلوا. يوم الأربعاء.",
+   "start": 370.95,
+   "end": 374.27
+  },
+  {
+   "n": 92,
+   "speaker": "Jonas",
+   "en": "Und was haben sie gesagt?",
+   "ar": "وماذا قالوا؟",
+   "start": 374.62,
+   "end": 376.62
+  },
+  {
+   "n": 93,
+   "speaker": "Anna",
+   "en": "Sie haben gesagt, dass sie meine Bewerbung gut finden.",
+   "ar": "قالوا إنهم وجدوا طلب توظيفي جيداً.",
+   "start": 376.97,
+   "end": 380.85
+  },
+  {
+   "n": 94,
+   "speaker": "Jonas",
+   "en": "Wirklich? Das ist großartig!",
+   "ar": "حقاً؟ هذا رائع!",
+   "start": 381.2,
+   "end": 384.16
+  },
+  {
+   "n": 95,
+   "speaker": "Anna",
+   "en": "Und ich habe ein Gespräch am Montag um zwei.",
+   "ar": "ولديّ مقابلة يوم الاثنين في الثانية.",
+   "start": 384.51,
+   "end": 387.87
+  },
+  {
+   "n": 96,
+   "speaker": "Jonas",
+   "en": "Ein Gespräch! Bist du nervös?",
+   "ar": "مقابلة! هل أنت متوترة؟",
+   "start": 388.22,
+   "end": 391.18
+  },
+  {
+   "n": 97,
+   "speaker": "Anna",
+   "en": "Sehr. Ich habe noch nie ein Gespräch auf Deutsch gehabt.",
+   "ar": "كثيراً. لم يسبق لي أن أجريت مقابلة بالألمانية.",
+   "start": 391.53,
+   "end": 395.97
+  },
+  {
+   "n": 98,
+   "speaker": "Jonas",
+   "en": "Es ist wie ein normales Gespräch. Nur mit Fragen.",
+   "ar": "إنها مثل حديث عادي. فقط مع أسئلة.",
+   "start": 396.32,
+   "end": 400.16
+  },
+  {
+   "n": 99,
+   "speaker": "Anna",
+   "en": "Welche Fragen?",
+   "ar": "أي أسئلة؟",
+   "start": 400.51,
+   "end": 401.95
+  },
+  {
+   "n": 100,
+   "speaker": "Jonas",
+   "en": "Erzählen Sie etwas über sich. Warum wollen Sie hier arbeiten?",
+   "ar": "«حدثينا عن نفسك». «لماذا تريدين العمل هنا؟»",
+   "start": 402.3,
+   "end": 406.58
+  },
+  {
+   "n": 101,
+   "speaker": "Anna",
+   "en": "Das kann ich. Ich habe es schon geschrieben.",
+   "ar": "أستطيع ذلك. لقد كتبتها بالفعل.",
+   "start": 406.93,
+   "end": 409.53
+  },
+  {
+   "n": 102,
+   "speaker": "Jonas",
+   "en": "Und die Frage: Was sind Ihre Stärken?",
+   "ar": "والسؤال: ما نقاط قوتك؟",
+   "start": 409.88,
+   "end": 413.08
+  },
+  {
+   "n": 103,
+   "speaker": "Anna",
+   "en": "Meine Stärken? Ich bin genau und ich lerne schnell.",
+   "ar": "نقاط قوتي؟ أنا دقيقة وأتعلم بسرعة.",
+   "start": 413.43,
+   "end": 418.23
+  },
+  {
+   "n": 104,
+   "speaker": "Jonas",
+   "en": "Sehr gut. Und Ihre Schwächen?",
+   "ar": "ممتاز. ونقاط ضعفك؟",
+   "start": 418.58,
+   "end": 421.58
+  },
+  {
+   "n": 105,
+   "speaker": "Anna",
+   "en": "Mein Deutsch ist noch nicht perfekt.",
+   "ar": "ألمانيتي ليست مثالية بعد.",
+   "start": 421.93,
+   "end": 424.65
+  },
+  {
+   "n": 106,
+   "speaker": "Jonas",
+   "en": "Das ist eine gute Antwort, wenn du dazu sagst: Ich lerne jeden Tag.",
+   "ar": "هذه إجابة جيدة إذا أضفت: أتعلم كل يوم.",
+   "start": 425.0,
+   "end": 430.24
+  },
+  {
+   "n": 107,
+   "speaker": "Anna",
+   "en": "Ich lerne jeden Tag. Ich höre Podcasts und sehe Videos.",
+   "ar": "أتعلم كل يوم. أستمع إلى البودكاست وأشاهد الفيديوهات.",
+   "start": 430.59,
+   "end": 435.71
+  },
+  {
+   "n": 108,
+   "speaker": "Jonas",
+   "en": "Perfekt. Und zieh etwas Ordentliches an.",
+   "ar": "ممتاز. وارتَدي شيئاً أنيقاً.",
+   "start": 436.06,
+   "end": 439.46
+  },
+  {
+   "n": 109,
+   "speaker": "Anna",
+   "en": "Ich habe ein Hemd. Es ist blau.",
+   "ar": "لديّ قميص. إنه أزرق.",
+   "start": 439.81,
+   "end": 442.85
+  },
+  {
+   "n": 110,
+   "speaker": "Jonas",
+   "en": "Blau ist gut. Und komm zehn Minuten früher.",
+   "ar": "الأزرق جيد. واذهبي قبل الموعد بعشر دقائق.",
+   "start": 443.2,
+   "end": 446.92
+  },
+  {
+   "n": 111,
+   "speaker": "Anna",
+   "en": "Zehn Minuten früher. Ich weiß.",
+   "ar": "قبل الموعد بعشر دقائق. أعرف.",
+   "start": 447.27,
+   "end": 450.51
+  },
+  {
+   "n": 112,
+   "speaker": "Jonas",
+   "en": "Und wenn du ein Wort nicht verstehst, fragst du.",
+   "ar": "وإذا لم تفهمي كلمة، فاسألي.",
+   "start": 450.86,
+   "end": 453.9
+  },
+  {
+   "n": 113,
+   "speaker": "Anna",
+   "en": "Ich frage. Das habe ich gelernt.",
+   "ar": "سأسأل. هذا ما تعلمته.",
+   "start": 454.25,
+   "end": 457.29
+  },
+  {
+   "n": 114,
+   "speaker": "Jonas",
+   "en": "Dann hast du schon die halbe Stelle.",
+   "ar": "إذاً حصلت على نصف الوظيفة بالفعل.",
+   "start": 457.64,
+   "end": 460.2
+  },
+  {
+   "n": 115,
+   "speaker": "Anna",
+   "en": "Hoffentlich. Am Montag um zwei.",
+   "ar": "آمل ذلك. يوم الاثنين في الثانية.",
+   "start": 461.2,
+   "end": 464.16
+  },
+  {
+   "n": 116,
+   "speaker": "Anna",
+   "en": "Das war der dritte Teil. Die wichtigen Sätze noch einmal.",
+   "ar": "كان هذا الجزء الثالث. الجمل المهمة مرة أخرى.",
+   "start": 464.51,
+   "end": 468.59
+  },
+  {
+   "n": 117,
+   "speaker": "Anna",
+   "en": "Sie haben gesagt, dass sie meine Bewerbung gut finden.",
+   "ar": "قالوا إنهم وجدوا طلب توظيفي جيداً.",
+   "start": 468.94,
+   "end": 472.5
+  },
+  {
+   "n": 118,
+   "speaker": "Anna",
+   "en": "Ich habe ein Gespräch am Montag um zwei.",
+   "ar": "لديّ مقابلة يوم الاثنين في الثانية.",
+   "start": 472.85,
+   "end": 476.33
+  },
+  {
+   "n": 119,
+   "speaker": "Anna",
+   "en": "Ich habe noch nie ein Gespräch auf Deutsch gehabt.",
+   "ar": "لم يسبق لي أن أجريت مقابلة بالألمانية.",
+   "start": 476.68,
+   "end": 480.56
+  },
+  {
+   "n": 120,
+   "speaker": "Anna",
+   "en": "Ich bin genau und ich lerne schnell.",
+   "ar": "أنا دقيقة وأتعلم بسرعة.",
+   "start": 480.91,
+   "end": 483.71
+  },
+  {
+   "n": 121,
+   "speaker": "Anna",
+   "en": "Ich lerne jeden Tag.",
+   "ar": "أتعلم كل يوم.",
+   "start": 484.06,
+   "end": 486.58
+  },
+  {
+   "n": 122,
+   "speaker": "Anna",
+   "en": "«Meine Stärken» und «meine Schwächen»: so fragt man im Gespräch.",
+   "ar": "«نقاط قوتي» و«نقاط ضعفي»: هكذا يُسأل في المقابلة.",
+   "start": 486.93,
+   "end": 492.33
+  },
+  {
+   "n": 123,
+   "speaker": "Anna",
+   "en": "«Ich würde gern» ist höflich: Ich würde gern hier arbeiten.",
+   "ar": "«أودّ» صيغة مهذبة: أودّ العمل هنا.",
+   "start": 492.68,
+   "end": 497.84
+  },
+  {
+   "n": 124,
+   "speaker": "Anna",
+   "en": "«Ziehen Sie etwas Ordentliches an» ist ein Ratschlag.",
+   "ar": "«ارتَدِ شيئاً أنيقاً» نصيحة.",
+   "start": 498.19,
+   "end": 502.35
+  },
+  {
+   "n": 125,
+   "speaker": "Anna",
+   "en": "Komm zehn Minuten früher.",
+   "ar": "اذهب قبل الموعد بعشر دقائق.",
+   "start": 503.35,
+   "end": 505.67
+  },
+  {
+   "n": 126,
+   "speaker": "Anna",
+   "en": "Jetzt eine kurze Übung zum Hören. Zuerst langsam.",
+   "ar": "الآن تمرين قصير على الاستماع. أولاً ببطء.",
+   "start": 506.02,
+   "end": 510.7
+  },
+  {
+   "n": 127,
+   "speaker": "Jonas",
+   "en": "Hast du eine Antwort auf die Bewerbung?",
+   "ar": "هل وصلك رد على طلب التوظيف؟",
+   "start": 511.05,
+   "end": 513.65
+  },
+  {
+   "n": 128,
+   "speaker": "Anna",
+   "en": "Ja. Sie haben angerufen und ein Gespräch vorgeschlagen.",
+   "ar": "نعم. اتصلوا واقترحوا مقابلة.",
+   "start": 514.0,
+   "end": 518.4
+  },
+  {
+   "n": 129,
+   "speaker": "Jonas",
+   "en": "Wann ist das Gespräch?",
+   "ar": "متى المقابلة؟",
+   "start": 518.75,
+   "end": 520.63
+  },
+  {
+   "n": 130,
+   "speaker": "Anna",
+   "en": "Am Montag um zwei Uhr.",
+   "ar": "يوم الاثنين في الثانية.",
+   "start": 520.98,
+   "end": 523.94
+  },
+  {
+   "n": 131,
+   "speaker": "Jonas",
+   "en": "Und was ziehst du an?",
+   "ar": "وماذا سترتدين؟",
+   "start": 524.29,
+   "end": 526.49
+  },
+  {
+   "n": 132,
+   "speaker": "Anna",
+   "en": "Ein blaues Hemd. Und ich komme zehn Minuten früher.",
+   "ar": "قميصاً أزرق. وسأذهب قبل الموعد بعشر دقائق.",
+   "start": 527.49,
+   "end": 531.49
+  },
+  {
+   "n": 133,
+   "speaker": "Anna",
+   "en": "Und jetzt noch einmal, etwas schneller.",
+   "ar": "والآن مرة أخرى، أسرع قليلاً.",
+   "start": 531.84,
+   "end": 534.68
+  },
+  {
+   "n": 134,
+   "speaker": "Jonas",
+   "en": "Hast du eine Antwort auf die Bewerbung?",
+   "ar": "هل وصلك رد على طلب التوظيف؟",
+   "start": 535.03,
+   "end": 537.75
+  },
+  {
+   "n": 135,
+   "speaker": "Anna",
+   "en": "Ja. Sie haben angerufen und ein Gespräch vorgeschlagen.",
+   "ar": "نعم. اتصلوا واقترحوا مقابلة.",
+   "start": 538.1,
+   "end": 542.54
+  },
+  {
+   "n": 136,
+   "speaker": "Jonas",
+   "en": "Wann ist das Gespräch?",
+   "ar": "متى المقابلة؟",
+   "start": 542.89,
+   "end": 544.85
+  },
+  {
+   "n": 137,
+   "speaker": "Anna",
+   "en": "Am Montag um zwei Uhr.",
+   "ar": "يوم الاثنين في الثانية.",
+   "start": 545.2,
+   "end": 548.16
+  },
+  {
+   "n": 138,
+   "speaker": "Jonas",
+   "en": "Und was ziehst du an?",
+   "ar": "وماذا سترتدين؟",
+   "start": 548.51,
+   "end": 550.47
+  },
+  {
+   "n": 139,
+   "speaker": "Anna",
+   "en": "Ein blaues Hemd. Und ich komme zehn Minuten früher.",
+   "ar": "قميصاً أزرق. وسأذهب قبل الموعد بعشر دقائق.",
+   "start": 551.47,
+   "end": 555.11
+  },
+  {
+   "n": 140,
+   "speaker": "Anna",
+   "en": "Schnelle Wiederholung. Vier Fragen zur Geschichte, und ihr antwortet laut.",
+   "ar": "تكرار سريع. أربعة أسئلة عن القصة، وأنتم تجيبون بصوت عالٍ.",
+   "start": 555.46,
+   "end": 560.86
+  },
+  {
+   "n": 141,
+   "speaker": "Anna",
+   "en": "Wie viele Stunden sucht die neue Apotheke? Ihre Runde.",
+   "ar": "كم ساعة تطلب الصيدلية الجديدة؟ دوركم.",
+   "start": 561.21,
+   "end": 565.69
+  },
+  {
+   "n": 142,
+   "speaker": "Anna",
+   "en": "Dreißig Stunden pro Woche.",
+   "ar": "ثلاثون ساعة في الأسبوع.",
+   "start": 571.37,
+   "end": 574.33
+  },
+  {
+   "n": 143,
+   "speaker": "Anna",
+   "en": "Was muss Anna schreiben? Ihre Runde.",
+   "ar": "ماذا يجب أن تكتب آنا؟ دوركم.",
+   "start": 574.68,
+   "end": 578.64
+  },
+  {
+   "n": 144,
+   "speaker": "Anna",
+   "en": "Ein Anschreiben und einen Lebenslauf.",
+   "ar": "خطاب تقديم وسيرة ذاتية.",
+   "start": 584.32,
+   "end": 588.2
+  },
+  {
+   "n": 145,
+   "speaker": "Anna",
+   "en": "Wann ist das Gespräch? Ihre Runde.",
+   "ar": "متى المقابلة؟ دوركم.",
+   "start": 588.55,
+   "end": 591.51
+  },
+  {
+   "n": 146,
+   "speaker": "Anna",
+   "en": "Am Montag um zwei Uhr.",
+   "ar": "يوم الاثنين في الثانية.",
+   "start": 597.19,
+   "end": 599.91
+  },
+  {
+   "n": 147,
+   "speaker": "Anna",
+   "en": "Was sind ihre Stärken? Ihre Runde.",
+   "ar": "ما نقاط قوتها؟ دوركم.",
+   "start": 600.26,
+   "end": 603.46
+  },
+  {
+   "n": 148,
+   "speaker": "Anna",
+   "en": "Sie ist genau und lernt schnell.",
+   "ar": "إنها دقيقة وتتعلم بسرعة.",
+   "start": 604.46,
+   "end": 607.18
+  },
+  {
+   "n": 149,
+   "speaker": "Anna",
+   "en": "Ein letzter Punkt: das Präteritum von «sein» und «haben». Hört die Beispiele.",
+   "ar": "نقطة أخيرة: الماضي البسيط للفعلين «sein» و«haben». استمعوا إلى الأمثلة.",
+   "start": 607.53,
+   "end": 613.45
+  },
+  {
+   "n": 150,
+   "speaker": "Anna",
+   "en": "Ich war in Kairo. Ich hatte eine Arbeit.",
+   "ar": "كنت في القاهرة. وكان لديّ عمل.",
+   "start": 613.8,
+   "end": 617.0
+  },
+  {
+   "n": 151,
+   "speaker": "Anna",
+   "en": "Es war sehr warm. Wir hatten keine Zeit.",
+   "ar": "كان الجو حاراً جداً. ولم يكن لدينا وقت.",
+   "start": 617.35,
+   "end": 622.87
+  },
+  {
+   "n": 152,
+   "speaker": "Anna",
+   "en": "Sie war nervös. Sie hatte Angst.",
+   "ar": "كانت متوترة. وكانت خائفة.",
+   "start": 623.22,
+   "end": 626.22
+  },
+  {
+   "n": 153,
+   "speaker": "Anna",
+   "en": "«War» und «hatte» sind kurz und sehr oft benutzt.",
+   "ar": "«كنت» و«كان لديّ» صيغتان قصيرتان وتُستخدمان كثيراً.",
+   "start": 626.57,
+   "end": 630.81
+  },
+  {
+   "n": 154,
+   "speaker": "Anna",
+   "en": "Achtung: «ich bin gewesen» und «ich habe gehabt» sagt man selten.",
+   "ar": "انتبهوا: صيغتا الماضي التام لهذين الفعلين قليلتا الاستخدام.",
+   "start": 631.81,
+   "end": 637.97
+  },
+  {
+   "n": 155,
+   "speaker": "Anna",
+   "en": "Acht Sätze zum Schluss. Sprecht nach, ohne zu lesen.",
+   "ar": "ثماني جمل في الختام. كرّروا دون أن تقرؤوا.",
+   "start": 638.32,
+   "end": 642.96
+  },
+  {
+   "n": 156,
+   "speaker": "Anna",
+   "en": "Ich habe Ihre Anzeige gelesen.",
+   "ar": "قرأت إعلانكم.",
+   "start": 643.31,
+   "end": 645.91
+  },
+  {
+   "n": 157,
+   "speaker": "Anna",
+   "en": "Ich bewerbe mich um die Stelle.",
+   "ar": "أتقدم للوظيفة.",
+   "start": 646.26,
+   "end": 648.74
+  },
+  {
+   "n": 158,
+   "speaker": "Anna",
+   "en": "Ich bin seit einem halben Jahr in einer Apotheke tätig.",
+   "ar": "أعمل منذ نصف سنة في صيدلية.",
+   "start": 649.09,
+   "end": 653.01
+  },
+  {
+   "n": 159,
+   "speaker": "Anna",
+   "en": "Ich habe in Kairo Pharmazie studiert.",
+   "ar": "درست الصيدلة في القاهرة.",
+   "start": 653.36,
+   "end": 656.76
+  },
+  {
+   "n": 160,
+   "speaker": "Anna",
+   "en": "Ich möchte gern in Ihrem Team arbeiten.",
+   "ar": "أودّ العمل في فريقكم.",
+   "start": 657.11,
+   "end": 659.95
+  },
+  {
+   "n": 161,
+   "speaker": "Anna",
+   "en": "Ich habe ein Gespräch am Montag.",
+   "ar": "لديّ مقابلة يوم الاثنين.",
+   "start": 660.3,
+   "end": 662.98
+  },
+  {
+   "n": 162,
+   "speaker": "Anna",
+   "en": "Ich bin genau und lerne schnell.",
+   "ar": "أنا دقيقة وأتعلم بسرعة.",
+   "start": 663.33,
+   "end": 666.33
+  },
+  {
+   "n": 163,
+   "speaker": "Anna",
+   "en": "Ich komme zehn Minuten früher.",
+   "ar": "سأذهب قبل الموعد بعشر دقائق.",
+   "start": 667.33,
+   "end": 669.65
+  },
+  {
+   "n": 164,
+   "speaker": "Anna",
+   "en": "Letzte Übung: sechs Sätze über Arbeit.",
+   "ar": "التمرين الأخير: ست جمل عن العمل.",
+   "start": 670.0,
+   "end": 673.92
+  },
+  {
+   "n": 165,
+   "speaker": "Anna",
+   "en": "Ich arbeite seit zwei Jahren in dieser Firma.",
+   "ar": "أعمل في هذه الشركة منذ سنتين.",
+   "start": 674.27,
+   "end": 677.75
+  },
+  {
+   "n": 166,
+   "speaker": "Anna",
+   "en": "Ich war vorher in einem anderen Beruf.",
+   "ar": "كنت قبل ذلك في مهنة أخرى.",
+   "start": 678.1,
+   "end": 680.74
+  },
+  {
+   "n": 167,
+   "speaker": "Anna",
+   "en": "Meine Arbeit beginnt um acht Uhr.",
+   "ar": "عملي يبدأ في الثامنة.",
+   "start": 681.09,
+   "end": 683.97
+  },
+  {
+   "n": 168,
+   "speaker": "Anna",
+   "en": "Ich habe viele Kollegen.",
+   "ar": "لديّ زملاء كثيرون.",
+   "start": 684.32,
+   "end": 686.64
+  },
+  {
+   "n": 169,
+   "speaker": "Anna",
+   "en": "Ich möchte mehr Verantwortung übernehmen.",
+   "ar": "أريد تحمّل مسؤولية أكبر.",
+   "start": 686.99,
+   "end": 689.95
+  },
+  {
+   "n": 170,
+   "speaker": "Anna",
+   "en": "Ich lerne jeden Tag etwas Neues.",
+   "ar": "أتعلم شيئاً جديداً كل يوم.",
+   "start": 690.95,
+   "end": 694.07
+  },
+  {
+   "n": 171,
+   "speaker": "Anna",
+   "en": "Jetzt ist Zeit für die Wiederholung. Zehn wichtige Sätze.",
+   "ar": "الآن وقت التكرار. عشر جمل مهمة.",
+   "start": 694.42,
+   "end": 698.94
+  },
+  {
+   "n": 172,
+   "speaker": "Anna",
+   "en": "Ich sage jeden Satz zweimal. Beim zweiten Mal sprecht ihr mit.",
+   "ar": "أقول كل جملة مرتين. في المرة الثانية تكرّرون معي.",
+   "start": 699.29,
+   "end": 704.21
+  },
+  {
+   "n": 173,
+   "speaker": "Anna",
+   "en": "Nummer eins. Ich bewerbe mich um die Stelle.",
+   "ar": "الجملة الأولى: أتقدّم للوظيفة.",
+   "start": 704.56,
+   "end": 708.72
+  },
+  {
+   "n": 174,
+   "speaker": "Anna",
+   "en": "Noch einmal: Ich bewerbe mich um die Stelle. Ihre Runde.",
+   "ar": "ومرة أخرى: أتقدّم للوظيفة. دوركم.",
+   "start": 709.07,
+   "end": 714.43
+  },
+  {
+   "n": 175,
+   "speaker": "Anna",
+   "en": "Nummer zwei. Ich habe Ihre Anzeige gelesen.",
+   "ar": "الجملة الثانية: قرأت إعلانكم.",
+   "start": 720.11,
+   "end": 723.91
+  },
+  {
+   "n": 176,
+   "speaker": "Anna",
+   "en": "Noch einmal: Ich habe Ihre Anzeige gelesen. Ihre Runde.",
+   "ar": "ومرة أخرى: قرأت إعلانكم. دوركم.",
+   "start": 724.26,
+   "end": 729.5
+  },
+  {
+   "n": 177,
+   "speaker": "Anna",
+   "en": "Nummer drei. Ich bin seit einem halben Jahr dort tätig.",
+   "ar": "الجملة الثالثة: أعمل هناك منذ نصف سنة.",
+   "start": 735.18,
+   "end": 739.98
+  },
+  {
+   "n": 178,
+   "speaker": "Anna",
+   "en": "Noch einmal: Ich bin seit einem halben Jahr dort tätig. Ihre Runde.",
+   "ar": "ومرة أخرى: أعمل هناك منذ نصف سنة. دوركم.",
+   "start": 740.33,
+   "end": 746.25
+  },
+  {
+   "n": 179,
+   "speaker": "Anna",
+   "en": "Nummer vier. Ich habe in Kairo Pharmazie studiert.",
+   "ar": "الجملة الرابعة: درست الصيدلة في القاهرة.",
+   "start": 751.93,
+   "end": 756.65
+  },
+  {
+   "n": 180,
+   "speaker": "Anna",
+   "en": "Noch einmal: Ich habe in Kairo Pharmazie studiert. Ihre Runde.",
+   "ar": "ومرة أخرى: درست الصيدلة في القاهرة. دوركم.",
+   "start": 757.0,
+   "end": 762.72
+  },
+  {
+   "n": 181,
+   "speaker": "Anna",
+   "en": "Nummer fünf. Ich möchte in Ihrem Team arbeiten.",
+   "ar": "الجملة الخامسة: أودّ العمل في فريقكم.",
+   "start": 768.4,
+   "end": 772.84
+  },
+  {
+   "n": 182,
+   "speaker": "Anna",
+   "en": "Noch einmal: Ich möchte in Ihrem Team arbeiten. Ihre Runde.",
+   "ar": "ومرة أخرى: أودّ العمل في فريقكم. دوركم.",
+   "start": 773.19,
+   "end": 779.27
+  },
+  {
+   "n": 183,
+   "speaker": "Anna",
+   "en": "Nummer sechs. Ich habe ein Gespräch am Montag.",
+   "ar": "الجملة السادسة: لديّ مقابلة يوم الاثنين.",
+   "start": 784.95,
+   "end": 789.23
+  },
+  {
+   "n": 184,
+   "speaker": "Anna",
+   "en": "Noch einmal: Ich habe ein Gespräch am Montag. Ihre Runde.",
+   "ar": "ومرة أخرى: لديّ مقابلة يوم الاثنين. دوركم.",
+   "start": 789.58,
+   "end": 795.06
+  },
+  {
+   "n": 185,
+   "speaker": "Anna",
+   "en": "Nummer sieben. Ich bin genau und lerne schnell.",
+   "ar": "الجملة السابعة: أنا دقيقة وأتعلم بسرعة.",
+   "start": 800.74,
+   "end": 805.02
+  },
+  {
+   "n": 186,
+   "speaker": "Anna",
+   "en": "Noch einmal: Ich bin genau und lerne schnell. Ihre Runde.",
+   "ar": "ومرة أخرى: أنا دقيقة وأتعلم بسرعة. دوركم.",
+   "start": 805.37,
+   "end": 811.25
+  },
+  {
+   "n": 187,
+   "speaker": "Anna",
+   "en": "Nummer acht. Ich lerne jeden Tag.",
+   "ar": "الجملة الثامنة: أتعلم كل يوم.",
+   "start": 816.93,
+   "end": 820.73
+  },
+  {
+   "n": 188,
+   "speaker": "Anna",
+   "en": "Noch einmal: Ich lerne jeden Tag. Ihre Runde.",
+   "ar": "ومرة أخرى: أتعلم كل يوم. دوركم.",
+   "start": 821.08,
+   "end": 826.52
+  },
+  {
+   "n": 189,
+   "speaker": "Anna",
+   "en": "Nummer neun. Ich war vorher in einem anderen Beruf.",
+   "ar": "الجملة التاسعة: كنت قبل ذلك في مهنة أخرى.",
+   "start": 832.2,
+   "end": 836.88
+  },
+  {
+   "n": 190,
+   "speaker": "Anna",
+   "en": "Noch einmal: Ich war vorher in einem anderen Beruf. Ihre Runde.",
+   "ar": "ومرة أخرى: كنت قبل ذلك في مهنة أخرى. دوركم.",
+   "start": 837.23,
+   "end": 843.23
+  },
+  {
+   "n": 191,
+   "speaker": "Anna",
+   "en": "Nummer zehn. Ich komme zehn Minuten früher.",
+   "ar": "الجملة العاشرة: سأذهب قبل الموعد بعشر دقائق.",
+   "start": 848.91,
+   "end": 852.71
+  },
+  {
+   "n": 192,
+   "speaker": "Anna",
+   "en": "Noch einmal: Ich komme zehn Minuten früher. Ihre Runde.",
+   "ar": "ومرة أخرى: سأذهب قبل الموعد بعشر دقائق. دوركم.",
+   "start": 853.71,
+   "end": 858.99
+  },
+  {
+   "n": 193,
+   "speaker": "Anna",
+   "en": "Das sind eure Hausaufgaben für heute.",
+   "ar": "هذه واجباتكم لليوم.",
+   "start": 864.67,
+   "end": 867.79
+  },
+  {
+   "n": 194,
+   "speaker": "Anna",
+   "en": "Aufgabe eins: schreibt fünf Sätze über eure Arbeit.",
+   "ar": "المهمة الأولى: اكتبوا خمس جمل عن عملكم.",
+   "start": 868.14,
+   "end": 873.46
+  },
+  {
+   "n": 195,
+   "speaker": "Anna",
+   "en": "Aufgabe zwei: schreibt drei Sätze mit «war» und «hatte».",
+   "ar": "المهمة الثانية: اكتبوا ثلاث جمل باستخدام «كنت» و«كان لديّ».",
+   "start": 873.81,
+   "end": 879.13
+  },
+  {
+   "n": 196,
+   "speaker": "Anna",
+   "en": "Aufgabe drei: übt die Fragen aus dem Gespräch laut.",
+   "ar": "المهمة الثالثة: تدرّبوا على أسئلة المقابلة بصوت عالٍ.",
+   "start": 879.48,
+   "end": 884.16
+  },
+  {
+   "n": 197,
+   "speaker": "Anna",
+   "en": "Aufgabe vier: hört diese Folge noch einmal, ohne den Text zu lesen.",
+   "ar": "المهمة الرابعة: استمعوا إلى هذه الحلقة مرة أخرى دون أن تقرؤوا النص.",
+   "start": 884.51,
+   "end": 890.75
+  },
+  {
+   "n": 198,
+   "speaker": "Anna",
+   "en": "Sprecht eure Sätze heute dreimal laut. Laut ist wichtig.",
+   "ar": "قولوا جملكم بصوت عالٍ ثلاث مرات اليوم. الصوت العالي مهم.",
+   "start": 891.1,
+   "end": 895.9
+  },
+  {
+   "n": 199,
+   "speaker": "Anna",
+   "en": "Wenn einige Teile schwierig waren, hört die Folge morgen noch einmal.",
+   "ar": "إذا كانت بعض الأجزاء صعبة، فاستمعوا إلى الحلقة غداً مرة أخرى.",
+   "start": 896.25,
+   "end": 901.53
+  },
+  {
+   "n": 200,
+   "speaker": "Anna",
+   "en": "In der nächsten Folge hat Anna das Gespräch, und sie bekommt eine Antwort.",
+   "ar": "في الحلقة القادمة تجري آنا المقابلة، وتحصل على رد.",
+   "start": 901.88,
+   "end": 907.04
+  },
+  {
+   "n": 201,
+   "speaker": "Anna",
+   "en": "Dieser Podcast ist Teil eurer Reise mit euren täglichen Videos.",
+   "ar": "هذا البودكاست جزء من رحلتكم مع فيديوهاتكم اليومية.",
+   "start": 907.39,
+   "end": 912.59
+  },
+  {
+   "n": 202,
+   "speaker": "Anna",
+   "en": "Seht euer Video jeden Tag, lernt eure Sätze und sprecht laut.",
+   "ar": "شاهدوا فيديوهاتكم كل يوم، وتعلّموا جملكم، وتحدثوا بصوت عالٍ.",
+   "start": 912.94,
+   "end": 918.86
+  },
+  {
+   "n": 203,
+   "speaker": "Anna",
+   "en": "Stück für Stück, Tag für Tag werdet ihr Deutsch sprechen.",
+   "ar": "قطعة بعد قطعة، ويوماً بعد يوم، ستتحدثون الألمانية.",
+   "start": 919.21,
+   "end": 923.97
+  },
+  {
+   "n": 204,
+   "speaker": "Anna",
+   "en": "Danke, dass ihr «Deutsch Einfach» gehört habt, Niveau A2.",
+   "ar": "شكراً لاستماعكم إلى «دويتش أينفاخ»، المستوى المبتدئ الثاني.",
+   "start": 924.32,
+   "end": 928.92
+  },
+  {
+   "n": 205,
+   "speaker": "Anna",
+   "en": "Weiter üben, weiter lächeln, bis bald.",
+   "ar": "واصلوا التمرين، وواصلوا الابتسام، إلى اللقاء قريباً.",
+   "start": 929.27,
+   "end": 933.15
+  },
+  {
+   "n": 206,
+   "speaker": "Anna",
+   "en": "Ein letztes Mal unser Motto: hören, wiederholen, behalten.",
+   "ar": "وللمرة الأخيرة شعارنا: استمعوا، وكرّروا، واحفظوا.",
+   "start": 933.5,
+   "end": 938.82
+  },
+  {
+   "n": 207,
+   "speaker": "Anna",
+   "en": "Hören. Wiederholen. Behalten.",
+   "ar": "استمعوا. كرّروا. احفظوا.",
+   "start": 939.17,
+   "end": 943.09
+  },
+  {
+   "n": 208,
+   "speaker": "Anna",
+   "en": "Bis zur nächsten Folge bei «Deutsch Einfach».",
+   "ar": "إلى الحلقة القادمة في «دويتش أينفاخ».",
+   "start": 943.44,
+   "end": 947.08
+  }
+ ],
+ "lineAudio": {
+  "base": "https://raw.githubusercontent.com/ahmedelzeaky85/german-podcasts-a2/main/ep10/lines/",
+  "ext": "mp3",
+  "count": 208,
+  "ver": "a2173f36",
+  "prefix": "de-a2-ep10"
+ }
+}

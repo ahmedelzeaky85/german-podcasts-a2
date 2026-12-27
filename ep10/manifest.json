@@ -1,0 +1,41 @@
+{
+ "id": "de-a2-ep10",
+ "order": 10,
+ "level": "A2",
+ "language": "de",
+ "titleEn": "Die neue Arbeit",
+ "titleAr": "العمل الجديد",
+ "durationSeconds": 947.08,
+ "renditions": {
+  "720p": {
+   "file": "720.mp4",
+   "bytes": 22456959,
+   "sha256": "57340a1d04298fd9b07f956cf2f63834ce7ac0f239511e2aed14829765a71639"
+  },
+  "480p": {
+   "file": "480.mp4",
+   "bytes": 15755956,
+   "sha256": "989dd461076e513f3acea3216a625336187cbd2e469163ee9700bcfa2ce1c390"
+  },
+  "240p": {
+   "file": "240.mp4",
+   "bytes": 12796820,
+   "sha256": "6342865cb5da8ee3caf260b2f0eab6b8d6cc6d9fe25f622061c45f2b76187581"
+  }
+ },
+ "width": 720,
+ "height": 1280,
+ "fps": 15,
+ "lines": 208,
+ "lineAudio": {
+  "base": "https://raw.githubusercontent.com/ahmedelzeaky85/german-podcasts-a2/main/ep10/lines/",
+  "ext": "mp3",
+  "count": 208,
+  "ver": "a2173f36",
+  "prefix": "de-a2-ep10"
+ },
+ "arVtt": "ep10.ar.vtt",
+ "arVttBytes": 19977,
+ "arVttSha256": "aa9e7e6d997a957870b7c4f3b2ec099c89c08f6e1cb104eebe8a79171bd8833b",
+ "arabicLatinLines": []
+}

@@ -1,0 +1,41 @@
+{
+ "id": "de-a2-ep09",
+ "order": 9,
+ "level": "A2",
+ "language": "de",
+ "titleEn": "Essen für die Nachbarn",
+ "titleAr": "طعام للجيران",
+ "durationSeconds": 898.61,
+ "renditions": {
+  "720p": {
+   "file": "720.mp4",
+   "bytes": 21314360,
+   "sha256": "72a64972800c1006294783d2d4a59278e97fa1a2f1604bf8ec63743b81f50466"
+  },
+  "480p": {
+   "file": "480.mp4",
+   "bytes": 14839725,
+   "sha256": "b2d2fdae920af018d733beaa5a5fac4246cc1cbe4deb84ccf80efcb46e956c85"
+  },
+  "240p": {
+   "file": "240.mp4",
+   "bytes": 11937999,
+   "sha256": "e27642e8a87346ef479df575f8eb584320dabe1354542a6d92a876065bbad0b4"
+  }
+ },
+ "width": 720,
+ "height": 1280,
+ "fps": 15,
+ "lines": 207,
+ "lineAudio": {
+  "base": "https://raw.githubusercontent.com/ahmedelzeaky85/german-podcasts-a2/main/ep09/lines/",
+  "ext": "mp3",
+  "count": 207,
+  "ver": "cf0e25ff",
+  "prefix": "de-a2-ep09"
+ },
+ "arVtt": "ep09.ar.vtt",
+ "arVttBytes": 19048,
+ "arVttSha256": "fe481546c18c57d4822a1169d7913ebfad914e4f9c07a149f36d4f642ccc1c8c",
+ "arabicLatinLines": []
+}

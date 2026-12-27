@@ -1,0 +1,41 @@
+{
+ "id": "de-a2-ep13",
+ "order": 13,
+ "level": "A2",
+ "language": "de",
+ "titleEn": "Das Straßenfest",
+ "titleAr": "حفلة الشارع",
+ "durationSeconds": 889.5,
+ "renditions": {
+  "720p": {
+   "file": "720.mp4",
+   "bytes": 21078946,
+   "sha256": "ada0a165d71221481eb16ccbcc6d56aa268fb91ae82404dea78cd24e68034321"
+  },
+  "480p": {
+   "file": "480.mp4",
+   "bytes": 14573896,
+   "sha256": "686a4d90b2b2176d6b0dd7ddfae2b91c26737dcc3c4dbc1d9fa96f9b745263e4"
+  },
+  "240p": {
+   "file": "240.mp4",
+   "bytes": 11800353,
+   "sha256": "48e003bfcb091a1af4f4aa59fa9e478a1f36e14a1d751463dba52e4c48f21932"
+  }
+ },
+ "width": 720,
+ "height": 1280,
+ "fps": 15,
+ "lines": 206,
+ "lineAudio": {
+  "base": "https://raw.githubusercontent.com/ahmedelzeaky85/german-podcasts-a2/main/ep13/lines/",
+  "ext": "mp3",
+  "count": 206,
+  "ver": "d79824fe",
+  "prefix": "de-a2-ep13"
+ },
+ "arVtt": "ep13.ar.vtt",
+ "arVttBytes": 19028,
+ "arVttSha256": "2f4e503170a6c6aa8ca9c209dad01f13584e211e34838e4e5abea758b5ed60c5",
+ "arabicLatinLines": []
+}
