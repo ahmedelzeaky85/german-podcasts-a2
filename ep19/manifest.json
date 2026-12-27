@@ -1,0 +1,41 @@
+{
+ "id": "de-a2-ep19",
+ "order": 19,
+ "level": "A2",
+ "language": "de",
+ "titleEn": "Besuch aus der Heimat",
+ "titleAr": "زيارة من الوطن",
+ "durationSeconds": 911.15,
+ "renditions": {
+  "720p": {
+   "file": "720.mp4",
+   "bytes": 21181868,
+   "sha256": "3b97dfd8044ad7c8db747c8597d7dc07358f3c01c7b03ea52f2afc4a1e85ed13"
+  },
+  "480p": {
+   "file": "480.mp4",
+   "bytes": 14505572,
+   "sha256": "20f17b310b768cb7319bea37eb575904e91d9f741fe78600932220c75d2b7719"
+  },
+  "240p": {
+   "file": "240.mp4",
+   "bytes": 11602694,
+   "sha256": "2ee3b69cdf02233c8c6ab12aed3a3e515d6184045d33a35079f4c4a7d278f946"
+  }
+ },
+ "width": 720,
+ "height": 1280,
+ "fps": 15,
+ "lines": 209,
+ "lineAudio": {
+  "base": "https://raw.githubusercontent.com/ahmedelzeaky85/german-podcasts-a2/main/ep19/lines/",
+  "ext": "mp3",
+  "count": 209,
+  "ver": "16a4b450",
+  "prefix": "de-a2-ep19"
+ },
+ "arVtt": "ep19.ar.vtt",
+ "arVttBytes": 18451,
+ "arVttSha256": "84cf15841b2e94034a85bab72d52d9d03cd3073a3be502eb477474f78db2aeb9",
+ "arabicLatinLines": []
+}
